@@ -1,0 +1,42 @@
+[
+  {
+    "id": "p01",
+    "title": "关于举办2026年校园程序设计竞赛的通知",
+    "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+    "file": "p01_undergrad_contest.html",
+    "category": "竞赛",
+    "publisher": "本科生院"
+  },
+  {
+    "id": "p02",
+    "title": "关于推荐2024级本科生参加2026年秋季企业实习的通知",
+    "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+    "file": "p02_college_internship.html",
+    "category": "实习",
+    "publisher": "计算机学院"
+  },
+  {
+    "id": "p05",
+    "title": "图书馆“信息素养与文献检索”专题讲座通知",
+    "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+    "file": "p05_library_lecture.html",
+    "category": "讲座",
+    "publisher": "图书馆"
+  },
+  {
+    "id": "p10",
+    "title": "关于申报2027年大学生创新创业训练计划项目的通知",
+    "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+    "file": "p10_innovation_project.html",
+    "category": "竞赛",
+    "publisher": "创新创业学院"
+  },
+  {
+    "id": "p11",
+    "title": "关于举办“古典诗词吟诵”工作坊的通知",
+    "url": "https://www.example.edu.cn/literature/notice/2026/1026-poetry-workshop.html",
+    "file": "p11_poetry_workshop.html",
+    "category": "讲座",
+    "publisher": "文学院"
+  }
+]

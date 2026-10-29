@@ -1,0 +1,27 @@
+{
+  "layout": "layers",
+  "title": "课题四 群组信息整理助手：分层架构",
+  "layers": [
+    {
+      "label": "交互层",
+      "nodes": ["CLI 命令", "自然语言 ask", "Agent 工具路由"]
+    },
+    {
+      "label": "业务层",
+      "nodes": ["GroupChatService", "状态匹配/筛选", "搜索/统计/草稿"]
+    },
+    {
+      "label": "Semantica 知识层",
+      "nodes": ["SemanticaKB", "GraphBuilder", "ContextGraph", "ProvenanceManager"]
+    },
+    {
+      "label": "状态与隐私层",
+      "nodes": ["ChatStore SQLite", "状态事件/待确认", "脱敏消息"]
+    },
+    {
+      "label": "数据与产物层",
+      "nodes": ["合成群聊 raw", "脱敏语料 masked", "知识导出 knowledge"]
+    }
+  ],
+  "output": "docs/architecture.png"
+}

@@ -1,0 +1,2537 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns
+         http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+
+  <key id="label" for="all" attr.name="label" attr.type="string"/>
+  <key id="type" for="node" attr.name="type" attr.type="string"/>
+  <key id="confidence" for="all" attr.name="confidence" attr.type="double"/>
+
+  <graph id="G" edgedefault="directed">
+
+    <node id="seller:用户A">
+      <data key="label">用户A</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户B">
+      <data key="label">用户B</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户C">
+      <data key="label">用户C</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户D">
+      <data key="label">用户D</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户E">
+      <data key="label">用户E</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户F">
+      <data key="label">用户F</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户G">
+      <data key="label">用户G</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户H">
+      <data key="label">用户H</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户I">
+      <data key="label">用户I</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户J">
+      <data key="label">用户J</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户K">
+      <data key="label">用户K</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户L">
+      <data key="label">用户L</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户M">
+      <data key="label">用户M</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户N">
+      <data key="label">用户N</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户O">
+      <data key="label">用户O</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户P">
+      <data key="label">用户P</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户Q">
+      <data key="label">用户Q</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户R">
+      <data key="label">用户R</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户S">
+      <data key="label">用户S</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户T">
+      <data key="label">用户T</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="seller:用户U">
+      <data key="label">用户U</data>
+      <data key="type">Seller</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="category:二手书">
+      <data key="label">二手书</data>
+      <data key="type">Category</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="category:二手物品">
+      <data key="label">二手物品</data>
+      <data key="type">Category</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="category:招聘">
+      <data key="label">招聘</data>
+      <data key="type">Category</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="category:拼单">
+      <data key="label">拼单</data>
+      <data key="type">Category</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="category:求购">
+      <data key="label">求购</data>
+      <data key="type">Category</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="category:活动">
+      <data key="label">活动</data>
+      <data key="type">Category</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="category:状态">
+      <data key="label">状态</data>
+      <data key="type">Category</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="category:闲聊">
+      <data key="label">闲聊</data>
+      <data key="type">Category</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:bb458b80fd38">
+      <data key="label">消息 #bb458b80fd38</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:fd20f1bd8999">
+      <data key="label">消息 #fd20f1bd8999</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:aab69c9f8777">
+      <data key="label">消息 #aab69c9f8777</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:970651bae16a">
+      <data key="label">消息 #970651bae16a</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:67bec644971c">
+      <data key="label">消息 #67bec644971c</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:cca137364673">
+      <data key="label">消息 #cca137364673</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:02318e45bc3b">
+      <data key="label">消息 #02318e45bc3b</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:249494ec6fe4">
+      <data key="label">消息 #249494ec6fe4</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:0ae58094db37">
+      <data key="label">消息 #0ae58094db37</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:ce98edbab097">
+      <data key="label">消息 #ce98edbab097</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:ee12c64d62e2">
+      <data key="label">消息 #ee12c64d62e2</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:662e1f19050b">
+      <data key="label">消息 #662e1f19050b</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:161b375eb0ca">
+      <data key="label">消息 #161b375eb0ca</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:f6c1b7eefde0">
+      <data key="label">消息 #f6c1b7eefde0</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:b52422994aa8">
+      <data key="label">消息 #b52422994aa8</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:9d4e9eac9d7f">
+      <data key="label">消息 #9d4e9eac9d7f</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:f9f1d83d2d94">
+      <data key="label">消息 #f9f1d83d2d94</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:81581604e616">
+      <data key="label">消息 #81581604e616</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:26e3c3c47a74">
+      <data key="label">消息 #26e3c3c47a74</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:fce99ab8e047">
+      <data key="label">消息 #fce99ab8e047</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:44ab86fc5272">
+      <data key="label">消息 #44ab86fc5272</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:5394ec190e57">
+      <data key="label">消息 #5394ec190e57</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:35ddb33bf92a">
+      <data key="label">消息 #35ddb33bf92a</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:8f66a8a11310">
+      <data key="label">消息 #8f66a8a11310</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:e18b4a3b8c75">
+      <data key="label">消息 #e18b4a3b8c75</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:24003ee3eadd">
+      <data key="label">消息 #24003ee3eadd</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:4ac6e8b5d0ed">
+      <data key="label">消息 #4ac6e8b5d0ed</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:1bd39784dce9">
+      <data key="label">消息 #1bd39784dce9</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:159b5d4b646d">
+      <data key="label">消息 #159b5d4b646d</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:28291bc315e0">
+      <data key="label">消息 #28291bc315e0</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:4e659b69d933">
+      <data key="label">消息 #4e659b69d933</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:454c72d423f0">
+      <data key="label">消息 #454c72d423f0</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:bc1e63f5db18">
+      <data key="label">消息 #bc1e63f5db18</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:0e66c58b7989">
+      <data key="label">消息 #0e66c58b7989</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:7a624a9ee348">
+      <data key="label">消息 #7a624a9ee348</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:ffd774578957">
+      <data key="label">消息 #ffd774578957</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:7546e36fed68">
+      <data key="label">消息 #7546e36fed68</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:a12162ffaa1b">
+      <data key="label">消息 #a12162ffaa1b</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:a838569eb5a8">
+      <data key="label">消息 #a838569eb5a8</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:c5db39fdae53">
+      <data key="label">消息 #c5db39fdae53</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:4b84591fa304">
+      <data key="label">消息 #4b84591fa304</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:9e561b864567">
+      <data key="label">消息 #9e561b864567</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:d1ed03af47c0">
+      <data key="label">消息 #d1ed03af47c0</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:29a370377500">
+      <data key="label">消息 #29a370377500</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:ec55c400a798">
+      <data key="label">消息 #ec55c400a798</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:760de2ffd872">
+      <data key="label">消息 #760de2ffd872</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:9cff80038fe2">
+      <data key="label">消息 #9cff80038fe2</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:2ac5f61e35bb">
+      <data key="label">消息 #2ac5f61e35bb</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:da0543e06a26">
+      <data key="label">消息 #da0543e06a26</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:8a3897c12248">
+      <data key="label">消息 #8a3897c12248</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:6635ad2b5188">
+      <data key="label">消息 #6635ad2b5188</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:0fcbb7ee7182">
+      <data key="label">消息 #0fcbb7ee7182</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:c52805335c83">
+      <data key="label">消息 #c52805335c83</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:a8193f347eea">
+      <data key="label">消息 #a8193f347eea</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:37032d605ff4">
+      <data key="label">消息 #37032d605ff4</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:2beb5a453fb9">
+      <data key="label">消息 #2beb5a453fb9</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:086b7a46b577">
+      <data key="label">消息 #086b7a46b577</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:4d91a30eebfb">
+      <data key="label">消息 #4d91a30eebfb</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:856e9df73545">
+      <data key="label">消息 #856e9df73545</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:d5172a57631b">
+      <data key="label">消息 #d5172a57631b</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:539775f7cf30">
+      <data key="label">消息 #539775f7cf30</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:b42e144af925">
+      <data key="label">消息 #b42e144af925</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:fe5f4c406ab2">
+      <data key="label">消息 #fe5f4c406ab2</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:e1dcabe2aa93">
+      <data key="label">消息 #e1dcabe2aa93</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:0f563fa60807">
+      <data key="label">消息 #0f563fa60807</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:428f4b68122a">
+      <data key="label">消息 #428f4b68122a</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:1e13aae58031">
+      <data key="label">消息 #1e13aae58031</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:6b6335f28144">
+      <data key="label">消息 #6b6335f28144</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:db6e623a57f5">
+      <data key="label">消息 #db6e623a57f5</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:9f6821cc969d">
+      <data key="label">消息 #9f6821cc969d</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:ae6afe6e1600">
+      <data key="label">消息 #ae6afe6e1600</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:db03ed3b2e4a">
+      <data key="label">消息 #db03ed3b2e4a</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:4b1fc62fa250">
+      <data key="label">消息 #4b1fc62fa250</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:356aef7c09ea">
+      <data key="label">消息 #356aef7c09ea</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:e13a804b4043">
+      <data key="label">消息 #e13a804b4043</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:6508fd395506">
+      <data key="label">消息 #6508fd395506</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:d1e7bfaf6bec">
+      <data key="label">消息 #d1e7bfaf6bec</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:d5b281549d4b">
+      <data key="label">消息 #d5b281549d4b</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:9ceb754636ac">
+      <data key="label">消息 #9ceb754636ac</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:3ce90189d9e1">
+      <data key="label">消息 #3ce90189d9e1</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:933981158073">
+      <data key="label">消息 #933981158073</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:bd2033c6e74b">
+      <data key="label">消息 #bd2033c6e74b</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:b7a4612e7852">
+      <data key="label">消息 #b7a4612e7852</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:52c49f0fdbb7">
+      <data key="label">消息 #52c49f0fdbb7</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:60ee4558236d">
+      <data key="label">消息 #60ee4558236d</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:1c61059b5710">
+      <data key="label">消息 #1c61059b5710</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:48767c4416a4">
+      <data key="label">消息 #48767c4416a4</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:9b77795ff4ae">
+      <data key="label">消息 #9b77795ff4ae</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:9685e446e986">
+      <data key="label">消息 #9685e446e986</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:3584ed783ef4">
+      <data key="label">消息 #3584ed783ef4</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:8e251de6d118">
+      <data key="label">消息 #8e251de6d118</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:cc5a9b9d7715">
+      <data key="label">消息 #cc5a9b9d7715</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:9e0030dc3af8">
+      <data key="label">消息 #9e0030dc3af8</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:207d2fb0a32e">
+      <data key="label">消息 #207d2fb0a32e</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:db75f7d60f29">
+      <data key="label">消息 #db75f7d60f29</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:bc9cba96815b">
+      <data key="label">消息 #bc9cba96815b</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:771e96e4ad7d">
+      <data key="label">消息 #771e96e4ad7d</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:06831cbaa297">
+      <data key="label">消息 #06831cbaa297</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:db95aca792ed">
+      <data key="label">消息 #db95aca792ed</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:2b404ea790f8">
+      <data key="label">消息 #2b404ea790f8</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:e6f10ba76084">
+      <data key="label">消息 #e6f10ba76084</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:95fdf9192e04">
+      <data key="label">消息 #95fdf9192e04</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:470983d78920">
+      <data key="label">消息 #470983d78920</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:ac81c1534c79">
+      <data key="label">消息 #ac81c1534c79</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:40b7842655bc">
+      <data key="label">消息 #40b7842655bc</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:26932c63f8b7">
+      <data key="label">消息 #26932c63f8b7</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:2e9f30812ae3">
+      <data key="label">消息 #2e9f30812ae3</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:c3c372a12ad0">
+      <data key="label">消息 #c3c372a12ad0</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:d3f975a1a8b4">
+      <data key="label">消息 #d3f975a1a8b4</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:e4deaadc2622">
+      <data key="label">消息 #e4deaadc2622</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:74ad056e1da9">
+      <data key="label">消息 #74ad056e1da9</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:1697d8c0e8c0">
+      <data key="label">消息 #1697d8c0e8c0</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:a29684e9428b">
+      <data key="label">消息 #a29684e9428b</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:cf1998c700f8">
+      <data key="label">消息 #cf1998c700f8</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:565132b1cda6">
+      <data key="label">消息 #565132b1cda6</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:b27166dad8aa">
+      <data key="label">消息 #b27166dad8aa</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:99a6124b0871">
+      <data key="label">消息 #99a6124b0871</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:8cc21232fc82">
+      <data key="label">消息 #8cc21232fc82</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:283ac917f76a">
+      <data key="label">消息 #283ac917f76a</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:5f421d40efc6">
+      <data key="label">消息 #5f421d40efc6</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:cb2152e4b6b2">
+      <data key="label">消息 #cb2152e4b6b2</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:709ca64adacf">
+      <data key="label">消息 #709ca64adacf</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:7ef663313c3e">
+      <data key="label">消息 #7ef663313c3e</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:8dc2f140f82e">
+      <data key="label">消息 #8dc2f140f82e</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:80989a1b0581">
+      <data key="label">消息 #80989a1b0581</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:8bab7d3dba50">
+      <data key="label">消息 #8bab7d3dba50</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:16c8f2175768">
+      <data key="label">消息 #16c8f2175768</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:24fab03601bb">
+      <data key="label">消息 #24fab03601bb</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:97c0f3c85332">
+      <data key="label">消息 #97c0f3c85332</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:c43964065f95">
+      <data key="label">消息 #c43964065f95</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:da1ee6315829">
+      <data key="label">消息 #da1ee6315829</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:c151627c74b5">
+      <data key="label">消息 #c151627c74b5</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:33ddd5f0788d">
+      <data key="label">消息 #33ddd5f0788d</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:6426085ec6f5">
+      <data key="label">消息 #6426085ec6f5</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:032a612c3a3e">
+      <data key="label">消息 #032a612c3a3e</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:4ba49052a1c1">
+      <data key="label">消息 #4ba49052a1c1</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:437da0a19b08">
+      <data key="label">消息 #437da0a19b08</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:6b081e345c13">
+      <data key="label">消息 #6b081e345c13</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:5f3bf11915e3">
+      <data key="label">消息 #5f3bf11915e3</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:06142d57acda">
+      <data key="label">消息 #06142d57acda</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:4e588dde734b">
+      <data key="label">消息 #4e588dde734b</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:997237c38ee7">
+      <data key="label">消息 #997237c38ee7</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:3b6cea9374a4">
+      <data key="label">消息 #3b6cea9374a4</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:6ffedc9d6c0c">
+      <data key="label">消息 #6ffedc9d6c0c</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:1060aac7e333">
+      <data key="label">消息 #1060aac7e333</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:8cf4c5d5f20a">
+      <data key="label">消息 #8cf4c5d5f20a</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:9092d2e3d3e8">
+      <data key="label">消息 #9092d2e3d3e8</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:e2dda65d29c7">
+      <data key="label">消息 #e2dda65d29c7</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:33b9c5e2aee3">
+      <data key="label">消息 #33b9c5e2aee3</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:7c3e013bb107">
+      <data key="label">消息 #7c3e013bb107</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:5117662b9aeb">
+      <data key="label">消息 #5117662b9aeb</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:52168c54822c">
+      <data key="label">消息 #52168c54822c</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:932a38df9eb2">
+      <data key="label">消息 #932a38df9eb2</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:d24aa7b4a37b">
+      <data key="label">消息 #d24aa7b4a37b</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:092e7e056f34">
+      <data key="label">消息 #092e7e056f34</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:546d14566076">
+      <data key="label">消息 #546d14566076</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:f30740cc753e">
+      <data key="label">消息 #f30740cc753e</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:b69b18406902">
+      <data key="label">消息 #b69b18406902</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:8d57d885f968">
+      <data key="label">消息 #8d57d885f968</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:19c55dc8ceb7">
+      <data key="label">消息 #19c55dc8ceb7</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="msg:4d5c4d4509e4">
+      <data key="label">消息 #4d5c4d4509e4</data>
+      <data key="type">Message</data>
+      <data key="confidence">0.9</data>
+    </node>
+    <node id="status:available">
+      <data key="label">在售/在招/报名中</data>
+      <data key="type">Status</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="status:closed">
+      <data key="label">已结束</data>
+      <data key="type">Status</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="status:full">
+      <data key="label">已招满/满员</data>
+      <data key="type">Status</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="status:reserved">
+      <data key="label">已定</data>
+      <data key="type">Status</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="status:sold">
+      <data key="label">已出</data>
+      <data key="type">Status</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="item:uA:5956b7f7">
+      <data key="label">高等数学上册 同济第7版（用户A）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uB:3715c54a">
+      <data key="label">线性代数 同济第6版（用户B）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uF:fdd92614">
+      <data key="label">数据结构（用户F）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uB:92c285fd">
+      <data key="label">考研英语真题（用户B）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uD:99593abf">
+      <data key="label">概率论与数理统计（用户D）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uC:ab4debb8">
+      <data key="label">高等数学上册 同济第7版（用户C）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uH:f4a0decf">
+      <data key="label">大学物理（用户H）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uH:9fcf7830">
+      <data key="label">显示器（用户H）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uI:d03600fa">
+      <data key="label">吉他（用户I）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uF:2a288396">
+      <data key="label">键盘（用户F）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uD:2e92de9d">
+      <data key="label">吹风机（用户D）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uA:2baf8915">
+      <data key="label">台灯（用户A）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uI:3d55a99f">
+      <data key="label">小冰箱（用户I）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uC:3688fefd">
+      <data key="label">收纳箱（用户C）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uK:f0a4daf4">
+      <data key="label">自行车（用户K）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uL:41974e90">
+      <data key="label">自行车（用户L）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uO:5b0045a0">
+      <data key="label">计算器（用户O）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uP:3b901167">
+      <data key="label">耳机（用户P）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uQ:f09ba98f">
+      <data key="label">行李箱（用户Q）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uT:e32d198e">
+      <data key="label">键盘（用户T）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uU:22aaf56e">
+      <data key="label">电风扇（用户U）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uM:da753b2e">
+      <data key="label">兼职家教（用户M）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uN:91d32180">
+      <data key="label">前端开发实习生（用户N）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uN:2598183e">
+      <data key="label">运营实习生（用户N）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uM:15d88463">
+      <data key="label">校园大使（用户M）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uN:5db8d8f8">
+      <data key="label">数据分析实习生（用户N）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uS:80f2b26b">
+      <data key="label">新媒体运营兼职（用户S）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uE:668a7047">
+      <data key="label">打印纸拼单（用户E）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uE:b580108b">
+      <data key="label">奶茶拼单（用户E）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uE:177ac3ad">
+      <data key="label">洗衣液拼单（用户E）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uH:c8ace8ac">
+      <data key="label">中秋读书分享会（用户H）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uN:71f070d1">
+      <data key="label">校园编程马拉松（用户N）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uM:dc4b6e25">
+      <data key="label">求职经验分享会（用户M）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uH:2c8d9053">
+      <data key="label">开源技术分享会（用户H）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+    <node id="item:uM:95755c04">
+      <data key="label">英语角（用户M）</data>
+      <data key="type">Item</data>
+      <data key="confidence">0.92</data>
+    </node>
+
+    <edge source="msg:bb458b80fd38" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:fd20f1bd8999" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:aab69c9f8777" target="seller:用户C">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:970651bae16a" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:67bec644971c" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:cca137364673" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:02318e45bc3b" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:249494ec6fe4" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:0ae58094db37" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:ce98edbab097" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:ee12c64d62e2" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:662e1f19050b" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:161b375eb0ca" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:f6c1b7eefde0" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:b52422994aa8" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:9d4e9eac9d7f" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:f9f1d83d2d94" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:81581604e616" target="seller:用户C">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:26e3c3c47a74" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:fce99ab8e047" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:44ab86fc5272" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:5394ec190e57" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:35ddb33bf92a" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:8f66a8a11310" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:e18b4a3b8c75" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:24003ee3eadd" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:4ac6e8b5d0ed" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:1bd39784dce9" target="seller:用户C">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:159b5d4b646d" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:28291bc315e0" target="seller:用户C">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:4e659b69d933" target="seller:用户K">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:454c72d423f0" target="seller:用户L">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:bc1e63f5db18" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:0e66c58b7989" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:7a624a9ee348" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:ffd774578957" target="seller:用户C">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:7546e36fed68" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:a12162ffaa1b" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:a838569eb5a8" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:c5db39fdae53" target="seller:用户O">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:4b84591fa304" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:9e561b864567" target="seller:用户P">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:d1ed03af47c0" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:29a370377500" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:ec55c400a798" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:760de2ffd872" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:9cff80038fe2" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:2ac5f61e35bb" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:da0543e06a26" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:8a3897c12248" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:6635ad2b5188" target="seller:用户K">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:0fcbb7ee7182" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:c52805335c83" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:a8193f347eea" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:37032d605ff4" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:2beb5a453fb9" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:086b7a46b577" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:4d91a30eebfb" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:856e9df73545" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:d5172a57631b" target="seller:用户C">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:539775f7cf30" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:b42e144af925" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:fe5f4c406ab2" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:e1dcabe2aa93" target="seller:用户O">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:0f563fa60807" target="seller:用户P">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:428f4b68122a" target="seller:用户L">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:1e13aae58031" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:6b6335f28144" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:db6e623a57f5" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:9f6821cc969d" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:ae6afe6e1600" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:db03ed3b2e4a" target="seller:用户C">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:4b1fc62fa250" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:356aef7c09ea" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:e13a804b4043" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:6508fd395506" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:d1e7bfaf6bec" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:d5b281549d4b" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:9ceb754636ac" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:3ce90189d9e1" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:933981158073" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:bd2033c6e74b" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:b7a4612e7852" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:52c49f0fdbb7" target="seller:用户C">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:60ee4558236d" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:1c61059b5710" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:48767c4416a4" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:9b77795ff4ae" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:9685e446e986" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:3584ed783ef4" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:8e251de6d118" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:cc5a9b9d7715" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:9e0030dc3af8" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:207d2fb0a32e" target="seller:用户K">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:db75f7d60f29" target="seller:用户L">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:bc9cba96815b" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:771e96e4ad7d" target="seller:用户O">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:06831cbaa297" target="seller:用户P">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:db95aca792ed" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:2b404ea790f8" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:e6f10ba76084" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:95fdf9192e04" target="seller:用户Q">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:470983d78920" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:ac81c1534c79" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:40b7842655bc" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:26932c63f8b7" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:2e9f30812ae3" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:c3c372a12ad0" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:d3f975a1a8b4" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:e4deaadc2622" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:74ad056e1da9" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:1697d8c0e8c0" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:a29684e9428b" target="seller:用户Q">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:cf1998c700f8" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:565132b1cda6" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:b27166dad8aa" target="seller:用户K">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:99a6124b0871" target="seller:用户R">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:8cc21232fc82" target="seller:用户Q">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:283ac917f76a" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:5f421d40efc6" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:cb2152e4b6b2" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:709ca64adacf" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:7ef663313c3e" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:8dc2f140f82e" target="seller:用户O">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:80989a1b0581" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:8bab7d3dba50" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:16c8f2175768" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:24fab03601bb" target="seller:用户Q">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:97c0f3c85332" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:c43964065f95" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:da1ee6315829" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:c151627c74b5" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:33ddd5f0788d" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:6426085ec6f5" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:032a612c3a3e" target="seller:用户P">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:4ba49052a1c1" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:437da0a19b08" target="seller:用户K">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:6b081e345c13" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:5f3bf11915e3" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:06142d57acda" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:4e588dde734b" target="seller:用户S">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:997237c38ee7" target="seller:用户S">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:3b6cea9374a4" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:6ffedc9d6c0c" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:1060aac7e333" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:8cf4c5d5f20a" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:9092d2e3d3e8" target="seller:用户S">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:e2dda65d29c7" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:33b9c5e2aee3" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:7c3e013bb107" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:5117662b9aeb" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:52168c54822c" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:932a38df9eb2" target="seller:用户S">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:d24aa7b4a37b" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:092e7e056f34" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:546d14566076" target="seller:用户T">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:f30740cc753e" target="seller:用户G">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:b69b18406902" target="seller:用户T">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:8d57d885f968" target="seller:用户U">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:19c55dc8ceb7" target="seller:用户J">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="msg:4d5c4d4509e4" target="seller:用户U">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uA:5956b7f7" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uA:5956b7f7" target="category:二手书">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uA:5956b7f7" target="status:sold">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uA:5956b7f7" target="msg:970651bae16a">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uA:5956b7f7" target="msg:4b84591fa304">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uA:5956b7f7" target="msg:086b7a46b577">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uA:5956b7f7" target="msg:bd2033c6e74b">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uB:3715c54a" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:3715c54a" target="category:二手书">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:3715c54a" target="status:reserved">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:3715c54a" target="msg:249494ec6fe4">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:3715c54a" target="msg:9f6821cc969d">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:3715c54a" target="msg:48767c4416a4">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uF:fdd92614" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:fdd92614" target="category:二手书">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:fdd92614" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:fdd92614" target="msg:ce98edbab097">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:fdd92614" target="msg:4d91a30eebfb">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:fdd92614" target="msg:db6e623a57f5">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:92c285fd" target="seller:用户B">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:92c285fd" target="category:二手书">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:92c285fd" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:92c285fd" target="msg:8f66a8a11310">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:92c285fd" target="msg:0fcbb7ee7182">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uB:92c285fd" target="msg:74ad056e1da9">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uD:99593abf" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uD:99593abf" target="category:二手书">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uD:99593abf" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uD:99593abf" target="msg:bc1e63f5db18">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uD:99593abf" target="msg:e4deaadc2622">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uC:ab4debb8" target="seller:用户C">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uC:ab4debb8" target="category:二手书">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uC:ab4debb8" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uC:ab4debb8" target="msg:ffd774578957">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uC:ab4debb8" target="msg:d5172a57631b">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:f4a0decf" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:f4a0decf" target="category:二手书">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:f4a0decf" target="status:sold">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:f4a0decf" target="msg:760de2ffd872">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:f4a0decf" target="msg:2beb5a453fb9">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uH:9fcf7830" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:9fcf7830" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:9fcf7830" target="status:sold">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:9fcf7830" target="msg:f6c1b7eefde0">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:9fcf7830" target="msg:26e3c3c47a74">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uI:d03600fa" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uI:d03600fa" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uI:d03600fa" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uI:d03600fa" target="msg:b52422994aa8">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uI:d03600fa" target="msg:470983d78920">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:2a288396" target="seller:用户F">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:2a288396" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:2a288396" target="status:sold">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:2a288396" target="msg:fce99ab8e047">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:2a288396" target="msg:ae6afe6e1600">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:2a288396" target="msg:26932c63f8b7">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:2a288396" target="msg:7ef663313c3e">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uF:2a288396" target="msg:6b081e345c13">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uD:2e92de9d" target="seller:用户D">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uD:2e92de9d" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uD:2e92de9d" target="status:sold">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uD:2e92de9d" target="msg:44ab86fc5272">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uD:2e92de9d" target="msg:a8193f347eea">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uA:2baf8915" target="seller:用户A">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uA:2baf8915" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uA:2baf8915" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uA:2baf8915" target="msg:e18b4a3b8c75">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uI:3d55a99f" target="seller:用户I">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uI:3d55a99f" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uI:3d55a99f" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uI:3d55a99f" target="msg:4ac6e8b5d0ed">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uI:3d55a99f" target="msg:470983d78920">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uC:3688fefd" target="seller:用户C">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uC:3688fefd" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uC:3688fefd" target="status:sold">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uC:3688fefd" target="msg:1bd39784dce9">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uC:3688fefd" target="msg:db03ed3b2e4a">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uK:f0a4daf4" target="seller:用户K">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uK:f0a4daf4" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uK:f0a4daf4" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uK:f0a4daf4" target="msg:4e659b69d933">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uK:f0a4daf4" target="msg:207d2fb0a32e">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uL:41974e90" target="seller:用户L">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uL:41974e90" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uL:41974e90" target="status:sold">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uL:41974e90" target="msg:454c72d423f0">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uL:41974e90" target="msg:db75f7d60f29">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uO:5b0045a0" target="seller:用户O">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uO:5b0045a0" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uO:5b0045a0" target="status:sold">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uO:5b0045a0" target="msg:c5db39fdae53">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uO:5b0045a0" target="msg:771e96e4ad7d">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uP:3b901167" target="seller:用户P">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uP:3b901167" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uP:3b901167" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uP:3b901167" target="msg:9e561b864567">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uP:3b901167" target="msg:032a612c3a3e">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uQ:f09ba98f" target="seller:用户Q">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uQ:f09ba98f" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uQ:f09ba98f" target="status:sold">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uQ:f09ba98f" target="msg:95fdf9192e04">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uQ:f09ba98f" target="msg:8cc21232fc82">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uT:e32d198e" target="seller:用户T">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uT:e32d198e" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uT:e32d198e" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uT:e32d198e" target="msg:546d14566076">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uU:22aaf56e" target="seller:用户U">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uU:22aaf56e" target="category:二手物品">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uU:22aaf56e" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uU:22aaf56e" target="msg:8d57d885f968">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:da753b2e" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:da753b2e" target="category:招聘">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:da753b2e" target="status:full">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:da753b2e" target="msg:0e66c58b7989">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:da753b2e" target="msg:cc5a9b9d7715">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uN:91d32180" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:91d32180" target="category:招聘">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:91d32180" target="status:full">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:91d32180" target="msg:7a624a9ee348">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:91d32180" target="msg:565132b1cda6">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uN:2598183e" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:2598183e" target="category:招聘">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:2598183e" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:2598183e" target="msg:e13a804b4043">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:15d88463" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:15d88463" target="category:招聘">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:15d88463" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:15d88463" target="msg:c3c372a12ad0">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:5db8d8f8" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:5db8d8f8" target="category:招聘">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:5db8d8f8" target="status:full">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:5db8d8f8" target="msg:5f3bf11915e3">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:5db8d8f8" target="msg:1060aac7e333">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uS:80f2b26b" target="seller:用户S">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uS:80f2b26b" target="category:招聘">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uS:80f2b26b" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uS:80f2b26b" target="msg:4e588dde734b">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uS:80f2b26b" target="msg:932a38df9eb2">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:668a7047" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:668a7047" target="category:拼单">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:668a7047" target="status:full">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:668a7047" target="msg:d1ed03af47c0">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:668a7047" target="msg:9b77795ff4ae">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uE:b580108b" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:b580108b" target="category:拼单">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:b580108b" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:b580108b" target="msg:3ce90189d9e1">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:177ac3ad" target="seller:用户E">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:177ac3ad" target="category:拼单">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:177ac3ad" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uE:177ac3ad" target="msg:e2dda65d29c7">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:c8ace8ac" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:c8ace8ac" target="category:活动">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:c8ace8ac" target="status:closed">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:c8ace8ac" target="msg:6508fd395506">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:c8ace8ac" target="msg:283ac917f76a">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:c8ace8ac" target="msg:16c8f2175768">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uN:71f070d1" target="seller:用户N">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:71f070d1" target="category:活动">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:71f070d1" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uN:71f070d1" target="msg:d1e7bfaf6bec">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:dc4b6e25" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:dc4b6e25" target="category:活动">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:dc4b6e25" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:dc4b6e25" target="msg:5f421d40efc6">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:dc4b6e25" target="msg:4ba49052a1c1">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:2c8d9053" target="seller:用户H">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:2c8d9053" target="category:活动">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:2c8d9053" target="status:available">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:2c8d9053" target="msg:6ffedc9d6c0c">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uH:2c8d9053" target="msg:52168c54822c">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:95755c04" target="seller:用户M">
+      <data key="label">POSTED_BY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:95755c04" target="category:活动">
+      <data key="label">IN_CATEGORY</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:95755c04" target="status:closed">
+      <data key="label">HAS_STATUS</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:95755c04" target="msg:8cf4c5d5f20a">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.95</data>
+    </edge>
+    <edge source="item:uM:95755c04" target="msg:d24aa7b4a37b">
+      <data key="label">MENTIONED_IN</data>
+      <data key="confidence">0.9</data>
+    </edge>
+    <edge source="item:uA:5956b7f7" target="item:uC:ab4debb8">
+      <data key="label">SIMILAR_TO</data>
+      <data key="confidence">0.8</data>
+    </edge>
+    <edge source="item:uC:ab4debb8" target="item:uA:5956b7f7">
+      <data key="label">SIMILAR_TO</data>
+      <data key="confidence">0.8</data>
+    </edge>
+    <edge source="item:uF:2a288396" target="item:uT:e32d198e">
+      <data key="label">SIMILAR_TO</data>
+      <data key="confidence">0.8</data>
+    </edge>
+    <edge source="item:uT:e32d198e" target="item:uF:2a288396">
+      <data key="label">SIMILAR_TO</data>
+      <data key="confidence">0.8</data>
+    </edge>
+    <edge source="item:uK:f0a4daf4" target="item:uL:41974e90">
+      <data key="label">SIMILAR_TO</data>
+      <data key="confidence">0.8</data>
+    </edge>
+    <edge source="item:uL:41974e90" target="item:uK:f0a4daf4">
+      <data key="label">SIMILAR_TO</data>
+      <data key="confidence">0.8</data>
+    </edge>
+  </graph>
+</graphml>

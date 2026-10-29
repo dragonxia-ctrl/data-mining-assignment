@@ -1,0 +1,112 @@
+[CoverKicker] 数据挖掘课程大作业 · 课题设计文档
+[CoverTitle] 课题五 专业领域问答与计算助手
+[CoverSubtitle] 基于 Semantica 公式知识图谱的摄影计算助手
+[CoverRule] .
+[CoverMeta] 文档版本：v1.0　|　编写日期：2026 年 10 月　|　运行环境：conda env sem（Semantica 0.7.0）
+[TOCTitle] 目　录
+[TOC1] 打开文档后如目录未自动生成，请右键此处选择“更新域”。
+[Heading1] 1 课题分析
+[FirstParagraph] 通用大模型对窄领域公式常常“不会说不知道”，而是编一个看起来很像的公式。摄影曝光与景深就是一个典型：EV、超焦距、景深、闪光指数、ND 档位之间有明确的变量、单位和适用条件，但模型容易把符号、单位或边界条件搞混。本课题把《摄影曝光与景深计算手册》整理成公式知识库，要求回答只引用知识库内容、代入数值真的算出结果、展示计算过程、给出章节页码；知识库没有的必须拒答。
+[BodyText] 目标用户是摄影学习者/爱好者。典型问题：“f/2.8、1/125、ISO 100 的 EV 是多少？”“50mm、f/8、对焦 3m 的景深是多少？”“ND8 是几档？”“这个公式需要哪些参数？”“知识库里有没有医疗剂量公式？”前四个应回答/追问，最后一个必须拒答。
+[Heading1] 2 Semantica 集成设计
+[Heading2] 2.1 四阶段流水线
+[Compact] 阶段
+[Compact] Semantica 组件
+[Compact] 本项目做法
+[Compact] 读进来
+[Compact] FileIngestor、TextSplitter
+[Compact] 读手册 Markdown 与 18 张公式卡
+[Compact] 提炼
+[Compact] 领域规则 + GraphBuilder
+[Compact] 抽 Formula/Variable/Unit/Condition/Source 实体与关系
+[Compact] 连成网
+[Compact] GraphBuilder
+[Compact] 128 实体、238 关系的公式图
+[Compact] 用起来
+[Compact] ContextGraph、ProvenanceManager、导出器
+[Compact] 公式检索、变量/条件邻居、页码溯源、计算、拒答
+[Heading2] 2.2 图 schema
+[Compact] 实体
+[Compact] 示例
+[Compact] 说明
+[Compact] FORMULA
+[Compact] ev100 EV100 曝光值
+[Compact] 名称、表达式、输出符号、关键词
+[Compact] VARIABLE
+[Compact] N 光圈值
+[Compact] 符号、单位、范围、角色
+[Compact] UNIT
+[Compact] f-number、mm、s
+[Compact] 单位
+[Compact] CONDITION
+[Compact] s &lt; H
+[Compact] 适用条件
+[Compact] SOURCE
+[Compact] 手册 §3.2 第 18 页
+[Compact] 章节、页码、引文
+[Compact] <w:tblPr><w:tblStyle w:val="Table" /><w:tblW w:type="auto" w:w="0" /><w:tblLook w:firstRow="1" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0" w:val="0020" /></w:tblPr><w:tblGrid><w:gridCol w:w="2640" /><w:gridCol w:w="2640" /><w:gridCol w:w="2640" /></w:tblGrid><w:tr><w:trPr><w:tblHeader w:val="on" /></w:trPr><w:tc><w:tcPr /><w:p><w:pPr><w:pStyle w:val="Compact" /></w:pPr><w:r><w:rPr><w:rFonts w:hint="eastAsia" /></w:rPr><w:t xml:space="preserve">关系
+[Compact] 方向
+[Compact] 用途
+[Compact] HAS_VARIABLE
+[Compact] Formula → Variable
+[Compact] 找参数
+[Compact] IN_UNIT
+[Compact] Variable → Unit
+[Compact] 单位换算
+[Compact] APPLIES_WHEN
+[Compact] Formula → Condition
+[Compact] 适用条件校验
+[Compact] CITES
+[Compact] Formula → Source
+[Compact] 页码/引文
+[Compact] RELATED_TO
+[Compact] Formula → Formula
+[Compact] 相关公式
+[Heading2] 2.3 为什么中文抽取外挂
+[FirstParagraph] Semantica 默认 NER 依赖英文 spaCy 模型，中文公式手册直接送进去会得到空实体。PPT 第 2 页明确允许“自己写一个抽取方式接上去”。本项目用 src/extract.py 从公式卡生成 Semantica 兼容实体/关系，图构建、查询、溯源全部交给 Semantica。公式的数学求值由独立的 AST 白名单求值器完成，不能用 eval。
+[Heading2] 2.4 调用链
+[SourceCode] kg = GraphBuilder(merge_entities=True).build({    &quot;entities&quot;: formula_entities + variable_entities + unit_entities,    &quot;relationships&quot;: has_variable + in_unit + applies_when + cites,})ctx = ContextGraph(advanced_analytics=True)ctx.add_nodes(nodes); ctx.add_edges(edges)neighbors = ctx.get_neighbors(formula_id, hops=1)lineage = prov.get_lineage(formula_id)
+[FirstParagraph] 检索先用 BM25/公式名/别名锁定候选公式，再用 ContextGraph.get_neighbors(formula_id) 取变量、单位、条件、来源；缺参数时追问，知识库外拒答；数值计算由 AST 求值器完成并逐步展示。
+[Heading1] 3 核心算法与实现
+[Heading2] 3.1 安全求值
+[FirstParagraph] src/calc.py 只允许数字、变量、+ - * / **、括号和 log2/sqrt/abs/min/max/atan；禁止属性访问、下标、Lambda、推导式、导入、比较、布尔表达式；表达式长度和指数有上限；除零、非有限数、范围越界都有可读错误。求值器不使用 Python eval。
+[Heading2] 3.2 公式与单位
+[FirstParagraph] 18 张公式卡覆盖 EV100、EV_ISO、等效曝光、阳光十六、闪光指数、GN_ISO、超焦距、景深近/远/总、放大倍率、FOV、ND 档位、曝光补偿、艾里斑、微距有效光圈、裁切等效焦距/光圈。单位约定：焦距/景深 mm、快门 s、EV 无量纲。曝光补偿采用“EC 正数增加曝光”，即 t_new = t_base × 2^(+EC)；这是调试中修正过的一个符号错误。
+[Heading2] 3.3 检索与拒答
+[FirstParagraph] BM25 + 公式名/别名/变量别名召回；低于阈值或领域外返回“知识库中没有……”，并列出最接近的条目；缺参数时返回缺失变量清单，不猜默认值；适用条件不满足时拒绝计算并说明原因。回答格式：结论、公式、变量、代入、结果（单位/有效数字）、条件、出处（章节/页码/引文）、警告。
+[Heading1] 4 Agent 与工具
+[FirstParagraph] 工具：search_formula、formula_detail、calculate、list_formulas、explain_variable、compare_formulas。Agent 支持规则规划与可选 LLM，最多 6 步；异常捕获写 logs/agent_trace.jsonl；每次调用 record_decision 写 Semantica 审计。批量问答逐条执行，单条失败不中断。
+[Heading1] 5 评测与结果
+[FirstParagraph] 20 条种子题扩展为 60 条（numeric 36、unit_trap 6、formula_query 6、missing_param 6、out_of_scope 3、invalid_input 3）。完整系统用 Semantica 图 + BM25 + AST + 单位/条件校验 + 追问/拒答；基线只做公式名匹配、按出现顺序填数、无单位/条件/拒答/页码。
+[Compact] 指标
+[Compact] 完整系统
+[Compact] 朴素基线
+[Compact] 综合平均分
+[Compact] 1.0
+[Compact] 0.46
+[Compact] 数值准确率
+[Compact] 1.0
+[Compact] 0.6429
+[Compact] 出处页码准确率
+[Compact] 1.0
+[Compact] 0.05
+[Compact] 拒答准确率
+[Compact] 1.0
+[Compact] 0.0
+[Compact] 缺参数追问准确率
+[Compact] 1.0
+[Compact] 0.0
+[Compact] P50 延迟
+[Compact] 12.274 ms
+[Compact] 0.089 ms
+[Compact] P95 延迟
+[Compact] 16.57 ms
+[Compact] 0.153 ms
+[BodyText] 数字来自 eval/results.json 与 eval/report.md 的本次实际运行；公式、页码、手册均为合成示例资料，不代表真实教材。完整系统 60/60，基线在单位陷阱、缺参数、知识库外问题上大量失败。
+[Heading1] 6 复现与结论
+[SourceCode] conda activate sempython main.py buildpython main.py demopython -m unittest discover -s tests -vpython eval/build_eval_set.pypython eval/run_eval.py
+[FirstParagraph] build 生成 kg.json、kg.ttl、kg.graphml、context_graph.json、provenance.db；demo 展示 EV、景深、缺参数追问、知识库外拒答、出处与血链。结论：公式型领域的可信助手必须同时具备“知识库检索、变量/单位约束、安全计算、出处引用、拒答”五件事；Semantica 负责前两件与图查询/溯源，AST 求值器负责计算，二者边界清晰。
+[Heading1] 附录
+[Compact] 目录：main.py、src/{config,extract,semantica_kb,calc,services,agent,cli}.py、data/raw/{formulas.json,library/}、data/knowledge/、eval/、tests/、docs/。
+[Compact] 运行摘要：18 张公式卡、128 实体、238 关系；EV/景深计算正确；缺参数追问；知识库外拒答；每条回答带章节/页码/血链。
+[Compact] 参考资料：课程 PPT、Semantica 0.7.0 源码与文档、项目内 eval/report.md。

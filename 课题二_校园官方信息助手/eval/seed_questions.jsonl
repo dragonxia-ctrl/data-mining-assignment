@@ -1,0 +1,20 @@
+{"id": "q01", "question": "程序设计竞赛的报名截止时间是什么时候？", "task": "detail", "expected_notice_ids": ["p01"], "expected_status": "active", "category": "截止时间"}
+{"id": "q02", "question": "参加程序设计竞赛需要准备哪些材料？", "task": "detail", "expected_notice_ids": ["p01"], "expected_status": "active", "category": "材料"}
+{"id": "q03", "question": "企业实习报名的截止时间是什么时候？", "task": "detail", "expected_notice_ids": ["p02"], "expected_status": "active", "category": "截止时间"}
+{"id": "q04", "question": "企业实习需要提交哪些材料？", "task": "detail", "expected_notice_ids": ["p02"], "expected_status": "active", "category": "材料"}
+{"id": "q05", "question": "期末考试安排和缓考申请截止时间是什么？", "task": "detail", "expected_notice_ids": ["p03"], "expected_status": "active", "category": "考试"}
+{"id": "q06", "question": "秋季校园双选会的时间和地点是什么？", "task": "detail", "expected_notice_ids": ["p04"], "expected_status": "active", "category": "就业"}
+{"id": "q07", "question": "图书馆信息素养讲座还能报名吗？", "task": "expired", "expected_notice_ids": ["p05"], "expected_status": "expired", "category": "过期判断"}
+{"id": "q08", "question": "2028届推免政策宣讲会什么时候举行？", "task": "detail", "expected_notice_ids": ["p06"], "expected_status": "active", "category": "考研"}
+{"id": "q09", "question": "推免预报名需要哪些材料？", "task": "detail", "expected_notice_ids": ["p06"], "expected_status": "active", "category": "材料"}
+{"id": "q10", "question": "暑期社会实践优秀案例征集还能参加吗？", "task": "expired", "expected_notice_ids": ["p07"], "expected_status": "expired", "category": "过期判断"}
+{"id": "q11", "question": "文科唐诗鉴赏讲座适合软件工程专业吗？", "task": "irrelevant", "expected_notice_ids": [], "expected_status": "", "category": "受众过滤"}
+{"id": "q12", "question": "国家励志奖学金申请的截止时间和材料是什么？", "task": "detail", "expected_notice_ids": ["p09"], "expected_status": "active", "category": "奖学金"}
+{"id": "q13", "question": "创新创业训练计划项目怎么申报？", "task": "search", "expected_notice_ids": ["p10"], "expected_status": "active", "category": "竞赛"}
+{"id": "q14", "question": "古典诗词吟诵工作坊的通知在哪里？", "task": "irrelevant", "expected_notice_ids": [], "expected_status": "", "category": "受众过滤"}
+{"id": "q15", "question": "现在有哪些适合软件工程大三学生的通知？", "task": "relevant", "expected_notice_ids": ["p01", "p02", "p03", "p04", "p06", "p09", "p10"], "expected_status": "active", "category": "综合推荐"}
+{"id": "q16", "question": "帮我生成一份按截止时间排序的待办清单。", "task": "todo", "expected_notice_ids": ["p01", "p02", "p03", "p04", "p06", "p09", "p10"], "expected_status": "active", "category": "待办"}
+{"id": "q17", "question": "最近哪些通知的截止时间发生了变化？", "task": "changes", "expected_notice_ids": ["p01", "p05"], "change_types": ["deadline_changed"], "expected_status": "", "category": "变化监测"}
+{"id": "q18", "question": "最近哪些通知的申请材料发生了变化？", "task": "changes", "expected_notice_ids": ["p02"], "change_types": ["materials_changed"], "expected_status": "", "category": "变化监测"}
+{"id": "q19", "question": "医学专业实习有哪些通知？", "task": "irrelevant", "expected_notice_ids": [], "expected_status": "", "category": "受众过滤"}
+{"id": "q20", "question": "航空航天模型大赛的报名通知在哪里？", "task": "irrelevant", "expected_notice_ids": [], "expected_status": "", "category": "无结果"}

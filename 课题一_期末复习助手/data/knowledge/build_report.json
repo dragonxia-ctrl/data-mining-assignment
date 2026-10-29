@@ -1,0 +1,70 @@
+{
+  "namespace": "data_structures_final_review",
+  "entities_in": 33,
+  "relationships_in": 151,
+  "entities_out": 33,
+  "relationships_out": 151,
+  "chunks": 36,
+  "centrality_top": [
+    {
+      "node": "时间复杂度",
+      "score": 0.625
+    },
+    {
+      "node": "遍历",
+      "score": 0.53125
+    },
+    {
+      "node": "树",
+      "score": 0.4375
+    },
+    {
+      "node": "图",
+      "score": 0.4375
+    },
+    {
+      "node": "链表",
+      "score": 0.375
+    },
+    {
+      "node": "二叉树",
+      "score": 0.34375
+    },
+    {
+      "node": "栈",
+      "score": 0.3125
+    },
+    {
+      "node": "队列",
+      "score": 0.3125
+    },
+    {
+      "node": "空间复杂度",
+      "score": 0.3125
+    },
+    {
+      "node": "递归",
+      "score": 0.28125
+    }
+  ],
+  "metrics": {
+    "num_nodes": 33,
+    "num_edges": 126,
+    "entity_count": 33,
+    "relationship_count": 151,
+    "density": 0.23863636363636365,
+    "avg_degree": 7.636363636363637,
+    "max_degree": 20,
+    "min_degree": 2
+  },
+  "export_errors": [],
+  "ingest_errors": [],
+  "files": {
+    "kg.json": true,
+    "kg.ttl": true,
+    "kg.graphml": true,
+    "context_graph.json": true,
+    "provenance.db": true,
+    "chunks.jsonl": true
+  }
+}

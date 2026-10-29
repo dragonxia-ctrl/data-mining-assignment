@@ -1,0 +1,896 @@
+{
+  "notice": {
+    "audience": [
+      "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限",
+      "2024级同学优先"
+    ],
+    "audience_terms": [
+      "软件工程",
+      "计算机科学与技术",
+      "人工智能",
+      "本科生",
+      "2024级"
+    ],
+    "audience_text": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先",
+    "body_text": "关于举办2026年校园程序设计竞赛的通知\n发布时间：2026年10月8日 更新时间：2026年10月30日 来源：本科生院\n各学院、各位同学：\n为培养学生算法设计与工程实践能力，营造校园科技创新氛围，学校决定举办2026年校园程序设计竞赛。现将有关事项通知如下。\n一、参赛对象\n软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。\n二、时间安排\n因报名踊跃，经研究决定，报名截止时间延长至2026年11月22日17:00。\n比赛时间：2026年11月22日9:00。\n三、报名材料\n《2026年校园程序设计竞赛报名表》\n学生证复印件\n个人简历（不超过一页）\n四、报名方式\n请于2026年11月22日前将上述材料交至创新创业楼A301，或将电子版发送至联系邮箱。\n活动地点：创新创业楼A301\n联系人：李老师 电话：010-00000001 邮箱：contest@example.edu.cn",
+    "category": "竞赛",
+    "contact": "联系人：李老师 电话：010-00000001 邮箱：contest@example.edu.cn",
+    "content_hash": "99f5a7b613276f9ddd22783f364c10b97b6b5e2419061171601f3f8b047843ea",
+    "deadline": "2026-11-22T17:00:00",
+    "deadline_text": "因报名踊跃，经研究决定，报名截止时间延长至2026年11月22日17:00。",
+    "event_text": "比赛时间：2026年11月22日9:00。",
+    "event_time": "2026-11-22T09:00:00",
+    "evidence": {
+      "audience": [
+        {
+          "end": 183,
+          "field": "audience",
+          "location": "p[5]",
+          "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+          "start": 139,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": ""
+        }
+      ],
+      "contact": [
+        {
+          "end": 413,
+          "field": "contact",
+          "location": "p[16]",
+          "quote": "联系人：李老师 电话：010-00000001 邮箱：contest@example.edu.cn",
+          "start": 364,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": ""
+        }
+      ],
+      "deadline": [
+        {
+          "end": 229,
+          "field": "deadline",
+          "location": "p[7]",
+          "quote": "因报名踊跃，经研究决定，报名截止时间延长至2026年11月22日17:00。",
+          "start": 191,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": "2026-11-22T17:00:00"
+        }
+      ],
+      "event_time": [
+        {
+          "end": 250,
+          "field": "event_time",
+          "location": "p[8]",
+          "quote": "比赛时间：2026年11月22日9:00",
+          "start": 230,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": "2026-11-22T09:00:00"
+        }
+      ],
+      "location": [
+        {
+          "end": 363,
+          "field": "location",
+          "location": "p[15]",
+          "quote": "创新创业楼A301",
+          "start": 354,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": "创新创业楼A301"
+        }
+      ],
+      "materials": [
+        {
+          "end": 277,
+          "field": "materials",
+          "location": "li[10]",
+          "quote": "《2026年校园程序设计竞赛报名表》",
+          "start": 259,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": "2026年校园程序设计竞赛报名表"
+        },
+        {
+          "end": 284,
+          "field": "materials",
+          "location": "li[11]",
+          "quote": "学生证复印件",
+          "start": 278,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": "学生证复印件"
+        },
+        {
+          "end": 296,
+          "field": "materials",
+          "location": "li[12]",
+          "quote": "个人简历（不超过一页）",
+          "start": 285,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": "个人简历"
+        }
+      ],
+      "organization": [
+        {
+          "end": 0,
+          "field": "organization",
+          "location": "sources.json:publisher",
+          "quote": "本科生院",
+          "start": 0,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": "本科生院"
+        }
+      ],
+      "posted_at": [
+        {
+          "end": 0,
+          "field": "posted_at",
+          "location": "meta[name=publishdate]",
+          "quote": "2026-10-08",
+          "start": 0,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": "2026-10-08T00:00:00"
+        }
+      ],
+      "summary": [
+        {
+          "end": 131,
+          "field": "summary",
+          "location": "p[3]",
+          "quote": "为培养学生算法设计与工程实践能力，营造校园科技创新氛围，学校决定举办2026年校园程序设计竞赛。现将有关事项通知如下。",
+          "start": 72,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": ""
+        }
+      ],
+      "title": [
+        {
+          "end": 20,
+          "field": "title",
+          "location": "h1[0]",
+          "quote": "关于举办2026年校园程序设计竞赛的通知",
+          "start": 0,
+          "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+          "value": ""
+        }
+      ]
+    },
+    "location": "创新创业楼A301",
+    "materials": [
+      "2026年校园程序设计竞赛报名表",
+      "学生证复印件",
+      "个人简历"
+    ],
+    "materials_text": "2026年校园程序设计竞赛报名表、学生证复印件、个人简历",
+    "notice_id": "p01",
+    "organization": "本科生院",
+    "posted_at": "2026-10-08T00:00:00",
+    "posted_text": "2026-10-08",
+    "source_file": "data/raw/pages_v2/p01_undergrad_contest.html",
+    "summary": "为培养学生算法设计与工程实践能力，营造校园科技创新氛围，学校决定举办2026年校园程序设计竞赛。现将有关事项通知如下。",
+    "title": "关于举办2026年校园程序设计竞赛的通知",
+    "topics": [
+      "竞赛"
+    ],
+    "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+    "status": "active",
+    "first_seen": "2026-10-27T09:00:00",
+    "last_seen": "2026-10-27T09:00:00",
+    "updated_at": "2026-10-27T09:00:00"
+  },
+  "evaluation": {
+    "audience_matched": true,
+    "audience": {
+      "matched": true,
+      "score": 1.0,
+      "matched_terms": [
+        "软件工程",
+        "本科生",
+        "2024级",
+        "全体/不限"
+      ],
+      "reason": "受众匹配：通知明确面向软件工程等专业",
+      "conflicts": []
+    },
+    "interest": {
+      "score": 1.0,
+      "matches": [
+        {
+          "interest": "竞赛",
+          "score": 1.0,
+          "topics": [
+            "竞赛"
+          ]
+        }
+      ],
+      "reason": "兴趣命中：竞赛（竞赛）"
+    },
+    "deadline": {
+      "has_deadline": true,
+      "days_left": 27,
+      "overdue_days": 0,
+      "urgency": 0.4,
+      "is_expired": false,
+      "display": "2026-11-22 17:00",
+      "reason": "距截止 27 天"
+    },
+    "completeness": {
+      "score": 1.0,
+      "present": [
+        "title",
+        "audience",
+        "deadline",
+        "materials",
+        "url",
+        "organization",
+        "summary"
+      ],
+      "missing": [],
+      "total": 7
+    },
+    "components": [
+      {
+        "dimension": "受众",
+        "score": 1.0,
+        "weight": 0.35,
+        "reason": "受众匹配：通知明确面向软件工程等专业"
+      },
+      {
+        "dimension": "兴趣",
+        "score": 1.0,
+        "weight": 0.3,
+        "reason": "兴趣命中：竞赛（竞赛）"
+      },
+      {
+        "dimension": "紧急度",
+        "score": 0.4,
+        "weight": 0.2,
+        "reason": "距截止 27 天"
+      },
+      {
+        "dimension": "完整度",
+        "score": 1.0,
+        "weight": 0.15,
+        "reason": "关键字段完整 7/7"
+      }
+    ],
+    "match_score": 0.88,
+    "match_reasons": [
+      "受众匹配：通知明确面向软件工程等专业",
+      "兴趣命中：竞赛（竞赛）",
+      "距截止 27 天",
+      "关键字段完整 7/7"
+    ],
+    "status": "active",
+    "eligible": true,
+    "is_expired": false,
+    "days_left": 27,
+    "deadline_display": "2026-11-22 17:00",
+    "graph_candidate": true,
+    "reason_text": "受众匹配：通知明确面向软件工程等专业；兴趣命中：竞赛（竞赛）；距截止 27 天；关键字段完整 7/7"
+  },
+  "neighbors": [
+    {
+      "id": "deadline:p01",
+      "type": "DEADLINE",
+      "content": "p01 截止 2026-11-22 17:00",
+      "relationship": "DUE_AT",
+      "weight": 0.98,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "因报名踊跃，经研究决定，报名截止时间延长至2026年11月22日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "deadline": "2026-11-22T17:00:00",
+        "content": "p01 截止 2026-11-22 17:00"
+      }
+    },
+    {
+      "id": "org:本科生院",
+      "type": "ORGANIZATION",
+      "content": "本科生院",
+      "relationship": "PUBLISHED_BY",
+      "weight": 0.92,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "本科生院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "content": "本科生院"
+      }
+    },
+    {
+      "id": "aud:软件工程",
+      "type": "AUDIENCE",
+      "content": "软件工程",
+      "relationship": "FOR_AUDIENCE",
+      "weight": 0.9,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "aud:软件工程",
+              "name": "软件工程",
+              "source": "data/raw/pages_v2/p01_undergrad_contest.html"
+            },
+            {
+              "id": "aud:软件工程",
+              "name": "软件工程",
+              "source": "data/raw/pages_v2/p02_college_internship.html"
+            },
+            {
+              "id": "aud:软件工程",
+              "name": "软件工程",
+              "source": "data/raw/pages_v2/p10_innovation_project.html"
+            }
+          ],
+          "merge_count": 3
+        },
+        "content": "软件工程"
+      }
+    },
+    {
+      "id": "aud:计算机科学与技术",
+      "type": "AUDIENCE",
+      "content": "计算机科学与技术",
+      "relationship": "FOR_AUDIENCE",
+      "weight": 0.9,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "content": "计算机科学与技术"
+      }
+    },
+    {
+      "id": "aud:人工智能",
+      "type": "AUDIENCE",
+      "content": "人工智能",
+      "relationship": "FOR_AUDIENCE",
+      "weight": 0.9,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "content": "人工智能"
+      }
+    },
+    {
+      "id": "aud:本科生",
+      "type": "AUDIENCE",
+      "content": "本科生",
+      "relationship": "FOR_AUDIENCE",
+      "weight": 0.9,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages_v2/p01_undergrad_contest.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages_v2/p02_college_internship.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p03_exam_arrangement.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p04_career_fair.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p06_graduate_recommendation.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p07_expired_practice.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p08_humanities_lecture.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p09_scholarship.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages_v2/p10_innovation_project.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages_v2/p11_poetry_workshop.html"
+            }
+          ],
+          "merge_count": 10
+        },
+        "content": "本科生"
+      }
+    },
+    {
+      "id": "aud:2024级",
+      "type": "AUDIENCE",
+      "content": "2024级",
+      "relationship": "FOR_AUDIENCE",
+      "weight": 0.9,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "aud:2024级",
+              "name": "2024级",
+              "source": "data/raw/pages_v2/p01_undergrad_contest.html"
+            },
+            {
+              "id": "aud:2024级",
+              "name": "2024级",
+              "source": "data/raw/pages_v2/p02_college_internship.html"
+            },
+            {
+              "id": "aud:2024级",
+              "name": "2024级",
+              "source": "data/raw/pages/p04_career_fair.html"
+            },
+            {
+              "id": "aud:2024级",
+              "name": "2024级",
+              "source": "data/raw/pages/p06_graduate_recommendation.html"
+            },
+            {
+              "id": "aud:2024级",
+              "name": "2024级",
+              "source": "data/raw/pages_v2/p10_innovation_project.html"
+            }
+          ],
+          "merge_count": 5
+        },
+        "content": "2024级"
+      }
+    },
+    {
+      "id": "mat:2026年校园程序设计竞赛报名表",
+      "type": "MATERIAL",
+      "content": "2026年校园程序设计竞赛报名表",
+      "relationship": "REQUIRES",
+      "weight": 0.94,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "2026年校园程序设计竞赛报名表",
+        "location": "li[10]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "content": "2026年校园程序设计竞赛报名表"
+      }
+    },
+    {
+      "id": "mat:学生证复印件",
+      "type": "MATERIAL",
+      "content": "学生证复印件",
+      "relationship": "REQUIRES",
+      "weight": 0.94,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "学生证复印件",
+        "location": "li[10]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "content": "学生证复印件"
+      }
+    },
+    {
+      "id": "mat:个人简历",
+      "type": "MATERIAL",
+      "content": "个人简历",
+      "relationship": "REQUIRES",
+      "weight": 0.94,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "个人简历",
+        "location": "li[10]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "mat:个人简历",
+              "name": "个人简历",
+              "source": "data/raw/pages_v2/p01_undergrad_contest.html"
+            },
+            {
+              "id": "mat:个人简历",
+              "name": "个人简历",
+              "source": "data/raw/pages_v2/p02_college_internship.html"
+            },
+            {
+              "id": "mat:个人简历",
+              "name": "个人简历",
+              "source": "data/raw/pages/p04_career_fair.html"
+            }
+          ],
+          "merge_count": 3
+        },
+        "content": "个人简历"
+      }
+    },
+    {
+      "id": "topic:竞赛",
+      "type": "TOPIC",
+      "content": "竞赛",
+      "relationship": "ABOUT",
+      "weight": 0.86,
+      "hop": 1,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "竞赛",
+        "location": "p[3]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "topic:竞赛",
+              "name": "竞赛",
+              "source": "data/raw/pages_v2/p01_undergrad_contest.html"
+            },
+            {
+              "id": "topic:竞赛",
+              "name": "竞赛",
+              "source": "data/raw/pages_v2/p10_innovation_project.html"
+            }
+          ],
+          "merge_count": 2
+        },
+        "content": "竞赛"
+      }
+    }
+  ],
+  "relations": {
+    "DUE_AT": [
+      {
+        "id": "deadline:p01",
+        "name": "p01 截止 2026-11-22 17:00",
+        "type": "DEADLINE",
+        "weight": 0.98,
+        "quote": "因报名踊跃，经研究决定，报名截止时间延长至2026年11月22日17:00。"
+      }
+    ],
+    "PUBLISHED_BY": [
+      {
+        "id": "org:本科生院",
+        "name": "本科生院",
+        "type": "ORGANIZATION",
+        "weight": 0.92,
+        "quote": "本科生院"
+      }
+    ],
+    "FOR_AUDIENCE": [
+      {
+        "id": "aud:软件工程",
+        "name": "软件工程",
+        "type": "AUDIENCE",
+        "weight": 0.9,
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。"
+      },
+      {
+        "id": "aud:计算机科学与技术",
+        "name": "计算机科学与技术",
+        "type": "AUDIENCE",
+        "weight": 0.9,
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。"
+      },
+      {
+        "id": "aud:人工智能",
+        "name": "人工智能",
+        "type": "AUDIENCE",
+        "weight": 0.9,
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。"
+      },
+      {
+        "id": "aud:本科生",
+        "name": "本科生",
+        "type": "AUDIENCE",
+        "weight": 0.9,
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。"
+      },
+      {
+        "id": "aud:2024级",
+        "name": "2024级",
+        "type": "AUDIENCE",
+        "weight": 0.9,
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。"
+      }
+    ],
+    "REQUIRES": [
+      {
+        "id": "mat:2026年校园程序设计竞赛报名表",
+        "name": "2026年校园程序设计竞赛报名表",
+        "type": "MATERIAL",
+        "weight": 0.94,
+        "quote": "2026年校园程序设计竞赛报名表"
+      },
+      {
+        "id": "mat:学生证复印件",
+        "name": "学生证复印件",
+        "type": "MATERIAL",
+        "weight": 0.94,
+        "quote": "学生证复印件"
+      },
+      {
+        "id": "mat:个人简历",
+        "name": "个人简历",
+        "type": "MATERIAL",
+        "weight": 0.94,
+        "quote": "个人简历"
+      }
+    ],
+    "ABOUT": [
+      {
+        "id": "topic:竞赛",
+        "name": "竞赛",
+        "type": "TOPIC",
+        "weight": 0.86,
+        "quote": "竞赛"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "entity_id": "p01",
+      "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+      "location": "h1[0]",
+      "quote": "关于举办2026年校园程序设计竞赛的通知",
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "deadline:p01",
+      "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+      "location": "p[7]",
+      "quote": "因报名踊跃，经研究决定，报名截止时间延长至2026年11月22日17:00。",
+      "confidence": 0.98
+    },
+    {
+      "entity_id": "org:本科生院",
+      "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+      "location": "sources.json:publisher",
+      "quote": "本科生院",
+      "confidence": 0.92
+    },
+    {
+      "entity_id": "aud:软件工程",
+      "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+      "location": "p[5]",
+      "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "aud:计算机科学与技术",
+      "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+      "location": "p[5]",
+      "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "mat:2026年校园程序设计竞赛报名表",
+      "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+      "location": "li[10]",
+      "quote": "2026年校园程序设计竞赛报名表",
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "mat:学生证复印件",
+      "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+      "location": "li[10]",
+      "quote": "学生证复印件",
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "topic:竞赛",
+      "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+      "location": "p[3]",
+      "quote": "竞赛",
+      "confidence": 0.86
+    }
+  ],
+  "field_evidence": {
+    "audience": [
+      {
+        "end": 183,
+        "field": "audience",
+        "location": "p[5]",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "start": 139,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": ""
+      }
+    ],
+    "contact": [
+      {
+        "end": 413,
+        "field": "contact",
+        "location": "p[16]",
+        "quote": "联系人：李老师 电话：010-00000001 邮箱：contest@example.edu.cn",
+        "start": 364,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": ""
+      }
+    ],
+    "deadline": [
+      {
+        "end": 229,
+        "field": "deadline",
+        "location": "p[7]",
+        "quote": "因报名踊跃，经研究决定，报名截止时间延长至2026年11月22日17:00。",
+        "start": 191,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": "2026-11-22T17:00:00"
+      }
+    ],
+    "event_time": [
+      {
+        "end": 250,
+        "field": "event_time",
+        "location": "p[8]",
+        "quote": "比赛时间：2026年11月22日9:00",
+        "start": 230,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": "2026-11-22T09:00:00"
+      }
+    ],
+    "location": [
+      {
+        "end": 363,
+        "field": "location",
+        "location": "p[15]",
+        "quote": "创新创业楼A301",
+        "start": 354,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": "创新创业楼A301"
+      }
+    ],
+    "materials": [
+      {
+        "end": 277,
+        "field": "materials",
+        "location": "li[10]",
+        "quote": "《2026年校园程序设计竞赛报名表》",
+        "start": 259,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": "2026年校园程序设计竞赛报名表"
+      },
+      {
+        "end": 284,
+        "field": "materials",
+        "location": "li[11]",
+        "quote": "学生证复印件",
+        "start": 278,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": "学生证复印件"
+      },
+      {
+        "end": 296,
+        "field": "materials",
+        "location": "li[12]",
+        "quote": "个人简历（不超过一页）",
+        "start": 285,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": "个人简历"
+      }
+    ],
+    "organization": [
+      {
+        "end": 0,
+        "field": "organization",
+        "location": "sources.json:publisher",
+        "quote": "本科生院",
+        "start": 0,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": "本科生院"
+      }
+    ],
+    "posted_at": [
+      {
+        "end": 0,
+        "field": "posted_at",
+        "location": "meta[name=publishdate]",
+        "quote": "2026-10-08",
+        "start": 0,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": "2026-10-08T00:00:00"
+      }
+    ],
+    "summary": [
+      {
+        "end": 131,
+        "field": "summary",
+        "location": "p[3]",
+        "quote": "为培养学生算法设计与工程实践能力，营造校园科技创新氛围，学校决定举办2026年校园程序设计竞赛。现将有关事项通知如下。",
+        "start": 72,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": ""
+      }
+    ],
+    "title": [
+      {
+        "end": 20,
+        "field": "title",
+        "location": "h1[0]",
+        "quote": "关于举办2026年校园程序设计竞赛的通知",
+        "start": 0,
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "value": ""
+      }
+    ]
+  }
+}

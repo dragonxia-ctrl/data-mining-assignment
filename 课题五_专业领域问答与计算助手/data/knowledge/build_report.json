@@ -1,0 +1,115 @@
+{
+  "semantica_version": "0.7.0",
+  "graph_builder": {
+    "merge_entities": true,
+    "enable_temporal": true,
+    "entity_resolution": {
+      "similarity_threshold": 0.9
+    }
+  },
+  "entities": 128,
+  "relationships": 238,
+  "chunks": 25,
+  "centrality_top": [
+    {
+      "node": "FORMULA:hyperfocal",
+      "score": 0.11811023622047244
+    },
+    {
+      "node": "FORMULA:dof_near",
+      "score": 0.11811023622047244
+    },
+    {
+      "node": "FORMULA:dof_total",
+      "score": 0.11811023622047244
+    },
+    {
+      "node": "UNIT:mm",
+      "score": 0.11023622047244094
+    },
+    {
+      "node": "FORMULA:equiv_exposure",
+      "score": 0.11023622047244094
+    },
+    {
+      "node": "FORMULA:dof_far",
+      "score": 0.11023622047244094
+    },
+    {
+      "node": "FORMULA:ev100",
+      "score": 0.10236220472440945
+    },
+    {
+      "node": "FORMULA:flash_guide",
+      "score": 0.09448818897637795
+    },
+    {
+      "node": "FORMULA:gn_iso",
+      "score": 0.08661417322834646
+    },
+    {
+      "node": "FORMULA:exposure_compensation",
+      "score": 0.08661417322834646
+    }
+  ],
+  "metrics": {
+    "num_nodes": 128,
+    "num_edges": 224,
+    "entity_count": 128,
+    "relationship_count": 238,
+    "density": 0.027559055118110236,
+    "avg_degree": 3.5,
+    "max_degree": 15,
+    "min_degree": 1
+  },
+  "pipeline": "FileIngestor -> TextSplitter -> rule extraction -> GraphBuilder -> ContextGraph -> ProvenanceManager -> exporters",
+  "extraction": {
+    "formulas": 18,
+    "entities": 129,
+    "relationships": 238,
+    "entity_types": {
+      "UNIT": 9,
+      "FORMULA": 18,
+      "VARIABLE": 36,
+      "CONDITION": 49,
+      "SOURCE": 17
+    },
+    "relationship_types": {
+      "CITES": 18,
+      "HAS_VARIABLE": 66,
+      "IN_UNIT": 54,
+      "APPLIES_WHEN": 67,
+      "RELATED_TO": 33
+    },
+    "source_pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "knowledge_files": [
+    "build_report.json",
+    "chunks.jsonl",
+    "context_graph.json",
+    "extraction_backup.json",
+    "kg.graphml",
+    "kg.json",
+    "kg.ttl",
+    "kg_export.json",
+    "provenance.db"
+  ]
+}

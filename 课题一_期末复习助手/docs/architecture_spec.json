@@ -1,0 +1,27 @@
+{
+  "layout": "layers",
+  "title": "《数据结构》期末复习助手——分层架构",
+  "output": "docs/architecture.png",
+  "layers": [
+    {
+      "label": "交互层",
+      "nodes": ["main.py 命令行", "Agent / ToolRegistry", "8 个工具路由"]
+    },
+    {
+      "label": "业务服务层",
+      "nodes": ["ReviewService", "重点排序 / 提纲", "出题 / 判分", "错题本 / 定位问答"]
+    },
+    {
+      "label": "知识处理层",
+      "nodes": ["SemanticaKB", "extract.py 规则抽取", "别名归一化 / 证据", "BM25 + 图扩展"]
+    },
+    {
+      "label": "Semantica 0.7.0",
+      "nodes": ["FileIngestor\nTextSplitter", "GraphBuilder", "ContextGraph", "Centrality\nGraphAnalyzer", "Provenance\nExporters"]
+    },
+    {
+      "label": "数据与状态",
+      "nodes": ["data/raw\n合成讲义", "data/aliases.json", "data/knowledge\n图谱导出", "SQLite\n作答 / 错题"]
+    }
+  ]
+}

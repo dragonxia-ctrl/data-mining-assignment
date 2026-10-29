@@ -1,0 +1,11 @@
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures\fig_overall_scores.png
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures\fig_category_scores.png
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures\fig_llm_comparison.png
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures\fig_latency.png
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures\fig_ablation.png
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures\fig_retrieval.png
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures\fig_centrality.png
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures\fig_formula_graph.png
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures\fig_architecture.png
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures\fig_pipeline.png
+图表目录：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\figures

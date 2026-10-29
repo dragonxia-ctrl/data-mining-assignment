@@ -1,0 +1,289 @@
+{
+  "version": "2.0",
+  "domain": "摄影光学与曝光计算",
+  "compiled_at": "2026-10-29",
+  "license_notice": "Wikipedia 短引文按 CC BY-SA 4.0 署名；本资料汇编的中文正文、公式卡与代码由项目组编写。",
+  "sources": [
+    {
+      "id": "wiki-ev",
+      "title": "Exposure value",
+      "url": "https://en.wikipedia.org/wiki/Exposure_value",
+      "revision": "1352562239",
+      "revision_timestamp": "2026-05-04T23:22:25Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-film-speed",
+      "title": "Film speed",
+      "url": "https://en.wikipedia.org/wiki/Film_speed",
+      "revision": "1380396877",
+      "revision_timestamp": "2026-10-15T14:02:00Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-exposure-comp",
+      "title": "Exposure compensation",
+      "url": "https://en.wikipedia.org/wiki/Exposure_compensation",
+      "revision": "1353451349",
+      "revision_timestamp": "2026-05-10T10:36:30Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-nd",
+      "title": "Neutral-density filter",
+      "url": "https://en.wikipedia.org/wiki/Neutral-density_filter",
+      "revision": "1375258421",
+      "revision_timestamp": "2026-09-16T19:13:46Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-guide-number",
+      "title": "Guide number",
+      "url": "https://en.wikipedia.org/wiki/Guide_number",
+      "revision": "1329809850",
+      "revision_timestamp": "2025-12-28T02:30:49Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-sunny16",
+      "title": "Sunny 16 rule",
+      "url": "https://en.wikipedia.org/wiki/Sunny_16_rule",
+      "revision": "1382475636",
+      "revision_timestamp": "2026-10-28T22:11:02Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-hyperfocal",
+      "title": "Hyperfocal distance",
+      "url": "https://en.wikipedia.org/wiki/Hyperfocal_distance",
+      "revision": "1382493010",
+      "revision_timestamp": "2026-10-28T23:47:53Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-dof",
+      "title": "Depth of field",
+      "url": "https://en.wikipedia.org/wiki/Depth_of_field",
+      "revision": "1380387295",
+      "revision_timestamp": "2026-10-15T12:51:07Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-coc",
+      "title": "Circle of confusion",
+      "url": "https://en.wikipedia.org/wiki/Circle_of_confusion",
+      "revision": "1335590423",
+      "revision_timestamp": "2026-01-30T02:11:13Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-magnification",
+      "title": "Magnification",
+      "url": "https://en.wikipedia.org/wiki/Magnification",
+      "revision": "1378623210",
+      "revision_timestamp": "2026-10-05T08:05:28Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-aov",
+      "title": "Angle of view (photography)",
+      "url": "https://en.wikipedia.org/wiki/Angle_of_view_(photography)",
+      "revision": "1378348648",
+      "revision_timestamp": "2026-10-04T02:36:18Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-crop",
+      "title": "Crop factor",
+      "url": "https://en.wikipedia.org/wiki/Crop_factor",
+      "revision": "1353669730",
+      "revision_timestamp": "2026-05-11T17:34:24Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-airy",
+      "title": "Airy disk",
+      "url": "https://en.wikipedia.org/wiki/Airy_disk",
+      "revision": "1369075623",
+      "revision_timestamp": "2026-08-12T19:18:58Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-luminance",
+      "title": "Luminance",
+      "url": "https://en.wikipedia.org/wiki/Luminance",
+      "revision": "1336553476",
+      "revision_timestamp": "2026-02-04T12:38:07Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-exposure",
+      "title": "Exposure (photography)",
+      "url": "https://en.wikipedia.org/wiki/Exposure_(photography)",
+      "revision": "1361908989",
+      "revision_timestamp": "2026-06-30T20:08:51Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-fnumber",
+      "title": "F-number",
+      "url": "https://en.wikipedia.org/wiki/F-number",
+      "revision": "1373665070",
+      "revision_timestamp": "2026-09-07T04:57:39Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-largeformat",
+      "title": "Large format",
+      "url": "https://en.wikipedia.org/wiki/Large_format",
+      "revision": "1381315728",
+      "revision_timestamp": "2026-10-21T15:21:19Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-viewcamera",
+      "title": "View camera",
+      "url": "https://en.wikipedia.org/wiki/View_camera",
+      "revision": "1377503754",
+      "revision_timestamp": "2026-09-29T19:03:58Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-diffraction",
+      "title": "Diffraction-limited system",
+      "url": "https://en.wikipedia.org/wiki/Diffraction-limited_system",
+      "revision": "1381257458",
+      "revision_timestamp": "2026-10-21T02:21:59Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-bellows",
+      "title": "Bellows (photography)",
+      "url": "https://en.wikipedia.org/wiki/Bellows_(photography)",
+      "revision": "1352849199",
+      "revision_timestamp": "2026-05-06T16:09:04Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-astro",
+      "title": "Astrophotography",
+      "url": "https://en.wikipedia.org/wiki/Astrophotography",
+      "revision": "1382400159",
+      "revision_timestamp": "2026-10-28T14:27:43Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-reciprocity",
+      "title": "Reciprocity (photography)",
+      "url": "https://en.wikipedia.org/wiki/Reciprocity_(photography)",
+      "revision": "1371030548",
+      "revision_timestamp": "2026-08-24T05:26:40Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-shutter",
+      "title": "Shutter speed",
+      "url": "https://en.wikipedia.org/wiki/Shutter_speed",
+      "revision": "1382495283",
+      "revision_timestamp": "2026-10-29T00:00:16Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    },
+    {
+      "id": "wiki-inverse-square",
+      "title": "Inverse-square law",
+      "url": "https://en.wikipedia.org/wiki/Inverse-square_law",
+      "revision": "1378810909",
+      "revision_timestamp": "2026-10-06T06:49:50Z",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-10-29",
+      "language": "en",
+      "note": "Wikipedia 条目；仅引用短句并署名，公式与解释由本项目重写。"
+    }
+  ],
+  "standards": [
+    {
+      "id": "iso-2720",
+      "title": "ISO 2720:1974 Photography — General purpose photographic exposure meters (photoelectric type) — Guide to product specification",
+      "note": "EV 与测光校准常数的标准背景，未直接复制原文。"
+    },
+    {
+      "id": "iso-12232",
+      "title": "ISO 12232:2019 Photography — Digital still cameras — Determination of exposure index, ISO speed ratings, standard output sensitivity, and recommended exposure index",
+      "note": "ISO 感光度定义背景，未直接复制原文。"
+    },
+    {
+      "id": "iso-517",
+      "title": "ISO 517:2008 Photography — Apertures and related properties pertaining to photographic lenses — Designations and measurements",
+      "note": "光圈值标记背景，未直接复制原文。"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "input": "data\\batch_example.jsonl",
+  "total": 5,
+  "success": 5,
+  "failed": 0,
+  "records": [
+    {
+      "input": "data\\batch_example.jsonl",
+      "line": 1,
+      "tool": "recommend",
+      "ok": true,
+      "error": null,
+      "summary": {
+        "recommendations": [
+          {
+            "dish_id": "D01",
+            "name": "香煎鸡胸西兰花糙米饭",
+            "score": 0.8485
+          },
+          {
+            "dish_id": "D35",
+            "name": "蘑菇蔬菜汤",
+            "score": 0.7548
+          },
+          {
+            "dish_id": "D23",
+            "name": "玉米排骨汤",
+            "score": 0.7659
+          }
+        ],
+        "no_result": false
+      }
+    },
+    {
+      "input": "data\\batch_example.jsonl",
+      "line": 2,
+      "tool": "explain_dish",
+      "ok": true,
+      "error": null,
+      "summary": {
+        "dish": {
+          "dish_id": "D04",
+          "name": "宫保鸡丁盖饭"
+        }
+      }
+    },
+    {
+      "input": "data\\batch_example.jsonl",
+      "line": 3,
+      "tool": "search_menu",
+      "ok": true,
+      "error": null,
+      "summary": {
+        "items": [
+          "D13",
+          "D02",
+          "D23",
+          "D14",
+          "D24"
+        ]
+      }
+    },
+    {
+      "input": "data\\batch_example.jsonl",
+      "line": 4,
+      "tool": "make_order_slip",
+      "ok": true,
+      "error": null,
+      "summary": {
+        "order_id": "ORD-20261027140459925642",
+        "total": 24.0,
+        "items": [
+          "D01",
+          "D35"
+        ]
+      }
+    },
+    {
+      "input": "data\\batch_example.jsonl",
+      "line": 5,
+      "tool": "show_history",
+      "ok": true,
+      "error": null,
+      "summary": {
+        "blacklist": [],
+        "history_count": 1
+      }
+    }
+  ]
+}

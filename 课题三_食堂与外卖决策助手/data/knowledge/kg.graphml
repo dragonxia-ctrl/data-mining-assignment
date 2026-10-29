@@ -1,0 +1,1993 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns
+         http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+
+  <key id="label" for="all" attr.name="label" attr.type="string"/>
+  <key id="type" for="node" attr.name="type" attr.type="string"/>
+  <key id="confidence" for="all" attr.name="confidence" attr.type="double"/>
+
+  <graph id="G" edgedefault="directed">
+
+    <node id="TAG:清淡">
+      <data key="label">清淡</data>
+      <data key="type">Tag</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="TAG:高蛋白">
+      <data key="label">高蛋白</data>
+      <data key="type">Tag</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="TAG:主食">
+      <data key="label">主食</data>
+      <data key="type">Tag</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:鸡胸肉">
+      <data key="label">鸡胸肉</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:西兰花">
+      <data key="label">西兰花</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:糙米">
+      <data key="label">糙米</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:橄榄油">
+      <data key="label">橄榄油</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="TAG:素食">
+      <data key="label">素食</data>
+      <data key="type">Tag</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:番茄">
+      <data key="label">番茄</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ALLERGEN:大豆">
+      <data key="label">大豆</data>
+      <data key="type">Allergen</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:香菇">
+      <data key="label">香菇</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:米饭">
+      <data key="label">米饭</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:青菜">
+      <data key="label">青菜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:小麦面">
+      <data key="label">小麦面</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ALLERGEN:麸质">
+      <data key="label">麸质</data>
+      <data key="type">Allergen</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="TAG:辣">
+      <data key="label">辣</data>
+      <data key="type">Tag</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ALLERGEN:花生">
+      <data key="label">花生</data>
+      <data key="type">Allergen</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:黄瓜">
+      <data key="label">黄瓜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:干辣椒">
+      <data key="label">干辣椒</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:牛肉">
+      <data key="label">牛肉</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:香菜">
+      <data key="label">香菜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:辣椒油">
+      <data key="label">辣椒油</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:白芝麻">
+      <data key="label">白芝麻</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ALLERGEN:芝麻">
+      <data key="label">芝麻</data>
+      <data key="type">Allergen</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="TAG:饮品">
+      <data key="label">饮品</data>
+      <data key="type">Tag</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:黄豆">
+      <data key="label">黄豆</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:水">
+      <data key="label">水</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:花椒">
+      <data key="label">花椒</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:葱">
+      <data key="label">葱</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ALLERGEN:鸡蛋">
+      <data key="label">鸡蛋</data>
+      <data key="type">Allergen</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ALLERGEN:牛奶">
+      <data key="label">牛奶</data>
+      <data key="type">Allergen</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:生菜">
+      <data key="label">生菜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:花生酱">
+      <data key="label">花生酱</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:辣椒">
+      <data key="label">辣椒</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="TAG:低脂">
+      <data key="label">低脂</data>
+      <data key="type">Tag</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:鸡蛋">
+      <data key="label">鸡蛋</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:淀粉">
+      <data key="label">淀粉</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:花生碎">
+      <data key="label">花生碎</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:醋">
+      <data key="label">醋</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:胡萝卜">
+      <data key="label">胡萝卜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:蒜">
+      <data key="label">蒜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:玉米">
+      <data key="label">玉米</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:照烧汁">
+      <data key="label">照烧汁</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:燕麦">
+      <data key="label">燕麦</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:洋葱">
+      <data key="label">洋葱</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="ING:鸡腿肉">
+      <data key="label">鸡腿肉</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="VENUE:V1">
+      <data key="label">青禾食堂·轻食窗口</data>
+      <data key="type">Venue</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="VENUE:V2">
+      <data key="label">红椒食堂·风味窗口</data>
+      <data key="type">Venue</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="VENUE:V3">
+      <data key="label">南苑食堂·面点窗口</data>
+      <data key="type">Venue</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="VENUE:V4">
+      <data key="label">暖巷外卖·家常小馆</data>
+      <data key="type">Venue</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="VENUE:V5">
+      <data key="label">轻卡外卖·能量碗</data>
+      <data key="type">Venue</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="VENUE:V6">
+      <data key="label">豆香外卖·素食铺</data>
+      <data key="type">Venue</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D01">
+      <data key="label">香煎鸡胸西兰花糙米饭</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D02">
+      <data key="label">番茄豆腐菌菇汤饭</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:北豆腐">
+      <data key="label">北豆腐</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D03">
+      <data key="label">香菇青菜面</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D04">
+      <data key="label">宫保鸡丁盖饭</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:鸡丁">
+      <data key="label">鸡丁</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:花生米">
+      <data key="label">花生米</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D05">
+      <data key="label">香菜拌牛肉</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D06">
+      <data key="label">现磨豆浆</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D07">
+      <data key="label">水煮牛肉</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:豆芽">
+      <data key="label">豆芽</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D08">
+      <data key="label">麻婆豆腐</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:豆腐">
+      <data key="label">豆腐</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:豆瓣酱">
+      <data key="label">豆瓣酱</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D09">
+      <data key="label">香辣鸡腿堡</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:鸡腿">
+      <data key="label">鸡腿</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:汉堡面包">
+      <data key="label">汉堡面包</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D10">
+      <data key="label">花生酱拌面</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:面条">
+      <data key="label">面条</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D11">
+      <data key="label">青椒土豆丝</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:土豆">
+      <data key="label">土豆</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:青椒">
+      <data key="label">青椒</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:米醋">
+      <data key="label">米醋</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D12">
+      <data key="label">香菜豆腐羹</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:内酯豆腐">
+      <data key="label">内酯豆腐</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D13">
+      <data key="label">牛肉拉面</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:拉面">
+      <data key="label">拉面</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:白萝卜">
+      <data key="label">白萝卜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D14">
+      <data key="label">番茄鸡蛋面</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D15">
+      <data key="label">素三鲜水饺</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:饺子皮">
+      <data key="label">饺子皮</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:韭菜">
+      <data key="label">韭菜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:木耳">
+      <data key="label">木耳</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D16">
+      <data key="label">酸辣粉</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:红薯粉">
+      <data key="label">红薯粉</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D17">
+      <data key="label">卤肉饭</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:猪肉">
+      <data key="label">猪肉</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:卤汁">
+      <data key="label">卤汁</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D18">
+      <data key="label">豆浆油条套餐</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:面粉">
+      <data key="label">面粉</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:食用油">
+      <data key="label">食用油</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D19">
+      <data key="label">番茄牛腩饭</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:牛腩">
+      <data key="label">牛腩</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D20">
+      <data key="label">清炒时蔬</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:时令蔬菜">
+      <data key="label">时令蔬菜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D21">
+      <data key="label">小炒黄牛肉</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:芹菜">
+      <data key="label">芹菜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:小米椒">
+      <data key="label">小米椒</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:酱油">
+      <data key="label">酱油</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D22">
+      <data key="label">香菜花生拌鸡丝</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D23">
+      <data key="label">玉米排骨汤</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:排骨">
+      <data key="label">排骨</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:姜">
+      <data key="label">姜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:枸杞">
+      <data key="label">枸杞</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D24">
+      <data key="label">酸梅汤</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:乌梅">
+      <data key="label">乌梅</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:山楂">
+      <data key="label">山楂</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:冰糖">
+      <data key="label">冰糖</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D25">
+      <data key="label">香煎鸡胸藜麦碗</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:藜麦">
+      <data key="label">藜麦</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:牛油果">
+      <data key="label">牛油果</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D26">
+      <data key="label">照烧三文鱼饭</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:三文鱼">
+      <data key="label">三文鱼</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ALLERGEN:海鲜">
+      <data key="label">海鲜</data>
+      <data key="type">Allergen</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D27">
+      <data key="label">低脂牛肉沙拉</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:圣女果">
+      <data key="label">圣女果</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:油醋汁">
+      <data key="label">油醋汁</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D28">
+      <data key="label">辣味鸡胸意面</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:意大利面">
+      <data key="label">意大利面</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:番茄酱">
+      <data key="label">番茄酱</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:帕玛森奶酪">
+      <data key="label">帕玛森奶酪</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D29">
+      <data key="label">花生酱香蕉奶昔</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:香蕉">
+      <data key="label">香蕉</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:牛奶">
+      <data key="label">牛奶</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D30">
+      <data key="label">时蔬豆腐羹</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:嫩豆腐">
+      <data key="label">嫩豆腐</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D31">
+      <data key="label">素炒西兰花</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D32">
+      <data key="label">杂粮饭配烤南瓜</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:南瓜">
+      <data key="label">南瓜</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:鹰嘴豆">
+      <data key="label">鹰嘴豆</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D33">
+      <data key="label">香菜豆干拌面</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:豆干">
+      <data key="label">豆干</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D34">
+      <data key="label">花生豆浆</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:花生">
+      <data key="label">花生</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D35">
+      <data key="label">蘑菇蔬菜汤</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:蘑菇">
+      <data key="label">蘑菇</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:香草">
+      <data key="label">香草</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D36">
+      <data key="label">咖喱鸡饭（过敏原待确认）</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="ING:咖喱酱">
+      <data key="label">咖喱酱</data>
+      <data key="type">Ingredient</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="DISH:D37">
+      <data key="label">照烧鸡腿饭（过敏原待确认）</data>
+      <data key="type">Dish</data>
+      <data key="confidence">0.99</data>
+    </node>
+
+    <edge source="DISH:D01" target="VENUE:V1">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D01" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D01" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D01" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D01" target="ING:鸡胸肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D01" target="ING:西兰花">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D01" target="ING:糙米">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D01" target="ING:橄榄油">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D02" target="VENUE:V1">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D02" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D02" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D02" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D02" target="ING:番茄">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D02" target="ING:北豆腐">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:北豆腐" target="ALLERGEN:大豆">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D02" target="ING:香菇">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D02" target="ING:米饭">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D03" target="VENUE:V1">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D03" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D03" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D03" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D03" target="ING:香菇">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D03" target="ING:青菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D03" target="ING:小麦面">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:小麦面" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D04" target="VENUE:V1">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D04" target="TAG:辣">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D04" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D04" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D04" target="ING:鸡丁">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D04" target="ING:花生米">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:花生米" target="ALLERGEN:花生">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D04" target="ING:黄瓜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D04" target="ING:米饭">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D04" target="ING:干辣椒">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D05" target="VENUE:V1">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D05" target="TAG:辣">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D05" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D05" target="ING:牛肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D05" target="ING:香菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D05" target="ING:辣椒油">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D05" target="ING:白芝麻">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:白芝麻" target="ALLERGEN:芝麻">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D06" target="VENUE:V1">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D06" target="TAG:饮品">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D06" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D06" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D06" target="ING:黄豆">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:黄豆" target="ALLERGEN:大豆">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D06" target="ING:水">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D07" target="VENUE:V2">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D07" target="TAG:辣">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D07" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D07" target="ING:牛肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D07" target="ING:豆芽">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D07" target="ING:干辣椒">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D07" target="ING:花椒">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D07" target="ING:香菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D08" target="VENUE:V2">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D08" target="TAG:辣">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D08" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D08" target="ING:豆腐">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:豆腐" target="ALLERGEN:大豆">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D08" target="ING:豆瓣酱">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:豆瓣酱" target="ALLERGEN:大豆">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:豆瓣酱" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D08" target="ING:花椒">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D08" target="ING:葱">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D09" target="VENUE:V2">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D09" target="TAG:辣">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D09" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D09" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D09" target="ING:鸡腿">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D09" target="ING:汉堡面包">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:汉堡面包" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:汉堡面包" target="ALLERGEN:鸡蛋">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:汉堡面包" target="ALLERGEN:牛奶">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D09" target="ING:生菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D09" target="ING:花生酱">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:花生酱" target="ALLERGEN:花生">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D09" target="ING:辣椒">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D10" target="VENUE:V2">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D10" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D10" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D10" target="ING:面条">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:面条" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D10" target="ING:花生酱">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D10" target="ING:黄瓜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D10" target="ING:白芝麻">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D11" target="VENUE:V2">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D11" target="TAG:辣">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D11" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D11" target="TAG:低脂">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D11" target="ING:土豆">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D11" target="ING:青椒">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D11" target="ING:米醋">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D12" target="VENUE:V2">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D12" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D12" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D12" target="ING:内酯豆腐">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:内酯豆腐" target="ALLERGEN:大豆">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D12" target="ING:香菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D12" target="ING:鸡蛋">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:鸡蛋" target="ALLERGEN:鸡蛋">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D12" target="ING:淀粉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D13" target="VENUE:V3">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D13" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D13" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D13" target="ING:牛肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D13" target="ING:拉面">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:拉面" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D13" target="ING:香菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D13" target="ING:白萝卜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D13" target="ING:葱">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D14" target="VENUE:V3">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D14" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D14" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D14" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D14" target="ING:番茄">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D14" target="ING:鸡蛋">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D14" target="ING:小麦面">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D14" target="ING:青菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D15" target="VENUE:V3">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D15" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D15" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D15" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D15" target="ING:饺子皮">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:饺子皮" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D15" target="ING:韭菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D15" target="ING:鸡蛋">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D15" target="ING:木耳">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D15" target="ING:香菇">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D16" target="VENUE:V3">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D16" target="TAG:辣">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D16" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D16" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D16" target="ING:红薯粉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D16" target="ING:花生碎">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:花生碎" target="ALLERGEN:花生">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D16" target="ING:香菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D16" target="ING:醋">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D16" target="ING:辣椒油">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D17" target="VENUE:V3">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D17" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D17" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D17" target="ING:猪肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D17" target="ING:米饭">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D17" target="ING:卤汁">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:卤汁" target="ALLERGEN:大豆">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:卤汁" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D17" target="ING:青菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D17" target="ING:鸡蛋">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D18" target="VENUE:V3">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D18" target="TAG:饮品">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D18" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D18" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D18" target="ING:黄豆">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D18" target="ING:面粉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:面粉" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D18" target="ING:食用油">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D19" target="VENUE:V4">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D19" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D19" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D19" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D19" target="ING:牛腩">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D19" target="ING:番茄">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D19" target="ING:米饭">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D19" target="ING:胡萝卜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D20" target="VENUE:V4">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D20" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D20" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D20" target="TAG:低脂">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D20" target="ING:时令蔬菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D20" target="ING:蒜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D20" target="ING:橄榄油">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D21" target="VENUE:V4">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D21" target="TAG:辣">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D21" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D21" target="ING:牛肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D21" target="ING:芹菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D21" target="ING:小米椒">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D21" target="ING:香菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D21" target="ING:酱油">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:酱油" target="ALLERGEN:大豆">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:酱油" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D22" target="VENUE:V4">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D22" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D22" target="TAG:辣">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D22" target="ING:鸡胸肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D22" target="ING:香菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D22" target="ING:花生碎">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D22" target="ING:白芝麻">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D22" target="ING:辣椒油">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D23" target="VENUE:V4">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D23" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D23" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D23" target="ING:玉米">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D23" target="ING:排骨">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D23" target="ING:姜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D23" target="ING:枸杞">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D24" target="VENUE:V4">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D24" target="TAG:饮品">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D24" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D24" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D24" target="ING:乌梅">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D24" target="ING:山楂">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D24" target="ING:冰糖">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D25" target="VENUE:V5">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D25" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D25" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D25" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D25" target="ING:鸡胸肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D25" target="ING:藜麦">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D25" target="ING:生菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D25" target="ING:牛油果">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D25" target="ING:橄榄油">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D26" target="VENUE:V5">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D26" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D26" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D26" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D26" target="ING:三文鱼">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:三文鱼" target="ALLERGEN:海鲜">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D26" target="ING:米饭">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D26" target="ING:西兰花">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D26" target="ING:照烧汁">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:照烧汁" target="ALLERGEN:大豆">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:照烧汁" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D27" target="VENUE:V5">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D27" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D27" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D27" target="TAG:低脂">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D27" target="ING:牛肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D27" target="ING:生菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D27" target="ING:圣女果">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D27" target="ING:玉米">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D27" target="ING:油醋汁">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D28" target="VENUE:V5">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D28" target="TAG:辣">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D28" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D28" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D28" target="ING:鸡胸肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D28" target="ING:意大利面">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:意大利面" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D28" target="ING:辣椒">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D28" target="ING:番茄酱">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D28" target="ING:帕玛森奶酪">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:帕玛森奶酪" target="ALLERGEN:牛奶">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D29" target="VENUE:V5">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D29" target="TAG:饮品">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D29" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D29" target="ING:香蕉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D29" target="ING:牛奶">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:牛奶" target="ALLERGEN:牛奶">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D29" target="ING:花生酱">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D29" target="ING:燕麦">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:燕麦" target="ALLERGEN:麸质">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D30" target="VENUE:V5">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D30" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D30" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D30" target="ING:嫩豆腐">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:嫩豆腐" target="ALLERGEN:大豆">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D30" target="ING:西兰花">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D30" target="ING:胡萝卜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D30" target="ING:淀粉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D31" target="VENUE:V6">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D31" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D31" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D31" target="TAG:低脂">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D31" target="ING:西兰花">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D31" target="ING:蒜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D31" target="ING:橄榄油">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D32" target="VENUE:V6">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D32" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D32" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D32" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D32" target="ING:糙米">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D32" target="ING:燕麦">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D32" target="ING:南瓜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D32" target="ING:鹰嘴豆">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D33" target="VENUE:V6">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D33" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D33" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D33" target="ING:小麦面">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D33" target="ING:豆干">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:豆干" target="ALLERGEN:大豆">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D33" target="ING:香菜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D33" target="ING:醋">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D34" target="VENUE:V6">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D34" target="TAG:饮品">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D34" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D34" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D34" target="ING:黄豆">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D34" target="ING:花生">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="ING:花生" target="ALLERGEN:花生">
+      <data key="label">HAS_ALLERGEN</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D34" target="ING:水">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D35" target="VENUE:V6">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D35" target="TAG:清淡">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D35" target="TAG:素食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D35" target="TAG:低脂">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D35" target="ING:蘑菇">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D35" target="ING:胡萝卜">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D35" target="ING:洋葱">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D35" target="ING:香草">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D36" target="VENUE:V6">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D36" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D36" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D36" target="ING:鸡腿肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D36" target="ING:米饭">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D36" target="ING:咖喱酱">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D36" target="ING:洋葱">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D37" target="VENUE:V5">
+      <data key="label">SERVED_AT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D37" target="TAG:高蛋白">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D37" target="TAG:主食">
+      <data key="label">HAS_TAG</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D37" target="ING:鸡腿肉">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D37" target="ING:米饭">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D37" target="ING:照烧汁">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="DISH:D37" target="ING:西兰花">
+      <data key="label">CONTAINS</data>
+      <data key="confidence">0.99</data>
+    </edge>
+  </graph>
+</graphml>

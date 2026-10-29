@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-10-29T05:59:14+00:00",
+  "python": "3.12.15",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "semantica": "0.7.0",
+  "commands": [
+    "python tools/validate_data.py",
+    "python main.py build",
+    "python -m unittest discover -s tests -v",
+    "python main.py demo",
+    "python eval/build_eval_set.py",
+    "python eval/run_eval.py",
+    "python eval/build_challenge_set.py",
+    "python eval/run_challenge.py",
+    "python eval/run_retrieval_eval.py",
+    "python eval/run_ablation.py",
+    "python eval/run_robustness.py",
+    "python eval/run_llm_baseline.py --mode both --sleep 0.1",
+    "python tools/make_figures.py",
+    "python tools/build_eval_record.py",
+    "python tools/make_docx.py",
+    "python tools/build_corpus_pdf.py"
+  ],
+  "main_eval": {
+    "avg_score": 1.0,
+    "strict_accuracy": 1.0,
+    "p50_ms": 28.755,
+    "p95_ms": 122.203
+  },
+  "note": "运行清单；结果数字以 eval/results.json 为准。"
+}

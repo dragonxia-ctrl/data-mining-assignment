@@ -1,0 +1,5174 @@
+{
+  "meta": {
+    "generated_at": "2026-10-27T22:40:03+08:00",
+    "question_count": 60,
+    "seed_count": 20,
+    "data_nature": "synthetic course notes; example evaluation only",
+    "score_formula": "0.6*answer_keyword_coverage + 0.4*source_correct",
+    "accuracy_threshold": 0.8,
+    "systems": [
+      "full",
+      "keyword_retrieval",
+      "no_graph",
+      "no_provenance"
+    ],
+    "system_labels": {
+      "full": "完整系统",
+      "keyword_retrieval": "基线：关键词检索",
+      "no_graph": "基线：无图扩展（BM25）",
+      "no_provenance": "基线：无溯源"
+    },
+    "semantica_graph": {
+      "entities": 33,
+      "relationships": 151,
+      "chunks": 36
+    }
+  },
+  "systems": {
+    "full": {
+      "question_count": 60,
+      "average_score": 1.0,
+      "accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "source_accuracy": 1.0,
+      "avg_latency_ms": 9.894,
+      "p50_latency_ms": 6.938,
+      "p95_latency_ms": 19.771,
+      "per_category": {
+        "alias": {
+          "count": 6,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        },
+        "bad_input": {
+          "count": 3,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        },
+        "definition": {
+          "count": 12,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        },
+        "importance": {
+          "count": 6,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        },
+        "location": {
+          "count": 9,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        },
+        "multi_constraint": {
+          "count": 12,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        },
+        "prerequisite": {
+          "count": 6,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        },
+        "refusal": {
+          "count": 6,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        }
+      }
+    },
+    "keyword_retrieval": {
+      "question_count": 60,
+      "average_score": 0.5817,
+      "accuracy": 0.4667,
+      "answer_accuracy": 0.5917,
+      "source_accuracy": 0.5667,
+      "avg_latency_ms": 0.425,
+      "p50_latency_ms": 0.416,
+      "p95_latency_ms": 0.716,
+      "per_category": {
+        "alias": {
+          "count": 6,
+          "average_score": 0.2,
+          "accuracy": 0.0,
+          "answer_accuracy": 0.3333,
+          "source_accuracy": 0.0
+        },
+        "bad_input": {
+          "count": 3,
+          "average_score": 0.3333,
+          "accuracy": 0.3333,
+          "answer_accuracy": 0.3333,
+          "source_accuracy": 0.3333
+        },
+        "definition": {
+          "count": 12,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        },
+        "importance": {
+          "count": 6,
+          "average_score": 0.0,
+          "accuracy": 0.0,
+          "answer_accuracy": 0.0,
+          "source_accuracy": 0.0
+        },
+        "location": {
+          "count": 9,
+          "average_score": 0.7333,
+          "accuracy": 0.6667,
+          "answer_accuracy": 0.7778,
+          "source_accuracy": 0.6667
+        },
+        "multi_constraint": {
+          "count": 12,
+          "average_score": 0.75,
+          "accuracy": 0.5,
+          "answer_accuracy": 0.75,
+          "source_accuracy": 0.75
+        },
+        "prerequisite": {
+          "count": 6,
+          "average_score": 0.85,
+          "accuracy": 0.5,
+          "answer_accuracy": 0.75,
+          "source_accuracy": 1.0
+        },
+        "refusal": {
+          "count": 6,
+          "average_score": 0.0,
+          "accuracy": 0.0,
+          "answer_accuracy": 0.0,
+          "source_accuracy": 0.0
+        }
+      }
+    },
+    "no_graph": {
+      "question_count": 60,
+      "average_score": 0.61,
+      "accuracy": 0.45,
+      "answer_accuracy": 0.65,
+      "source_accuracy": 0.55,
+      "avg_latency_ms": 0.63,
+      "p50_latency_ms": 0.602,
+      "p95_latency_ms": 0.837,
+      "per_category": {
+        "alias": {
+          "count": 6,
+          "average_score": 0.5,
+          "accuracy": 0.0,
+          "answer_accuracy": 0.8333,
+          "source_accuracy": 0.0
+        },
+        "bad_input": {
+          "count": 3,
+          "average_score": 0.3333,
+          "accuracy": 0.3333,
+          "answer_accuracy": 0.3333,
+          "source_accuracy": 0.3333
+        },
+        "definition": {
+          "count": 12,
+          "average_score": 0.9,
+          "accuracy": 0.75,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 0.75
+        },
+        "importance": {
+          "count": 6,
+          "average_score": 0.0,
+          "accuracy": 0.0,
+          "answer_accuracy": 0.0,
+          "source_accuracy": 0.0
+        },
+        "location": {
+          "count": 9,
+          "average_score": 0.5889,
+          "accuracy": 0.3333,
+          "answer_accuracy": 0.6111,
+          "source_accuracy": 0.5556
+        },
+        "multi_constraint": {
+          "count": 12,
+          "average_score": 0.95,
+          "accuracy": 0.9167,
+          "answer_accuracy": 0.9167,
+          "source_accuracy": 1.0
+        },
+        "prerequisite": {
+          "count": 6,
+          "average_score": 0.85,
+          "accuracy": 0.5,
+          "answer_accuracy": 0.75,
+          "source_accuracy": 1.0
+        },
+        "refusal": {
+          "count": 6,
+          "average_score": 0.0,
+          "accuracy": 0.0,
+          "answer_accuracy": 0.0,
+          "source_accuracy": 0.0
+        }
+      }
+    },
+    "no_provenance": {
+      "question_count": 60,
+      "average_score": 0.66,
+      "accuracy": 0.15,
+      "answer_accuracy": 1.0,
+      "source_accuracy": 0.15,
+      "avg_latency_ms": 7.796,
+      "p50_latency_ms": 7.041,
+      "p95_latency_ms": 17.038,
+      "per_category": {
+        "alias": {
+          "count": 6,
+          "average_score": 0.6,
+          "accuracy": 0.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 0.0
+        },
+        "bad_input": {
+          "count": 3,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        },
+        "definition": {
+          "count": 12,
+          "average_score": 0.6,
+          "accuracy": 0.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 0.0
+        },
+        "importance": {
+          "count": 6,
+          "average_score": 0.6,
+          "accuracy": 0.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 0.0
+        },
+        "location": {
+          "count": 9,
+          "average_score": 0.6,
+          "accuracy": 0.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 0.0
+        },
+        "multi_constraint": {
+          "count": 12,
+          "average_score": 0.6,
+          "accuracy": 0.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 0.0
+        },
+        "prerequisite": {
+          "count": 6,
+          "average_score": 0.6,
+          "accuracy": 0.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 0.0
+        },
+        "refusal": {
+          "count": 6,
+          "average_score": 1.0,
+          "accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "source_accuracy": 1.0
+        }
+      }
+    }
+  },
+  "modes": {
+    "full": {
+      "graph_locate": 39,
+      "graph_prerequisite": 6,
+      "importance": 6,
+      "refusal": 9
+    },
+    "keyword_retrieval": {
+      "keyword": 60
+    },
+    "no_graph": {
+      "bm25": 60
+    },
+    "no_provenance": {
+      "no_provenance:graph_locate": 39,
+      "no_provenance:graph_prerequisite": 6,
+      "no_provenance:importance": 6,
+      "no_provenance:refusal": 9
+    }
+  },
+  "per_question": [
+    {
+      "id": "S01-V1",
+      "seed_id": "S01",
+      "category": "location",
+      "question": "栈在哪一讲、哪一节被定义？",
+      "expected_sources": [
+        "第2讲_栈与队列.md"
+      ],
+      "keywords": [
+        "栈",
+        "后进先出"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「栈」出现在《第2讲_栈与队列.md》第 2 讲（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 24.022,
+          "category": "location"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 0.0,
+          "score": 0.3,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.1 从数据元素到线性表）：数据结构研究数据元素之间的关系以及在这些关系上定义的操作。线性表是最基本、最常用的一种线性结构，它由 n（n≥0）个类型相同的数据元素组成一个有限序列。除第一个元素外，每个元素都有且仅有一个直接前驱；除最后一个元素外，每个元素都有且仅有一个直接后继。线性表包括顺序表和链表，两者都支持查找、插入和删除等基本操作，但在存储方式和代价上差别明显。线性表也是学习栈、队列和树等内容的基础。\n\n从抽象数据类型角度看，线性表最重要的不是元素存放在哪里，而是元素之间保持“一对一”的逻辑次序。只要操作能够维护这种次序，具体实现可以不同。考试中常见的问法是：给定一个顺序表或链表，要求分析在第 i 个位置插入元素的",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.311,
+          "category": "location"
+        },
+        "no_graph": {
+          "answer_score": 0.5,
+          "source_score": 0.0,
+          "score": 0.3,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.1 从数据元素到线性表）：数据结构研究数据元素之间的关系以及在这些关系上定义的操作。线性表是最基本、最常用的一种线性结构，它由 n（n≥0）个类型相同的数据元素组成一个有限序列。除第一个元素外，每个元素都有且仅有一个直接前驱；除最后一个元素外，每个元素都有且仅有一个直接后继。线性表包括顺序表和链表，两者都支持查找、插入和删除等基本操作，但在存储方式和代价上差别明显。线性表也是学习栈、队列和树等内容的基础。\n\n从抽象数据类型角度看，线性表最重要的不是元素存放在哪里，而是元素之间保持“一对一”的逻辑次序。只要操作能够维护这种次序，具体实现可以不同。考试中常见的问法是：给定一个顺序表或链表，要求分析在第 i 个位置插入元素的",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.612,
+          "category": "location"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「栈」出现在（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 7.807,
+          "category": "location"
+        }
+      }
+    },
+    {
+      "id": "S01-V2",
+      "seed_id": "S01",
+      "category": "location",
+      "question": "请根据课程资料回答：栈在哪一讲、哪一节被定义？",
+      "expected_sources": [
+        "第2讲_栈与队列.md"
+      ],
+      "keywords": [
+        "栈",
+        "后进先出"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「栈」出现在《第2讲_栈与队列.md》第 2 讲（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 7.255,
+          "category": "location"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（先修要求）：先修课程包括高等数学上册（简称高数上）和程序设计基础。高等数学上册中的极限、对数与求和知识用于分析时间复杂度；程序设计基础中的函数、指针和递归用于实现链表、树与图算法。课程大纲把高数上列为数据分析类课程的基础，但本助手只把它作为知识图谱中的先修课程节点，不展开数学推导。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.442,
+          "category": "location"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（复习建议与评分）：建议按“概念定义—结构性质—基本操作—复杂度—应用”五步复习，每个知识点至少能举一个例子。往年题中反复出现的知识点应优先复习，但不能只背答案。期末总评由平时作业、实验和闭卷考试组成，具体比例以教务系统为准。本大纲为合成教学资料，仅用于课程项目演示，不对应任何真实学校或真实课程。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.568,
+          "category": "location"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「栈」出现在（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 7.912,
+          "category": "location"
+        }
+      }
+    },
+    {
+      "id": "S01-V3",
+      "seed_id": "S01",
+      "category": "location",
+      "question": "复习时我想确认：栈在哪一讲、哪一节被定义？",
+      "expected_sources": [
+        "第2讲_栈与队列.md"
+      ],
+      "keywords": [
+        "栈",
+        "后进先出"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「栈」出现在《第2讲_栈与队列.md》第 2 讲（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.862,
+          "category": "location"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 0.0,
+          "score": 0.3,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.411,
+          "category": "location"
+        },
+        "no_graph": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第2讲_栈与队列.md》第 2 讲（2.5 本讲小结）：栈和队列都是操作受限的线性表，区别在于受限的位置不同：栈在同一端进出，队列在一端进、另一端出。循环队列通过取模把顺序存储的空间循环利用，但必须把队空和队满的判定规则记牢。递归不是一种数据结构，但它与栈紧密相关，是后续树遍历和图搜索的重要基础。复习时应能够手写循环队列入队出队代码，并说明递归出口和复杂度。",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.561,
+          "category": "location"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「栈」出现在（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 7.225,
+          "category": "location"
+        }
+      }
+    },
+    {
+      "id": "S02-V1",
+      "seed_id": "S02",
+      "category": "location",
+      "question": "二叉树的定义在哪一讲？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉树",
+        "子结点"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉树」出现在《第3讲_树与二叉树.md》第 3 讲（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.632,
+          "category": "location"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.2 二叉树与遍历）：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。二叉树可以是空树，也可以只有一个根结点。二叉树包括二叉搜索树和平衡二叉树等特殊形态。满二叉树要求每一层的结点数都达到最大；完全二叉树要求除最后一层外各层都满，且最后一层的结点从左到右连续排列。完全二叉树可以用数组紧凑存储，若结点下标从 1 开始，则结点 i 的左孩子为 2i、右孩子为 2i+1、父结点为 i/2 向下取整。\n\n二叉树的遍历包括深度优先搜索和广度优先搜索两大类。深度优先遍历又分为先序、中序和后序：先序访问“根—左—右”，中序访问“左—根—右”，后序访问“左—右—根”。广度优先遍历又称层序遍历，借助队",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.299,
+          "category": "location"
+        },
+        "no_graph": {
+          "answer_score": 0.5,
+          "source_score": 0.0,
+          "score": 0.3,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（考试范围）：考试覆盖讲义中加粗或单独成节的概念。定义题要求写出严格定义和必要条件；复杂度题要求给出最好、最坏和平均情况并说明变量含义；综合题要求结合存储结构画图或模拟操作。以下内容要求熟练掌握：线性表的顺序存储与链式存储、循环队列判空判满、二叉树的三种深度优先遍历和层序遍历、二叉搜索树的插入删除、AVL 旋转、堆的上浮下沉、图的两种存储、DFS/BFS 过程、Prim 与 Kruskal、Dijkstra 与 Floyd、各排序算法的稳定性和复杂度、哈希冲突处理。红黑树、Tarjan 算法和外部排序只要求了解思想，不作为大题重点。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.553,
+          "category": "location"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉树」出现在（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.69,
+          "category": "location"
+        }
+      }
+    },
+    {
+      "id": "S02-V2",
+      "seed_id": "S02",
+      "category": "location",
+      "question": "请根据课程资料回答：二叉树的定义在哪一讲？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉树",
+        "子结点"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉树」出现在《第3讲_树与二叉树.md》第 3 讲（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 7.259,
+          "category": "location"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.2 二叉树与遍历）：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。二叉树可以是空树，也可以只有一个根结点。二叉树包括二叉搜索树和平衡二叉树等特殊形态。满二叉树要求每一层的结点数都达到最大；完全二叉树要求除最后一层外各层都满，且最后一层的结点从左到右连续排列。完全二叉树可以用数组紧凑存储，若结点下标从 1 开始，则结点 i 的左孩子为 2i、右孩子为 2i+1、父结点为 i/2 向下取整。\n\n二叉树的遍历包括深度优先搜索和广度优先搜索两大类。深度优先遍历又分为先序、中序和后序：先序访问“根—左—右”，中序访问“左—根—右”，后序访问“左—右—根”。广度优先遍历又称层序遍历，借助队",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.481,
+          "category": "location"
+        },
+        "no_graph": {
+          "answer_score": 0.5,
+          "source_score": 0.0,
+          "score": 0.3,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（课程信息）：本课程为计算机类专业核心课，期末闭卷考试。课程使用自编讲义，共五次专题课：线性表、栈与队列、树与二叉树、图、排序与查找。考试题型包括填空、选择、判断、简答和综合应用。复习时以讲义的原文定义为准，往年题仅用于了解命题风格，不能代替讲义。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.63,
+          "category": "location"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉树」出现在（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 7.033,
+          "category": "location"
+        }
+      }
+    },
+    {
+      "id": "S02-V3",
+      "seed_id": "S02",
+      "category": "location",
+      "question": "复习时我想确认：二叉树的定义在哪一讲？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉树",
+        "子结点"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉树」出现在《第3讲_树与二叉树.md》第 3 讲（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 7.124,
+          "category": "location"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.2 二叉树与遍历）：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。二叉树可以是空树，也可以只有一个根结点。二叉树包括二叉搜索树和平衡二叉树等特殊形态。满二叉树要求每一层的结点数都达到最大；完全二叉树要求除最后一层外各层都满，且最后一层的结点从左到右连续排列。完全二叉树可以用数组紧凑存储，若结点下标从 1 开始，则结点 i 的左孩子为 2i、右孩子为 2i+1、父结点为 i/2 向下取整。\n\n二叉树的遍历包括深度优先搜索和广度优先搜索两大类。深度优先遍历又分为先序、中序和后序：先序访问“根—左—右”，中序访问“左—根—右”，后序访问“左—右—根”。广度优先遍历又称层序遍历，借助队",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.491,
+          "category": "location"
+        },
+        "no_graph": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.6 本讲小结）：本讲从树的层次结构出发，依次讨论了二叉树、二叉搜索树、平衡二叉树和堆。二叉树给出基本形态和遍历，二叉搜索树增加有序性，平衡二叉树增加高度约束，堆则用完全二叉树实现优先队列。复习时应把“结构约束—操作—复杂度—典型应用”串成一条线。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.682,
+          "category": "location"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉树」出现在（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 7.378,
+          "category": "location"
+        }
+      }
+    },
+    {
+      "id": "S03-V1",
+      "seed_id": "S03",
+      "category": "location",
+      "question": "邻接矩阵主要在第几讲介绍？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "邻接矩阵"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「邻接矩阵」出现在《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 5.134,
+          "category": "location"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）：图的存储结构包括邻接矩阵和邻接表。邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；对于带权图，数组元素保存权值，不存在边时用无穷大表示。邻接矩阵适合稠密图，判断两个顶点之间是否有边只需 O(1) 时间，但空间复杂度为 O(n²)，遍历一个顶点的所有邻边需要 O(n)。\n\n邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。邻接表的空间复杂度为 O(n+m)，适合稀疏图，找出一个顶点的所有邻边只需要与该顶点度成正比的时间。缺点是判断任意两点是否相邻需要遍历边表。两种表示没有绝对优劣，应根据图的稠密程度和主要操作选择。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.325,
+          "category": "location"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.6 本讲小结）：本讲先建立图的基本术语，再讨论邻接矩阵和邻接表两种存储结构，最后介绍 DFS、BFS、连通分量、拓扑排序、最小生成树和最短路径。DFS 依赖递归和栈，BFS 依赖队列，复习时应同时掌握类型前提与复杂度。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.536,
+          "category": "location"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「邻接矩阵」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.075,
+          "category": "location"
+        }
+      }
+    },
+    {
+      "id": "S03-V2",
+      "seed_id": "S03",
+      "category": "location",
+      "question": "请根据课程资料回答：邻接矩阵主要在第几讲介绍？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "邻接矩阵"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「邻接矩阵」出现在《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 5.363,
+          "category": "location"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）：图的存储结构包括邻接矩阵和邻接表。邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；对于带权图，数组元素保存权值，不存在边时用无穷大表示。邻接矩阵适合稠密图，判断两个顶点之间是否有边只需 O(1) 时间，但空间复杂度为 O(n²)，遍历一个顶点的所有邻边需要 O(n)。\n\n邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。邻接表的空间复杂度为 O(n+m)，适合稀疏图，找出一个顶点的所有邻边只需要与该顶点度成正比的时间。缺点是判断任意两点是否相邻需要遍历边表。两种表示没有绝对优劣，应根据图的稠密程度和主要操作选择。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.506,
+          "category": "location"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）：图的存储结构包括邻接矩阵和邻接表。邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；对于带权图，数组元素保存权值，不存在边时用无穷大表示。邻接矩阵适合稠密图，判断两个顶点之间是否有边只需 O(1) 时间，但空间复杂度为 O(n²)，遍历一个顶点的所有邻边需要 O(n)。\n\n邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。邻接表的空间复杂度为 O(n+m)，适合稀疏图，找出一个顶点的所有邻边只需要与该顶点度成正比的时间。缺点是判断任意两点是否相邻需要遍历边表。两种表示没有绝对优劣，应根据图的稠密程度和主要操作选择。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.583,
+          "category": "location"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「邻接矩阵」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.086,
+          "category": "location"
+        }
+      }
+    },
+    {
+      "id": "S03-V3",
+      "seed_id": "S03",
+      "category": "location",
+      "question": "复习时我想确认：邻接矩阵主要在第几讲介绍？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "邻接矩阵"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「邻接矩阵」出现在《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.531,
+          "category": "location"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）：图的存储结构包括邻接矩阵和邻接表。邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；对于带权图，数组元素保存权值，不存在边时用无穷大表示。邻接矩阵适合稠密图，判断两个顶点之间是否有边只需 O(1) 时间，但空间复杂度为 O(n²)，遍历一个顶点的所有邻边需要 O(n)。\n\n邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。邻接表的空间复杂度为 O(n+m)，适合稀疏图，找出一个顶点的所有邻边只需要与该顶点度成正比的时间。缺点是判断任意两点是否相邻需要遍历边表。两种表示没有绝对优劣，应根据图的稠密程度和主要操作选择。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.473,
+          "category": "location"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.6 本讲小结）：本讲先建立图的基本术语，再讨论邻接矩阵和邻接表两种存储结构，最后介绍 DFS、BFS、连通分量、拓扑排序、最小生成树和最短路径。DFS 依赖递归和栈，BFS 依赖队列，复习时应同时掌握类型前提与复杂度。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.607,
+          "category": "location"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「邻接矩阵」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 5.937,
+          "category": "location"
+        }
+      }
+    },
+    {
+      "id": "S04-V1",
+      "seed_id": "S04",
+      "category": "definition",
+      "question": "时间复杂度衡量什么？",
+      "expected_sources": [
+        "第1讲_线性表.md"
+      ],
+      "keywords": [
+        "时间复杂度",
+        "运行时间"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「时间复杂度」出现在《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）。原文：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 7.984,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.276,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.596,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「时间复杂度」出现在（1.4 复杂度分析）。原文：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 8.218,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S04-V2",
+      "seed_id": "S04",
+      "category": "definition",
+      "question": "请根据课程资料回答：时间复杂度衡量什么？",
+      "expected_sources": [
+        "第1讲_线性表.md"
+      ],
+      "keywords": [
+        "时间复杂度",
+        "运行时间"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「时间复杂度」出现在《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）。原文：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 7.955,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.448,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.68,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「时间复杂度」出现在（1.4 复杂度分析）。原文：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 11.566,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S04-V3",
+      "seed_id": "S04",
+      "category": "definition",
+      "question": "复习时我想确认：时间复杂度衡量什么？",
+      "expected_sources": [
+        "第1讲_线性表.md"
+      ],
+      "keywords": [
+        "时间复杂度",
+        "运行时间"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「时间复杂度」出现在《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）。原文：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 10.108,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.666,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 1.068,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「时间复杂度」出现在（1.4 复杂度分析）。原文：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 12.777,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S05-V1",
+      "seed_id": "S05",
+      "category": "definition",
+      "question": "快速排序的基本思想是什么？",
+      "expected_sources": [
+        "第5讲_排序与查找.md"
+      ],
+      "keywords": [
+        "快速排序"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「快速排序」出现在《第5讲_排序与查找.md》第 5 讲（5.3 快速排序）。原文：快速排序是一种基于分治的排序算法。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 8.79,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第5讲_排序与查找.md》第 5 讲（5.4 归并排序）：归并排序是一种基于分治的稳定排序算法。它把序列从中间分成两半，分别递归排序，再把两个有序子序列合并成一个有序序列。合并过程使用两个指针依次比较队首元素，把较小者放入辅助数组，最后复制回原数组。归并排序的时间复杂度在最好、最坏和平均情况下都是 O(n log n)，因为划分总是均分，递归树高度为 log n，每层合并总代价为 O(n)。\n\n归并排序需要 O(n) 的额外数组空间，因此不是原地排序。它的稳定性来自合并时“相等时优先取左边”的规则。归并排序适合链表排序和外部排序。在学习归并排序之前需要掌握递归，因为算法结构就是“分—治—合”。快速排序与归并排序都采用分治，但快速排序先划分再递归，归并",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.352,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.632,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「快速排序」出现在（5.3 快速排序）。原文：快速排序是一种基于分治的排序算法。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 7.667,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S05-V2",
+      "seed_id": "S05",
+      "category": "definition",
+      "question": "请根据课程资料回答：快速排序的基本思想是什么？",
+      "expected_sources": [
+        "第5讲_排序与查找.md"
+      ],
+      "keywords": [
+        "快速排序"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「快速排序」出现在《第5讲_排序与查找.md》第 5 讲（5.3 快速排序）。原文：快速排序是一种基于分治的排序算法。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 7.556,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第5讲_排序与查找.md》第 5 讲（5.4 归并排序）：归并排序是一种基于分治的稳定排序算法。它把序列从中间分成两半，分别递归排序，再把两个有序子序列合并成一个有序序列。合并过程使用两个指针依次比较队首元素，把较小者放入辅助数组，最后复制回原数组。归并排序的时间复杂度在最好、最坏和平均情况下都是 O(n log n)，因为划分总是均分，递归树高度为 log n，每层合并总代价为 O(n)。\n\n归并排序需要 O(n) 的额外数组空间，因此不是原地排序。它的稳定性来自合并时“相等时优先取左边”的规则。归并排序适合链表排序和外部排序。在学习归并排序之前需要掌握递归，因为算法结构就是“分—治—合”。快速排序与归并排序都采用分治，但快速排序先划分再递归，归并",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.519,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.67,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「快速排序」出现在（5.3 快速排序）。原文：快速排序是一种基于分治的排序算法。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 7.119,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S05-V3",
+      "seed_id": "S05",
+      "category": "definition",
+      "question": "复习时我想确认：快速排序的基本思想是什么？",
+      "expected_sources": [
+        "第5讲_排序与查找.md"
+      ],
+      "keywords": [
+        "快速排序"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「快速排序」出现在《第5讲_排序与查找.md》第 5 讲（5.3 快速排序）。原文：快速排序是一种基于分治的排序算法。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 7.462,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第5讲_排序与查找.md》第 5 讲（5.4 归并排序）：归并排序是一种基于分治的稳定排序算法。它把序列从中间分成两半，分别递归排序，再把两个有序子序列合并成一个有序序列。合并过程使用两个指针依次比较队首元素，把较小者放入辅助数组，最后复制回原数组。归并排序的时间复杂度在最好、最坏和平均情况下都是 O(n log n)，因为划分总是均分，递归树高度为 log n，每层合并总代价为 O(n)。\n\n归并排序需要 O(n) 的额外数组空间，因此不是原地排序。它的稳定性来自合并时“相等时优先取左边”的规则。归并排序适合链表排序和外部排序。在学习归并排序之前需要掌握递归，因为算法结构就是“分—治—合”。快速排序与归并排序都采用分治，但快速排序先划分再递归，归并",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.48,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2024 年）：### 第13题\n\n线性表、栈和队列都是线性结构，它们的操作限制有何不同？请结合应用场景说明。\n\n### 第14题\n\n什么是连通分量？如何用深度优先搜索求无向图的连通分量个数？请写出基本步骤。\n\n### 第15题\n\n请分析递归实现的二叉树后序遍历的时间复杂度和空间复杂度。若改用显式栈，空间复杂度是否一定下降？\n\n### 第16题\n\n高数上中的对数知识如何用于比较 O(log n)、O(n) 和 O(n log n)？请结合快速排序和归并排序说明。\n\n### 第17题\n\n拓扑排序的 Kahn 算法如何判断有向图中存在环？若图中存在环，能否得到完整拓扑序列？\n\n### 第18题\n\n数据结构期末复习",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.633,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「快速排序」出现在（5.3 快速排序）。原文：快速排序是一种基于分治的排序算法。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.974,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S06-V1",
+      "seed_id": "S06",
+      "category": "definition",
+      "question": "最小生成树的目标是什么？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "最小生成树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「最小生成树」出现在《第4讲_图.md》第 4 讲（4.5 最小生成树与最短路径）。原文：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.159,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.5 最小生成树与最短路径）：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。Prim 算法从一个顶点开始，每次把连接已选集合与未选集合的最小权边加入生成树，适合稠密图，使用邻接矩阵和简单扫描时复杂度为 O(n²)。Kruskal 算法按权值从小到大考察边，用并查集判断是否成环，适合稀疏图，复杂度主要由排序决定，为 O(m log m)。在学习最小生成树之前需要掌握图，否则无法理解连通、环和生成树的含义。\n\n最短路径关注两点之间权值最小的路径。Dijkstra 算法适合非负权图的单源最短路径，每次选择当前距离最小的未确定顶点并松弛其邻边，使用邻接表和优先队列可把复杂度降到 ",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.328,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.5 最小生成树与最短路径）：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。Prim 算法从一个顶点开始，每次把连接已选集合与未选集合的最小权边加入生成树，适合稠密图，使用邻接矩阵和简单扫描时复杂度为 O(n²)。Kruskal 算法按权值从小到大考察边，用并查集判断是否成环，适合稀疏图，复杂度主要由排序决定，为 O(m log m)。在学习最小生成树之前需要掌握图，否则无法理解连通、环和生成树的含义。\n\n最短路径关注两点之间权值最小的路径。Dijkstra 算法适合非负权图的单源最短路径，每次选择当前距离最小的未确定顶点并松弛其邻边，使用邻接表和优先队列可把复杂度降到 ",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.599,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「最小生成树」出现在（4.5 最小生成树与最短路径）。原文：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.862,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S06-V2",
+      "seed_id": "S06",
+      "category": "definition",
+      "question": "请根据课程资料回答：最小生成树的目标是什么？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "最小生成树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「最小生成树」出现在《第4讲_图.md》第 4 讲（4.5 最小生成树与最短路径）。原文：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 4.818,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.5 最小生成树与最短路径）：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。Prim 算法从一个顶点开始，每次把连接已选集合与未选集合的最小权边加入生成树，适合稠密图，使用邻接矩阵和简单扫描时复杂度为 O(n²)。Kruskal 算法按权值从小到大考察边，用并查集判断是否成环，适合稀疏图，复杂度主要由排序决定，为 O(m log m)。在学习最小生成树之前需要掌握图，否则无法理解连通、环和生成树的含义。\n\n最短路径关注两点之间权值最小的路径。Dijkstra 算法适合非负权图的单源最短路径，每次选择当前距离最小的未确定顶点并松弛其邻边，使用邻接表和优先队列可把复杂度降到 ",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.36,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.5 最小生成树与最短路径）：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。Prim 算法从一个顶点开始，每次把连接已选集合与未选集合的最小权边加入生成树，适合稠密图，使用邻接矩阵和简单扫描时复杂度为 O(n²)。Kruskal 算法按权值从小到大考察边，用并查集判断是否成环，适合稀疏图，复杂度主要由排序决定，为 O(m log m)。在学习最小生成树之前需要掌握图，否则无法理解连通、环和生成树的含义。\n\n最短路径关注两点之间权值最小的路径。Dijkstra 算法适合非负权图的单源最短路径，每次选择当前距离最小的未确定顶点并松弛其邻边，使用邻接表和优先队列可把复杂度降到 ",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.646,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「最小生成树」出现在（4.5 最小生成树与最短路径）。原文：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.046,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S06-V3",
+      "seed_id": "S06",
+      "category": "definition",
+      "question": "复习时我想确认：最小生成树的目标是什么？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "最小生成树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「最小生成树」出现在《第4讲_图.md》第 4 讲（4.5 最小生成树与最短路径）。原文：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.938,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.5 最小生成树与最短路径）：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。Prim 算法从一个顶点开始，每次把连接已选集合与未选集合的最小权边加入生成树，适合稠密图，使用邻接矩阵和简单扫描时复杂度为 O(n²)。Kruskal 算法按权值从小到大考察边，用并查集判断是否成环，适合稀疏图，复杂度主要由排序决定，为 O(m log m)。在学习最小生成树之前需要掌握图，否则无法理解连通、环和生成树的含义。\n\n最短路径关注两点之间权值最小的路径。Dijkstra 算法适合非负权图的单源最短路径，每次选择当前距离最小的未确定顶点并松弛其邻边，使用邻接表和优先队列可把复杂度降到 ",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.463,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.6 本讲小结）：本讲先建立图的基本术语，再讨论邻接矩阵和邻接表两种存储结构，最后介绍 DFS、BFS、连通分量、拓扑排序、最小生成树和最短路径。DFS 依赖递归和栈，BFS 依赖队列，复习时应同时掌握类型前提与复杂度。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.659,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「最小生成树」出现在（4.5 最小生成树与最短路径）。原文：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.991,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S07-V1",
+      "seed_id": "S07",
+      "category": "definition",
+      "question": "二叉搜索树必须满足什么性质？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉搜索树",
+        "左子树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉搜索树」出现在《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.44,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。由于中序遍历二叉搜索树会得到递增序列，判断一棵二叉树是否为二叉搜索树时，可以检查中序序列是否严格递增。查找时从根开始比较关键字，小于当前结点进入左子树，大于则进入右子树，相等表示命中。查找、插入和删除的平均时间复杂度都是 O(log n)，但在数据有序插入时会退化成单链表，最坏时间复杂度变为 O(n)。\n\n在学习二叉搜索树之前需要掌握二叉树，因为它的结构、遍历和递归操作都建立在对二叉树的理解之上。删除二叉搜索树结点分三种情况：叶结点直接删除；只有一个孩子时用孩子替代；有两个孩",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.346,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.4 平衡二叉树）：平衡二叉树是一种高度平衡的二叉搜索树，最常见的是 AVL 树。AVL 树要求任意结点的左右子树高度之差的绝对值不超过 1，这个差值称为平衡因子。插入或删除结点可能破坏平衡，需要通过左旋、右旋、左右双旋或右左双旋恢复。旋转只改变局部指针，不改变中序遍历次序，因此仍然保持二叉搜索树性质。AVL 树的查找、插入和删除在最坏情况下都是 O(log n)。\n\n在学习平衡二叉树之前需要掌握二叉搜索树，否则无法理解旋转为什么不破坏有序性。平衡因子的更新方向与插入位置有关：在左子树的左侧插入导致 LL 型，需要右旋；在左子树的右侧插入导致 LR 型，需要先左旋再右旋；右侧情况对称处理。复习 AVL 树时应重点",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.584,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉搜索树」出现在（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.713,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S07-V2",
+      "seed_id": "S07",
+      "category": "definition",
+      "question": "请根据课程资料回答：二叉搜索树必须满足什么性质？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉搜索树",
+        "左子树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉搜索树」出现在《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.444,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。由于中序遍历二叉搜索树会得到递增序列，判断一棵二叉树是否为二叉搜索树时，可以检查中序序列是否严格递增。查找时从根开始比较关键字，小于当前结点进入左子树，大于则进入右子树，相等表示命中。查找、插入和删除的平均时间复杂度都是 O(log n)，但在数据有序插入时会退化成单链表，最坏时间复杂度变为 O(n)。\n\n在学习二叉搜索树之前需要掌握二叉树，因为它的结构、遍历和递归操作都建立在对二叉树的理解之上。删除二叉搜索树结点分三种情况：叶结点直接删除；只有一个孩子时用孩子替代；有两个孩",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.554,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.4 平衡二叉树）：平衡二叉树是一种高度平衡的二叉搜索树，最常见的是 AVL 树。AVL 树要求任意结点的左右子树高度之差的绝对值不超过 1，这个差值称为平衡因子。插入或删除结点可能破坏平衡，需要通过左旋、右旋、左右双旋或右左双旋恢复。旋转只改变局部指针，不改变中序遍历次序，因此仍然保持二叉搜索树性质。AVL 树的查找、插入和删除在最坏情况下都是 O(log n)。\n\n在学习平衡二叉树之前需要掌握二叉搜索树，否则无法理解旋转为什么不破坏有序性。平衡因子的更新方向与插入位置有关：在左子树的左侧插入导致 LL 型，需要右旋；在左子树的右侧插入导致 LR 型，需要先左旋再右旋；右侧情况对称处理。复习 AVL 树时应重点",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.684,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉搜索树」出现在（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.101,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S07-V3",
+      "seed_id": "S07",
+      "category": "definition",
+      "question": "复习时我想确认：二叉搜索树必须满足什么性质？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉搜索树",
+        "左子树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉搜索树」出现在《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.657,
+          "category": "definition"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。由于中序遍历二叉搜索树会得到递增序列，判断一棵二叉树是否为二叉搜索树时，可以检查中序序列是否严格递增。查找时从根开始比较关键字，小于当前结点进入左子树，大于则进入右子树，相等表示命中。查找、插入和删除的平均时间复杂度都是 O(log n)，但在数据有序插入时会退化成单链表，最坏时间复杂度变为 O(n)。\n\n在学习二叉搜索树之前需要掌握二叉树，因为它的结构、遍历和递归操作都建立在对二叉树的理解之上。删除二叉搜索树结点分三种情况：叶结点直接删除；只有一个孩子时用孩子替代；有两个孩",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.52,
+          "category": "definition"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.4 平衡二叉树）：平衡二叉树是一种高度平衡的二叉搜索树，最常见的是 AVL 树。AVL 树要求任意结点的左右子树高度之差的绝对值不超过 1，这个差值称为平衡因子。插入或删除结点可能破坏平衡，需要通过左旋、右旋、左右双旋或右左双旋恢复。旋转只改变局部指针，不改变中序遍历次序，因此仍然保持二叉搜索树性质。AVL 树的查找、插入和删除在最坏情况下都是 O(log n)。\n\n在学习平衡二叉树之前需要掌握二叉搜索树，否则无法理解旋转为什么不破坏有序性。平衡因子的更新方向与插入位置有关：在左子树的左侧插入导致 LL 型，需要右旋；在左子树的右侧插入导致 LR 型，需要先左旋再右旋；右侧情况对称处理。复习 AVL 树时应重点",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.749,
+          "category": "definition"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉搜索树」出现在（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 7.041,
+          "category": "definition"
+        }
+      }
+    },
+    {
+      "id": "S08-V1",
+      "seed_id": "S08",
+      "category": "prerequisite",
+      "question": "学习深度优先搜索之前需要掌握什么？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "深度优先搜索",
+        "递归"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "学习「深度优先搜索」之前需要掌握「递归」。依据：《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索），原文：在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 14.56,
+          "category": "prerequisite"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。DFS 通常用递归实现，也可以显式使用栈。若图中有 n 个顶点、m 条边，用邻接表存储时 DFS 的时间复杂度为 O(n+m)，空间复杂度为 O(n)，其中调用栈的深度最坏可达 n。DFS 可以求连通分量、判断环、生成深度优先生成树，也可以用于拓扑排序。\n\n在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。BFS 第一次到达某个顶点时所经过的边数，就是无权图中从起点到该顶点",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.44,
+          "category": "prerequisite"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。DFS 通常用递归实现，也可以显式使用栈。若图中有 n 个顶点、m 条边，用邻接表存储时 DFS 的时间复杂度为 O(n+m)，空间复杂度为 O(n)，其中调用栈的深度最坏可达 n。DFS 可以求连通分量、判断环、生成深度优先生成树，也可以用于拓扑排序。\n\n在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。BFS 第一次到达某个顶点时所经过的边数，就是无权图中从起点到该顶点",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.778,
+          "category": "prerequisite"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "学习「深度优先搜索」之前需要掌握「递归」。依据：（4.3 深度优先搜索与广度优先搜索），原文：在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 16.745,
+          "category": "prerequisite"
+        }
+      }
+    },
+    {
+      "id": "S08-V2",
+      "seed_id": "S08",
+      "category": "prerequisite",
+      "question": "请根据课程资料回答：学习深度优先搜索之前需要掌握什么？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "深度优先搜索",
+        "递归"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "学习「深度优先搜索」之前需要掌握「递归」。依据：《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索），原文：在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 25.997,
+          "category": "prerequisite"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。DFS 通常用递归实现，也可以显式使用栈。若图中有 n 个顶点、m 条边，用邻接表存储时 DFS 的时间复杂度为 O(n+m)，空间复杂度为 O(n)，其中调用栈的深度最坏可达 n。DFS 可以求连通分量、判断环、生成深度优先生成树，也可以用于拓扑排序。\n\n在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。BFS 第一次到达某个顶点时所经过的边数，就是无权图中从起点到该顶点",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 1.013,
+          "category": "prerequisite"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。DFS 通常用递归实现，也可以显式使用栈。若图中有 n 个顶点、m 条边，用邻接表存储时 DFS 的时间复杂度为 O(n+m)，空间复杂度为 O(n)，其中调用栈的深度最坏可达 n。DFS 可以求连通分量、判断环、生成深度优先生成树，也可以用于拓扑排序。\n\n在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。BFS 第一次到达某个顶点时所经过的边数，就是无权图中从起点到该顶点",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 3.521,
+          "category": "prerequisite"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "学习「深度优先搜索」之前需要掌握「递归」。依据：（4.3 深度优先搜索与广度优先搜索），原文：在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 13.777,
+          "category": "prerequisite"
+        }
+      }
+    },
+    {
+      "id": "S08-V3",
+      "seed_id": "S08",
+      "category": "prerequisite",
+      "question": "复习时我想确认：学习深度优先搜索之前需要掌握什么？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "深度优先搜索",
+        "递归"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "学习「深度优先搜索」之前需要掌握「递归」。依据：《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索），原文：在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 17.031,
+          "category": "prerequisite"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。DFS 通常用递归实现，也可以显式使用栈。若图中有 n 个顶点、m 条边，用邻接表存储时 DFS 的时间复杂度为 O(n+m)，空间复杂度为 O(n)，其中调用栈的深度最坏可达 n。DFS 可以求连通分量、判断环、生成深度优先生成树，也可以用于拓扑排序。\n\n在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。BFS 第一次到达某个顶点时所经过的边数，就是无权图中从起点到该顶点",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.945,
+          "category": "prerequisite"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。DFS 通常用递归实现，也可以显式使用栈。若图中有 n 个顶点、m 条边，用邻接表存储时 DFS 的时间复杂度为 O(n+m)，空间复杂度为 O(n)，其中调用栈的深度最坏可达 n。DFS 可以求连通分量、判断环、生成深度优先生成树，也可以用于拓扑排序。\n\n在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。BFS 第一次到达某个顶点时所经过的边数，就是无权图中从起点到该顶点",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.547,
+          "category": "prerequisite"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "学习「深度优先搜索」之前需要掌握「递归」。依据：（4.3 深度优先搜索与广度优先搜索），原文：在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 15.395,
+          "category": "prerequisite"
+        }
+      }
+    },
+    {
+      "id": "S09-V1",
+      "seed_id": "S09",
+      "category": "prerequisite",
+      "question": "在学习哈希表之前需要掌握哪个线性结构？",
+      "expected_sources": [
+        "第5讲_排序与查找.md"
+      ],
+      "keywords": [
+        "哈希表",
+        "线性表"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "学习「哈希表」之前需要掌握「线性表」。依据：《第5讲_排序与查找.md》第 5 讲（5.5 哈希表），原文：在学习哈希表之前需要掌握线性表，因为链地址法本质上用链表保存同义词。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 12.83,
+          "category": "prerequisite"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第5讲_排序与查找.md》第 5 讲（5.5 哈希表）：哈希表是一种通过哈希函数把关键字映射到存储位置、从而实现快速查找的数据结构。理想情况下，哈希表查找、插入和删除的平均时间复杂度为 O(1)，最坏情况下所有关键字冲突，退化为 O(n)。哈希函数应尽量均匀，常见方法有除留余数法、直接定址法和数字分析法。装载因子是已存元素数与表长之比，装载因子越大，冲突概率越高。\n\n解决冲突的方法主要有开放定址法和链地址法。开放定址法在冲突时按某种探测序列寻找下一个空位，包括线性探测、二次探测和双重散列；线性探测容易产生堆积，删除元素时需要特殊标记。链地址法把同一哈希地址的元素组织成链表。哈希表的查找效率依赖哈希函数和冲突处理，不能简单说任何情况下都是 O(1)。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.479,
+          "category": "prerequisite"
+        },
+        "no_graph": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第5讲_排序与查找.md》第 5 讲（5.5 哈希表）：哈希表是一种通过哈希函数把关键字映射到存储位置、从而实现快速查找的数据结构。理想情况下，哈希表查找、插入和删除的平均时间复杂度为 O(1)，最坏情况下所有关键字冲突，退化为 O(n)。哈希函数应尽量均匀，常见方法有除留余数法、直接定址法和数字分析法。装载因子是已存元素数与表长之比，装载因子越大，冲突概率越高。\n\n解决冲突的方法主要有开放定址法和链地址法。开放定址法在冲突时按某种探测序列寻找下一个空位，包括线性探测、二次探测和双重散列；线性探测容易产生堆积，删除元素时需要特殊标记。链地址法把同一哈希地址的元素组织成链表。哈希表的查找效率依赖哈希函数和冲突处理，不能简单说任何情况下都是 O(1)。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.702,
+          "category": "prerequisite"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "学习「哈希表」之前需要掌握「线性表」。依据：（5.5 哈希表），原文：在学习哈希表之前需要掌握线性表，因为链地址法本质上用链表保存同义词。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 12.829,
+          "category": "prerequisite"
+        }
+      }
+    },
+    {
+      "id": "S09-V2",
+      "seed_id": "S09",
+      "category": "prerequisite",
+      "question": "请根据课程资料回答：在学习哈希表之前需要掌握哪个线性结构？",
+      "expected_sources": [
+        "第5讲_排序与查找.md"
+      ],
+      "keywords": [
+        "哈希表",
+        "线性表"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "学习「哈希表」之前需要掌握「线性表」。依据：《第5讲_排序与查找.md》第 5 讲（5.5 哈希表），原文：在学习哈希表之前需要掌握线性表，因为链地址法本质上用链表保存同义词。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 13.854,
+          "category": "prerequisite"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第5讲_排序与查找.md》第 5 讲（5.5 哈希表）：哈希表是一种通过哈希函数把关键字映射到存储位置、从而实现快速查找的数据结构。理想情况下，哈希表查找、插入和删除的平均时间复杂度为 O(1)，最坏情况下所有关键字冲突，退化为 O(n)。哈希函数应尽量均匀，常见方法有除留余数法、直接定址法和数字分析法。装载因子是已存元素数与表长之比，装载因子越大，冲突概率越高。\n\n解决冲突的方法主要有开放定址法和链地址法。开放定址法在冲突时按某种探测序列寻找下一个空位，包括线性探测、二次探测和双重散列；线性探测容易产生堆积，删除元素时需要特殊标记。链地址法把同一哈希地址的元素组织成链表。哈希表的查找效率依赖哈希函数和冲突处理，不能简单说任何情况下都是 O(1)。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.397,
+          "category": "prerequisite"
+        },
+        "no_graph": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第5讲_排序与查找.md》第 5 讲（5.5 哈希表）：哈希表是一种通过哈希函数把关键字映射到存储位置、从而实现快速查找的数据结构。理想情况下，哈希表查找、插入和删除的平均时间复杂度为 O(1)，最坏情况下所有关键字冲突，退化为 O(n)。哈希函数应尽量均匀，常见方法有除留余数法、直接定址法和数字分析法。装载因子是已存元素数与表长之比，装载因子越大，冲突概率越高。\n\n解决冲突的方法主要有开放定址法和链地址法。开放定址法在冲突时按某种探测序列寻找下一个空位，包括线性探测、二次探测和双重散列；线性探测容易产生堆积，删除元素时需要特殊标记。链地址法把同一哈希地址的元素组织成链表。哈希表的查找效率依赖哈希函数和冲突处理，不能简单说任何情况下都是 O(1)。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.476,
+          "category": "prerequisite"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "学习「哈希表」之前需要掌握「线性表」。依据：（5.5 哈希表），原文：在学习哈希表之前需要掌握线性表，因为链地址法本质上用链表保存同义词。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 9.495,
+          "category": "prerequisite"
+        }
+      }
+    },
+    {
+      "id": "S09-V3",
+      "seed_id": "S09",
+      "category": "prerequisite",
+      "question": "复习时我想确认：在学习哈希表之前需要掌握哪个线性结构？",
+      "expected_sources": [
+        "第5讲_排序与查找.md"
+      ],
+      "keywords": [
+        "哈希表",
+        "线性表"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "学习「哈希表」之前需要掌握「线性表」。依据：《第5讲_排序与查找.md》第 5 讲（5.5 哈希表），原文：在学习哈希表之前需要掌握线性表，因为链地址法本质上用链表保存同义词。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 10.368,
+          "category": "prerequisite"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第5讲_排序与查找.md》第 5 讲（5.5 哈希表）：哈希表是一种通过哈希函数把关键字映射到存储位置、从而实现快速查找的数据结构。理想情况下，哈希表查找、插入和删除的平均时间复杂度为 O(1)，最坏情况下所有关键字冲突，退化为 O(n)。哈希函数应尽量均匀，常见方法有除留余数法、直接定址法和数字分析法。装载因子是已存元素数与表长之比，装载因子越大，冲突概率越高。\n\n解决冲突的方法主要有开放定址法和链地址法。开放定址法在冲突时按某种探测序列寻找下一个空位，包括线性探测、二次探测和双重散列；线性探测容易产生堆积，删除元素时需要特殊标记。链地址法把同一哈希地址的元素组织成链表。哈希表的查找效率依赖哈希函数和冲突处理，不能简单说任何情况下都是 O(1)。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.657,
+          "category": "prerequisite"
+        },
+        "no_graph": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第5讲_排序与查找.md》第 5 讲（5.5 哈希表）：哈希表是一种通过哈希函数把关键字映射到存储位置、从而实现快速查找的数据结构。理想情况下，哈希表查找、插入和删除的平均时间复杂度为 O(1)，最坏情况下所有关键字冲突，退化为 O(n)。哈希函数应尽量均匀，常见方法有除留余数法、直接定址法和数字分析法。装载因子是已存元素数与表长之比，装载因子越大，冲突概率越高。\n\n解决冲突的方法主要有开放定址法和链地址法。开放定址法在冲突时按某种探测序列寻找下一个空位，包括线性探测、二次探测和双重散列；线性探测容易产生堆积，删除元素时需要特殊标记。链地址法把同一哈希地址的元素组织成链表。哈希表的查找效率依赖哈希函数和冲突处理，不能简单说任何情况下都是 O(1)。",
+          "sources": [
+            "第5讲_排序与查找.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.837,
+          "category": "prerequisite"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "学习「哈希表」之前需要掌握「线性表」。依据：（5.5 哈希表），原文：在学习哈希表之前需要掌握线性表，因为链地址法本质上用链表保存同义词。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_prerequisite",
+          "error": "",
+          "elapsed_ms": 12.247,
+          "category": "prerequisite"
+        }
+      }
+    },
+    {
+      "id": "S10-V1",
+      "seed_id": "S10",
+      "category": "importance",
+      "question": "图为什么是重点？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "排名第1",
+        "度中心性"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「图」综合重点分 0.8839，排名第 1。分项：提及次数 43（归一化 0.9348，贡献 0.3739）；Semantica 度中心性 0.4375（贡献 0.2100）；往年题命中 5 题（贡献 0.3000）。首次出处：《第4讲_图.md》第 4 讲，4.1 图的基本概念。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "importance",
+          "error": "",
+          "elapsed_ms": 113.949,
+          "category": "importance"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2022 年）：### 第1题\n\n栈是后进先出的线性表。请写出栈的入栈、出栈和取栈顶操作，并说明为什么用栈可以检查括号是否匹配。\n\n### 第2题\n\n循环队列采用牺牲一个存储单元的方案，数组容量为 8，front=5，rear=2。请判断队空还是队满，并计算当前元素个数。\n\n### 第3题\n\n给定一棵二叉树的先序序列和中序序列，画出这棵二叉树，并写出它的后序遍历序列。说明为什么只给先序和后序不能唯一确定二叉树。\n\n### 第4题\n\n二叉搜索树在插入有序关键字时为什么会退化？请给出一种避免退化的方法，并说明该方法的查找复杂度。\n\n### 第5题\n\n平衡二叉树中某结点的平衡因子为 2，请说明可能的原因以及需要进行",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.276,
+          "category": "importance"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.478,
+          "category": "importance"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「图」综合重点分 0.8839，排名第 1。分项：提及次数 43（归一化 0.9348，贡献 0.3739）；Semantica 度中心性 0.4375（贡献 0.2100）；往年题命中 5 题（贡献 0.3000）。首次出处：，4.1 图的基本概念。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:importance",
+          "error": "",
+          "elapsed_ms": 1.609,
+          "category": "importance"
+        }
+      }
+    },
+    {
+      "id": "S10-V2",
+      "seed_id": "S10",
+      "category": "importance",
+      "question": "请根据课程资料回答：图为什么是重点？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "排名第1",
+        "度中心性"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「图」综合重点分 0.8839，排名第 1。分项：提及次数 43（归一化 0.9348，贡献 0.3739）；Semantica 度中心性 0.4375（贡献 0.2100）；往年题命中 5 题（贡献 0.3000）。首次出处：《第4讲_图.md》第 4 讲，4.1 图的基本概念。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "importance",
+          "error": "",
+          "elapsed_ms": 0.774,
+          "category": "importance"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2022 年）：### 第1题\n\n栈是后进先出的线性表。请写出栈的入栈、出栈和取栈顶操作，并说明为什么用栈可以检查括号是否匹配。\n\n### 第2题\n\n循环队列采用牺牲一个存储单元的方案，数组容量为 8，front=5，rear=2。请判断队空还是队满，并计算当前元素个数。\n\n### 第3题\n\n给定一棵二叉树的先序序列和中序序列，画出这棵二叉树，并写出它的后序遍历序列。说明为什么只给先序和后序不能唯一确定二叉树。\n\n### 第4题\n\n二叉搜索树在插入有序关键字时为什么会退化？请给出一种避免退化的方法，并说明该方法的查找复杂度。\n\n### 第5题\n\n平衡二叉树中某结点的平衡因子为 2，请说明可能的原因以及需要进行",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.392,
+          "category": "importance"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（复习建议与评分）：建议按“概念定义—结构性质—基本操作—复杂度—应用”五步复习，每个知识点至少能举一个例子。往年题中反复出现的知识点应优先复习，但不能只背答案。期末总评由平时作业、实验和闭卷考试组成，具体比例以教务系统为准。本大纲为合成教学资料，仅用于课程项目演示，不对应任何真实学校或真实课程。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.489,
+          "category": "importance"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「图」综合重点分 0.8839，排名第 1。分项：提及次数 43（归一化 0.9348，贡献 0.3739）；Semantica 度中心性 0.4375（贡献 0.2100）；往年题命中 5 题（贡献 0.3000）。首次出处：，4.1 图的基本概念。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:importance",
+          "error": "",
+          "elapsed_ms": 0.727,
+          "category": "importance"
+        }
+      }
+    },
+    {
+      "id": "S10-V3",
+      "seed_id": "S10",
+      "category": "importance",
+      "question": "复习时我想确认：图为什么是重点？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "排名第1",
+        "度中心性"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「图」综合重点分 0.8839，排名第 1。分项：提及次数 43（归一化 0.9348，贡献 0.3739）；Semantica 度中心性 0.4375（贡献 0.2100）；往年题命中 5 题（贡献 0.3000）。首次出处：《第4讲_图.md》第 4 讲，4.1 图的基本概念。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "importance",
+          "error": "",
+          "elapsed_ms": 0.66,
+          "category": "importance"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2022 年）：### 第1题\n\n栈是后进先出的线性表。请写出栈的入栈、出栈和取栈顶操作，并说明为什么用栈可以检查括号是否匹配。\n\n### 第2题\n\n循环队列采用牺牲一个存储单元的方案，数组容量为 8，front=5，rear=2。请判断队空还是队满，并计算当前元素个数。\n\n### 第3题\n\n给定一棵二叉树的先序序列和中序序列，画出这棵二叉树，并写出它的后序遍历序列。说明为什么只给先序和后序不能唯一确定二叉树。\n\n### 第4题\n\n二叉搜索树在插入有序关键字时为什么会退化？请给出一种避免退化的方法，并说明该方法的查找复杂度。\n\n### 第5题\n\n平衡二叉树中某结点的平衡因子为 2，请说明可能的原因以及需要进行",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.341,
+          "category": "importance"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2024 年）：### 第13题\n\n线性表、栈和队列都是线性结构，它们的操作限制有何不同？请结合应用场景说明。\n\n### 第14题\n\n什么是连通分量？如何用深度优先搜索求无向图的连通分量个数？请写出基本步骤。\n\n### 第15题\n\n请分析递归实现的二叉树后序遍历的时间复杂度和空间复杂度。若改用显式栈，空间复杂度是否一定下降？\n\n### 第16题\n\n高数上中的对数知识如何用于比较 O(log n)、O(n) 和 O(n log n)？请结合快速排序和归并排序说明。\n\n### 第17题\n\n拓扑排序的 Kahn 算法如何判断有向图中存在环？若图中存在环，能否得到完整拓扑序列？\n\n### 第18题\n\n数据结构期末复习",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.522,
+          "category": "importance"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「图」综合重点分 0.8839，排名第 1。分项：提及次数 43（归一化 0.9348，贡献 0.3739）；Semantica 度中心性 0.4375（贡献 0.2100）；往年题命中 5 题（贡献 0.3000）。首次出处：，4.1 图的基本概念。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:importance",
+          "error": "",
+          "elapsed_ms": 0.688,
+          "category": "importance"
+        }
+      }
+    },
+    {
+      "id": "S11-V1",
+      "seed_id": "S11",
+      "category": "importance",
+      "question": "时间复杂度为什么重要？",
+      "expected_sources": [
+        "第1讲_线性表.md"
+      ],
+      "keywords": [
+        "排名第2",
+        "往年题命中5"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「时间复杂度」综合重点分 0.8087，排名第 2。分项：提及次数 24（归一化 0.5217，贡献 0.2087）；Semantica 度中心性 0.6250（贡献 0.3000）；往年题命中 5 题（贡献 0.3000）。首次出处：《第1讲_线性表.md》第 1 讲，1.4 复杂度分析。",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "importance",
+          "error": "",
+          "elapsed_ms": 0.66,
+          "category": "importance"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.274,
+          "category": "importance"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.539,
+          "category": "importance"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「时间复杂度」综合重点分 0.8087，排名第 2。分项：提及次数 24（归一化 0.5217，贡献 0.2087）；Semantica 度中心性 0.6250（贡献 0.3000）；往年题命中 5 题（贡献 0.3000）。首次出处：，1.4 复杂度分析。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:importance",
+          "error": "",
+          "elapsed_ms": 0.817,
+          "category": "importance"
+        }
+      }
+    },
+    {
+      "id": "S11-V2",
+      "seed_id": "S11",
+      "category": "importance",
+      "question": "请根据课程资料回答：时间复杂度为什么重要？",
+      "expected_sources": [
+        "第1讲_线性表.md"
+      ],
+      "keywords": [
+        "排名第2",
+        "往年题命中5"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「时间复杂度」综合重点分 0.8087，排名第 2。分项：提及次数 24（归一化 0.5217，贡献 0.2087）；Semantica 度中心性 0.6250（贡献 0.3000）；往年题命中 5 题（贡献 0.3000）。首次出处：《第1讲_线性表.md》第 1 讲，1.4 复杂度分析。",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "importance",
+          "error": "",
+          "elapsed_ms": 0.798,
+          "category": "importance"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.474,
+          "category": "importance"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.645,
+          "category": "importance"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「时间复杂度」综合重点分 0.8087，排名第 2。分项：提及次数 24（归一化 0.5217，贡献 0.2087）；Semantica 度中心性 0.6250（贡献 0.3000）；往年题命中 5 题（贡献 0.3000）。首次出处：，1.4 复杂度分析。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:importance",
+          "error": "",
+          "elapsed_ms": 0.733,
+          "category": "importance"
+        }
+      }
+    },
+    {
+      "id": "S11-V3",
+      "seed_id": "S11",
+      "category": "importance",
+      "question": "复习时我想确认：时间复杂度为什么重要？",
+      "expected_sources": [
+        "第1讲_线性表.md"
+      ],
+      "keywords": [
+        "排名第2",
+        "往年题命中5"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「时间复杂度」综合重点分 0.8087，排名第 2。分项：提及次数 24（归一化 0.5217，贡献 0.2087）；Semantica 度中心性 0.6250（贡献 0.3000）；往年题命中 5 题（贡献 0.3000）。首次出处：《第1讲_线性表.md》第 1 讲，1.4 复杂度分析。",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "importance",
+          "error": "",
+          "elapsed_ms": 0.663,
+          "category": "importance"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.416,
+          "category": "importance"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.605,
+          "category": "importance"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「时间复杂度」综合重点分 0.8087，排名第 2。分项：提及次数 24（归一化 0.5217，贡献 0.2087）；Semantica 度中心性 0.6250（贡献 0.3000）；往年题命中 5 题（贡献 0.3000）。首次出处：，1.4 复杂度分析。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:importance",
+          "error": "",
+          "elapsed_ms": 0.71,
+          "category": "importance"
+        }
+      }
+    },
+    {
+      "id": "S12-V1",
+      "seed_id": "S12",
+      "category": "multi_constraint",
+      "question": "二叉搜索树和平衡二叉树分别在哪一讲？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉搜索树",
+        "平衡二叉树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉搜索树」出现在《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。\n「平衡二叉树」出现在《第3讲_树与二叉树.md》第 3 讲（3.4 平衡二叉树）。原文：平衡二叉树是一种高度平衡的二叉搜索树，最常见的是 AVL 树。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 12.569,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。由于中序遍历二叉搜索树会得到递增序列，判断一棵二叉树是否为二叉搜索树时，可以检查中序序列是否严格递增。查找时从根开始比较关键字，小于当前结点进入左子树，大于则进入右子树，相等表示命中。查找、插入和删除的平均时间复杂度都是 O(log n)，但在数据有序插入时会退化成单链表，最坏时间复杂度变为 O(n)。\n\n在学习二叉搜索树之前需要掌握二叉树，因为它的结构、遍历和递归操作都建立在对二叉树的理解之上。删除二叉搜索树结点分三种情况：叶结点直接删除；只有一个孩子时用孩子替代；有两个孩",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.437,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.6 本讲小结）：本讲从树的层次结构出发，依次讨论了二叉树、二叉搜索树、平衡二叉树和堆。二叉树给出基本形态和遍历，二叉搜索树增加有序性，平衡二叉树增加高度约束，堆则用完全二叉树实现优先队列。复习时应把“结构约束—操作—复杂度—典型应用”串成一条线。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.68,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉搜索树」出现在（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。\n「平衡二叉树」出现在（3.4 平衡二叉树）。原文：平衡二叉树是一种高度平衡的二叉搜索树，最常见的是 AVL 树。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 17.038,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S12-V2",
+      "seed_id": "S12",
+      "category": "multi_constraint",
+      "question": "请根据课程资料回答：二叉搜索树和平衡二叉树分别在哪一讲？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉搜索树",
+        "平衡二叉树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉搜索树」出现在《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。\n「平衡二叉树」出现在《第3讲_树与二叉树.md》第 3 讲（3.4 平衡二叉树）。原文：平衡二叉树是一种高度平衡的二叉搜索树，最常见的是 AVL 树。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 19.771,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。由于中序遍历二叉搜索树会得到递增序列，判断一棵二叉树是否为二叉搜索树时，可以检查中序序列是否严格递增。查找时从根开始比较关键字，小于当前结点进入左子树，大于则进入右子树，相等表示命中。查找、插入和删除的平均时间复杂度都是 O(log n)，但在数据有序插入时会退化成单链表，最坏时间复杂度变为 O(n)。\n\n在学习二叉搜索树之前需要掌握二叉树，因为它的结构、遍历和递归操作都建立在对二叉树的理解之上。删除二叉搜索树结点分三种情况：叶结点直接删除；只有一个孩子时用孩子替代；有两个孩",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.716,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.6 本讲小结）：本讲从树的层次结构出发，依次讨论了二叉树、二叉搜索树、平衡二叉树和堆。二叉树给出基本形态和遍历，二叉搜索树增加有序性，平衡二叉树增加高度约束，堆则用完全二叉树实现优先队列。复习时应把“结构约束—操作—复杂度—典型应用”串成一条线。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.779,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉搜索树」出现在（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。\n「平衡二叉树」出现在（3.4 平衡二叉树）。原文：平衡二叉树是一种高度平衡的二叉搜索树，最常见的是 AVL 树。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 14.795,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S12-V3",
+      "seed_id": "S12",
+      "category": "multi_constraint",
+      "question": "复习时我想确认：二叉搜索树和平衡二叉树分别在哪一讲？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉搜索树",
+        "平衡二叉树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉搜索树」出现在《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。\n「平衡二叉树」出现在《第3讲_树与二叉树.md》第 3 讲（3.4 平衡二叉树）。原文：平衡二叉树是一种高度平衡的二叉搜索树，最常见的是 AVL 树。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 16.041,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 1.0,
+          "score": 0.7,
+          "accurate": false,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.3 二叉搜索树）：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。由于中序遍历二叉搜索树会得到递增序列，判断一棵二叉树是否为二叉搜索树时，可以检查中序序列是否严格递增。查找时从根开始比较关键字，小于当前结点进入左子树，大于则进入右子树，相等表示命中。查找、插入和删除的平均时间复杂度都是 O(log n)，但在数据有序插入时会退化成单链表，最坏时间复杂度变为 O(n)。\n\n在学习二叉搜索树之前需要掌握二叉树，因为它的结构、遍历和递归操作都建立在对二叉树的理解之上。删除二叉搜索树结点分三种情况：叶结点直接删除；只有一个孩子时用孩子替代；有两个孩",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.575,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.6 本讲小结）：本讲从树的层次结构出发，依次讨论了二叉树、二叉搜索树、平衡二叉树和堆。二叉树给出基本形态和遍历，二叉搜索树增加有序性，平衡二叉树增加高度约束，堆则用完全二叉树实现优先队列。复习时应把“结构约束—操作—复杂度—典型应用”串成一条线。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.738,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉搜索树」出现在（3.3 二叉搜索树）。原文：二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。\n「平衡二叉树」出现在（3.4 平衡二叉树）。原文：平衡二叉树是一种高度平衡的二叉搜索树，最常见的是 AVL 树。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 12.722,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S13-V1",
+      "seed_id": "S13",
+      "category": "multi_constraint",
+      "question": "邻接矩阵和邻接表分别在哪一讲？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "邻接矩阵",
+        "邻接表"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「邻接矩阵」出现在《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；\n「邻接表」出现在《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 12.963,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）：图的存储结构包括邻接矩阵和邻接表。邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；对于带权图，数组元素保存权值，不存在边时用无穷大表示。邻接矩阵适合稠密图，判断两个顶点之间是否有边只需 O(1) 时间，但空间复杂度为 O(n²)，遍历一个顶点的所有邻边需要 O(n)。\n\n邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。邻接表的空间复杂度为 O(n+m)，适合稀疏图，找出一个顶点的所有邻边只需要与该顶点度成正比的时间。缺点是判断任意两点是否相邻需要遍历边表。两种表示没有绝对优劣，应根据图的稠密程度和主要操作选择。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.366,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.6 本讲小结）：本讲先建立图的基本术语，再讨论邻接矩阵和邻接表两种存储结构，最后介绍 DFS、BFS、连通分量、拓扑排序、最小生成树和最短路径。DFS 依赖递归和栈，BFS 依赖队列，复习时应同时掌握类型前提与复杂度。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.593,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「邻接矩阵」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；\n「邻接表」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 10.34,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S13-V2",
+      "seed_id": "S13",
+      "category": "multi_constraint",
+      "question": "请根据课程资料回答：邻接矩阵和邻接表分别在哪一讲？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "邻接矩阵",
+        "邻接表"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「邻接矩阵」出现在《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；\n「邻接表」出现在《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 11.907,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）：图的存储结构包括邻接矩阵和邻接表。邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；对于带权图，数组元素保存权值，不存在边时用无穷大表示。邻接矩阵适合稠密图，判断两个顶点之间是否有边只需 O(1) 时间，但空间复杂度为 O(n²)，遍历一个顶点的所有邻边需要 O(n)。\n\n邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。邻接表的空间复杂度为 O(n+m)，适合稀疏图，找出一个顶点的所有邻边只需要与该顶点度成正比的时间。缺点是判断任意两点是否相邻需要遍历边表。两种表示没有绝对优劣，应根据图的稠密程度和主要操作选择。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.53,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）：图的存储结构包括邻接矩阵和邻接表。邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；对于带权图，数组元素保存权值，不存在边时用无穷大表示。邻接矩阵适合稠密图，判断两个顶点之间是否有边只需 O(1) 时间，但空间复杂度为 O(n²)，遍历一个顶点的所有邻边需要 O(n)。\n\n邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。邻接表的空间复杂度为 O(n+m)，适合稀疏图，找出一个顶点的所有邻边只需要与该顶点度成正比的时间。缺点是判断任意两点是否相邻需要遍历边表。两种表示没有绝对优劣，应根据图的稠密程度和主要操作选择。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.683,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「邻接矩阵」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；\n「邻接表」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 13.937,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S13-V3",
+      "seed_id": "S13",
+      "category": "multi_constraint",
+      "question": "复习时我想确认：邻接矩阵和邻接表分别在哪一讲？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "邻接矩阵",
+        "邻接表"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「邻接矩阵」出现在《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；\n「邻接表」出现在《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 12.507,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.2 图的存储：邻接矩阵与邻接表）：图的存储结构包括邻接矩阵和邻接表。邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；对于带权图，数组元素保存权值，不存在边时用无穷大表示。邻接矩阵适合稠密图，判断两个顶点之间是否有边只需 O(1) 时间，但空间复杂度为 O(n²)，遍历一个顶点的所有邻边需要 O(n)。\n\n邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。邻接表的空间复杂度为 O(n+m)，适合稀疏图，找出一个顶点的所有邻边只需要与该顶点度成正比的时间。缺点是判断任意两点是否相邻需要遍历边表。两种表示没有绝对优劣，应根据图的稠密程度和主要操作选择。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.499,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.6 本讲小结）：本讲先建立图的基本术语，再讨论邻接矩阵和邻接表两种存储结构，最后介绍 DFS、BFS、连通分量、拓扑排序、最小生成树和最短路径。DFS 依赖递归和栈，BFS 依赖队列，复习时应同时掌握类型前提与复杂度。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.648,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「邻接矩阵」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；\n「邻接表」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 10.777,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S14-V1",
+      "seed_id": "S14",
+      "category": "multi_constraint",
+      "question": "栈和队列分别在哪一讲？",
+      "expected_sources": [
+        "第2讲_栈与队列.md"
+      ],
+      "keywords": [
+        "栈",
+        "队列"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「栈」出现在《第2讲_栈与队列.md》第 2 讲（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。\n「队列」出现在《第2讲_栈与队列.md》第 2 讲（2.2 队列：先进先出的线性表）。原文：队列是先进先出（FIFO）的线性表，只允许在队尾插入元素、在队头删除元素。",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 14.649,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第2讲_栈与队列.md》第 2 讲（2.2 队列：先进先出的线性表）：队列是先进先出（FIFO）的线性表，只允许在队尾插入元素、在队头删除元素。插入称为入队，删除称为出队。队列适合描述排队服务、任务调度、缓冲区以及图的广度优先搜索等场景。与栈一样，队列可以用顺序存储或链式存储实现。链队列需要维护队头和队尾两个指针；顺序队列如果简单地让队头指针后移，会出现“假溢出”，也就是数组中仍有空位但队尾已经到达末端。\n\n队列的基本操作包括初始化、判空、入队、出队和取队头。设计队列抽象数据类型时，必须明确操作失败时的返回值或异常，以及在空队列上出队时的处理策略。实际程序中还常见优先队列：元素按优先级而不是到达顺序出队，它通常用堆实现。优先队列不属于本讲的普通队列，但两者的接口",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.299,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第2讲_栈与队列.md》第 2 讲（2.5 本讲小结）：栈和队列都是操作受限的线性表，区别在于受限的位置不同：栈在同一端进出，队列在一端进、另一端出。循环队列通过取模把顺序存储的空间循环利用，但必须把队空和队满的判定规则记牢。递归不是一种数据结构，但它与栈紧密相关，是后续树遍历和图搜索的重要基础。复习时应能够手写循环队列入队出队代码，并说明递归出口和复杂度。",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.532,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「栈」出现在（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。\n「队列」出现在（2.2 队列：先进先出的线性表）。原文：队列是先进先出（FIFO）的线性表，只允许在队尾插入元素、在队头删除元素。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 14.343,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S14-V2",
+      "seed_id": "S14",
+      "category": "multi_constraint",
+      "question": "请根据课程资料回答：栈和队列分别在哪一讲？",
+      "expected_sources": [
+        "第2讲_栈与队列.md"
+      ],
+      "keywords": [
+        "栈",
+        "队列"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「栈」出现在《第2讲_栈与队列.md》第 2 讲（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。\n「队列」出现在《第2讲_栈与队列.md》第 2 讲（2.2 队列：先进先出的线性表）。原文：队列是先进先出（FIFO）的线性表，只允许在队尾插入元素、在队头删除元素。",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 16.736,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第2讲_栈与队列.md》第 2 讲（2.2 队列：先进先出的线性表）：队列是先进先出（FIFO）的线性表，只允许在队尾插入元素、在队头删除元素。插入称为入队，删除称为出队。队列适合描述排队服务、任务调度、缓冲区以及图的广度优先搜索等场景。与栈一样，队列可以用顺序存储或链式存储实现。链队列需要维护队头和队尾两个指针；顺序队列如果简单地让队头指针后移，会出现“假溢出”，也就是数组中仍有空位但队尾已经到达末端。\n\n队列的基本操作包括初始化、判空、入队、出队和取队头。设计队列抽象数据类型时，必须明确操作失败时的返回值或异常，以及在空队列上出队时的处理策略。实际程序中还常见优先队列：元素按优先级而不是到达顺序出队，它通常用堆实现。优先队列不属于本讲的普通队列，但两者的接口",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.762,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第2讲_栈与队列.md》第 2 讲（2.5 本讲小结）：栈和队列都是操作受限的线性表，区别在于受限的位置不同：栈在同一端进出，队列在一端进、另一端出。循环队列通过取模把顺序存储的空间循环利用，但必须把队空和队满的判定规则记牢。递归不是一种数据结构，但它与栈紧密相关，是后续树遍历和图搜索的重要基础。复习时应能够手写循环队列入队出队代码，并说明递归出口和复杂度。",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.945,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「栈」出现在（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。\n「队列」出现在（2.2 队列：先进先出的线性表）。原文：队列是先进先出（FIFO）的线性表，只允许在队尾插入元素、在队头删除元素。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 19.774,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S14-V3",
+      "seed_id": "S14",
+      "category": "multi_constraint",
+      "question": "复习时我想确认：栈和队列分别在哪一讲？",
+      "expected_sources": [
+        "第2讲_栈与队列.md"
+      ],
+      "keywords": [
+        "栈",
+        "队列"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「栈」出现在《第2讲_栈与队列.md》第 2 讲（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。\n「队列」出现在《第2讲_栈与队列.md》第 2 讲（2.2 队列：先进先出的线性表）。原文：队列是先进先出（FIFO）的线性表，只允许在队尾插入元素、在队头删除元素。",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 16.326,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第2讲_栈与队列.md》第 2 讲（2.2 队列：先进先出的线性表）：队列是先进先出（FIFO）的线性表，只允许在队尾插入元素、在队头删除元素。插入称为入队，删除称为出队。队列适合描述排队服务、任务调度、缓冲区以及图的广度优先搜索等场景。与栈一样，队列可以用顺序存储或链式存储实现。链队列需要维护队头和队尾两个指针；顺序队列如果简单地让队头指针后移，会出现“假溢出”，也就是数组中仍有空位但队尾已经到达末端。\n\n队列的基本操作包括初始化、判空、入队、出队和取队头。设计队列抽象数据类型时，必须明确操作失败时的返回值或异常，以及在空队列上出队时的处理策略。实际程序中还常见优先队列：元素按优先级而不是到达顺序出队，它通常用堆实现。优先队列不属于本讲的普通队列，但两者的接口",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.432,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第2讲_栈与队列.md》第 2 讲（2.5 本讲小结）：栈和队列都是操作受限的线性表，区别在于受限的位置不同：栈在同一端进出，队列在一端进、另一端出。循环队列通过取模把顺序存储的空间循环利用，但必须把队空和队满的判定规则记牢。递归不是一种数据结构，但它与栈紧密相关，是后续树遍历和图搜索的重要基础。复习时应能够手写循环队列入队出队代码，并说明递归出口和复杂度。",
+          "sources": [
+            "第2讲_栈与队列.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.602,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「栈」出现在（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。\n「队列」出现在（2.2 队列：先进先出的线性表）。原文：队列是先进先出（FIFO）的线性表，只允许在队尾插入元素、在队头删除元素。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 13.789,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S15-V1",
+      "seed_id": "S15",
+      "category": "refusal",
+      "question": "量子纠错码在课程中如何讲解？",
+      "expected_sources": [],
+      "keywords": [],
+      "expect_refusal": true,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "refusal",
+          "error": "",
+          "elapsed_ms": 0.371,
+          "category": "refusal"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（先修要求）：先修课程包括高等数学上册（简称高数上）和程序设计基础。高等数学上册中的极限、对数与求和知识用于分析时间复杂度；程序设计基础中的函数、指针和递归用于实现链表、树与图算法。课程大纲把高数上列为数据分析类课程的基础，但本助手只把它作为知识图谱中的先修课程节点，不展开数学推导。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.204,
+          "category": "refusal"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2024 年）：### 第13题\n\n线性表、栈和队列都是线性结构，它们的操作限制有何不同？请结合应用场景说明。\n\n### 第14题\n\n什么是连通分量？如何用深度优先搜索求无向图的连通分量个数？请写出基本步骤。\n\n### 第15题\n\n请分析递归实现的二叉树后序遍历的时间复杂度和空间复杂度。若改用显式栈，空间复杂度是否一定下降？\n\n### 第16题\n\n高数上中的对数知识如何用于比较 O(log n)、O(n) 和 O(n log n)？请结合快速排序和归并排序说明。\n\n### 第17题\n\n拓扑排序的 Kahn 算法如何判断有向图中存在环？若图中存在环，能否得到完整拓扑序列？\n\n### 第18题\n\n数据结构期末复习",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.22,
+          "category": "refusal"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "no_provenance:refusal",
+          "error": "",
+          "elapsed_ms": 0.287,
+          "category": "refusal"
+        }
+      }
+    },
+    {
+      "id": "S15-V2",
+      "seed_id": "S15",
+      "category": "refusal",
+      "question": "Variant 2: 量子纠错码在课程中如何讲解？",
+      "expected_sources": [],
+      "keywords": [],
+      "expect_refusal": true,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "refusal",
+          "error": "",
+          "elapsed_ms": 0.277,
+          "category": "refusal"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（先修要求）：先修课程包括高等数学上册（简称高数上）和程序设计基础。高等数学上册中的极限、对数与求和知识用于分析时间复杂度；程序设计基础中的函数、指针和递归用于实现链表、树与图算法。课程大纲把高数上列为数据分析类课程的基础，但本助手只把它作为知识图谱中的先修课程节点，不展开数学推导。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.216,
+          "category": "refusal"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2024 年）：### 第13题\n\n线性表、栈和队列都是线性结构，它们的操作限制有何不同？请结合应用场景说明。\n\n### 第14题\n\n什么是连通分量？如何用深度优先搜索求无向图的连通分量个数？请写出基本步骤。\n\n### 第15题\n\n请分析递归实现的二叉树后序遍历的时间复杂度和空间复杂度。若改用显式栈，空间复杂度是否一定下降？\n\n### 第16题\n\n高数上中的对数知识如何用于比较 O(log n)、O(n) 和 O(n log n)？请结合快速排序和归并排序说明。\n\n### 第17题\n\n拓扑排序的 Kahn 算法如何判断有向图中存在环？若图中存在环，能否得到完整拓扑序列？\n\n### 第18题\n\n数据结构期末复习",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.201,
+          "category": "refusal"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "no_provenance:refusal",
+          "error": "",
+          "elapsed_ms": 0.275,
+          "category": "refusal"
+        }
+      }
+    },
+    {
+      "id": "S15-V3",
+      "seed_id": "S15",
+      "category": "refusal",
+      "question": "Variant 3: 量子纠错码在课程中如何讲解？",
+      "expected_sources": [],
+      "keywords": [],
+      "expect_refusal": true,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "refusal",
+          "error": "",
+          "elapsed_ms": 1.283,
+          "category": "refusal"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2024 年）：### 第13题\n\n线性表、栈和队列都是线性结构，它们的操作限制有何不同？请结合应用场景说明。\n\n### 第14题\n\n什么是连通分量？如何用深度优先搜索求无向图的连通分量个数？请写出基本步骤。\n\n### 第15题\n\n请分析递归实现的二叉树后序遍历的时间复杂度和空间复杂度。若改用显式栈，空间复杂度是否一定下降？\n\n### 第16题\n\n高数上中的对数知识如何用于比较 O(log n)、O(n) 和 O(n log n)？请结合快速排序和归并排序说明。\n\n### 第17题\n\n拓扑排序的 Kahn 算法如何判断有向图中存在环？若图中存在环，能否得到完整拓扑序列？\n\n### 第18题\n\n数据结构期末复习",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.37,
+          "category": "refusal"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2024 年）：### 第13题\n\n线性表、栈和队列都是线性结构，它们的操作限制有何不同？请结合应用场景说明。\n\n### 第14题\n\n什么是连通分量？如何用深度优先搜索求无向图的连通分量个数？请写出基本步骤。\n\n### 第15题\n\n请分析递归实现的二叉树后序遍历的时间复杂度和空间复杂度。若改用显式栈，空间复杂度是否一定下降？\n\n### 第16题\n\n高数上中的对数知识如何用于比较 O(log n)、O(n) 和 O(n log n)？请结合快速排序和归并排序说明。\n\n### 第17题\n\n拓扑排序的 Kahn 算法如何判断有向图中存在环？若图中存在环，能否得到完整拓扑序列？\n\n### 第18题\n\n数据结构期末复习",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.353,
+          "category": "refusal"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "no_provenance:refusal",
+          "error": "",
+          "elapsed_ms": 0.47,
+          "category": "refusal"
+        }
+      }
+    },
+    {
+      "id": "S16-V1",
+      "seed_id": "S16",
+      "category": "refusal",
+      "question": "机器学习模型的过拟合怎么处理？",
+      "expected_sources": [],
+      "keywords": [],
+      "expect_refusal": true,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "refusal",
+          "error": "",
+          "elapsed_ms": 0.494,
+          "category": "refusal"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《第4讲_图.md》第 4 讲（4.5 最小生成树与最短路径）：最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。Prim 算法从一个顶点开始，每次把连接已选集合与未选集合的最小权边加入生成树，适合稠密图，使用邻接矩阵和简单扫描时复杂度为 O(n²)。Kruskal 算法按权值从小到大考察边，用并查集判断是否成环，适合稀疏图，复杂度主要由排序决定，为 O(m log m)。在学习最小生成树之前需要掌握图，否则无法理解连通、环和生成树的含义。\n\n最短路径关注两点之间权值最小的路径。Dijkstra 算法适合非负权图的单源最短路径，每次选择当前距离最小的未确定顶点并松弛其邻边，使用邻接表和优先队列可把复杂度降到 ",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.352,
+          "category": "refusal"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.354,
+          "category": "refusal"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "no_provenance:refusal",
+          "error": "",
+          "elapsed_ms": 0.475,
+          "category": "refusal"
+        }
+      }
+    },
+    {
+      "id": "S16-V2",
+      "seed_id": "S16",
+      "category": "refusal",
+      "question": "Variant 2: 机器学习模型的过拟合怎么处理？",
+      "expected_sources": [],
+      "keywords": [],
+      "expect_refusal": true,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "refusal",
+          "error": "",
+          "elapsed_ms": 0.483,
+          "category": "refusal"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.398,
+          "category": "refusal"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.364,
+          "category": "refusal"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "no_provenance:refusal",
+          "error": "",
+          "elapsed_ms": 0.495,
+          "category": "refusal"
+        }
+      }
+    },
+    {
+      "id": "S16-V3",
+      "seed_id": "S16",
+      "category": "refusal",
+      "question": "Variant 3: 机器学习模型的过拟合怎么处理？",
+      "expected_sources": [],
+      "keywords": [],
+      "expect_refusal": true,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "refusal",
+          "error": "",
+          "elapsed_ms": 0.479,
+          "category": "refusal"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.398,
+          "category": "refusal"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.366,
+          "category": "refusal"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "no_provenance:refusal",
+          "error": "",
+          "elapsed_ms": 0.545,
+          "category": "refusal"
+        }
+      }
+    },
+    {
+      "id": "S17-V1",
+      "seed_id": "S17",
+      "category": "bad_input",
+      "question": "???",
+      "expected_sources": [],
+      "keywords": [],
+      "expect_refusal": true,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "refusal",
+          "error": "",
+          "elapsed_ms": 0.014,
+          "category": "bad_input"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.01,
+          "category": "bad_input"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.25,
+          "category": "bad_input"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "no_provenance:refusal",
+          "error": "",
+          "elapsed_ms": 0.024,
+          "category": "bad_input"
+        }
+      }
+    },
+    {
+      "id": "S17-V2",
+      "seed_id": "S17",
+      "category": "bad_input",
+      "question": "Variant 2: ???",
+      "expected_sources": [],
+      "keywords": [],
+      "expect_refusal": true,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "refusal",
+          "error": "",
+          "elapsed_ms": 0.363,
+          "category": "bad_input"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《第3讲_树与二叉树.md》第 3 讲（3.2 二叉树与遍历）：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。二叉树可以是空树，也可以只有一个根结点。二叉树包括二叉搜索树和平衡二叉树等特殊形态。满二叉树要求每一层的结点数都达到最大；完全二叉树要求除最后一层外各层都满，且最后一层的结点从左到右连续排列。完全二叉树可以用数组紧凑存储，若结点下标从 1 开始，则结点 i 的左孩子为 2i、右孩子为 2i+1、父结点为 i/2 向下取整。\n\n二叉树的遍历包括深度优先搜索和广度优先搜索两大类。深度优先遍历又分为先序、中序和后序：先序访问“根—左—右”，中序访问“左—根—右”，后序访问“左—右—根”。广度优先遍历又称层序遍历，借助队",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.089,
+          "category": "bad_input"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2022 年）：### 第1题\n\n栈是后进先出的线性表。请写出栈的入栈、出栈和取栈顶操作，并说明为什么用栈可以检查括号是否匹配。\n\n### 第2题\n\n循环队列采用牺牲一个存储单元的方案，数组容量为 8，front=5，rear=2。请判断队空还是队满，并计算当前元素个数。\n\n### 第3题\n\n给定一棵二叉树的先序序列和中序序列，画出这棵二叉树，并写出它的后序遍历序列。说明为什么只给先序和后序不能唯一确定二叉树。\n\n### 第4题\n\n二叉搜索树在插入有序关键字时为什么会退化？请给出一种避免退化的方法，并说明该方法的查找复杂度。\n\n### 第5题\n\n平衡二叉树中某结点的平衡因子为 2，请说明可能的原因以及需要进行",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.269,
+          "category": "bad_input"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "no_provenance:refusal",
+          "error": "",
+          "elapsed_ms": 0.371,
+          "category": "bad_input"
+        }
+      }
+    },
+    {
+      "id": "S17-V3",
+      "seed_id": "S17",
+      "category": "bad_input",
+      "question": "Variant 3: ???",
+      "expected_sources": [],
+      "keywords": [],
+      "expect_refusal": true,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "refusal",
+          "error": "",
+          "elapsed_ms": 0.358,
+          "category": "bad_input"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.087,
+          "category": "bad_input"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2022 年）：### 第1题\n\n栈是后进先出的线性表。请写出栈的入栈、出栈和取栈顶操作，并说明为什么用栈可以检查括号是否匹配。\n\n### 第2题\n\n循环队列采用牺牲一个存储单元的方案，数组容量为 8，front=5，rear=2。请判断队空还是队满，并计算当前元素个数。\n\n### 第3题\n\n给定一棵二叉树的先序序列和中序序列，画出这棵二叉树，并写出它的后序遍历序列。说明为什么只给先序和后序不能唯一确定二叉树。\n\n### 第4题\n\n二叉搜索树在插入有序关键字时为什么会退化？请给出一种避免退化的方法，并说明该方法的查找复杂度。\n\n### 第5题\n\n平衡二叉树中某结点的平衡因子为 2，请说明可能的原因以及需要进行",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.265,
+          "category": "bad_input"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "资料中没有找到相关知识点。",
+          "sources": [],
+          "refused": true,
+          "mode": "no_provenance:refusal",
+          "error": "",
+          "elapsed_ms": 0.366,
+          "category": "bad_input"
+        }
+      }
+    },
+    {
+      "id": "S18-V1",
+      "seed_id": "S18",
+      "category": "alias",
+      "question": "高数上指的是哪门课，在哪一讲提到？",
+      "expected_sources": [
+        "第1讲_线性表.md"
+      ],
+      "keywords": [
+        "高等数学"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「高等数学」出现在《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）。原文：在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.531,
+          "category": "alias"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（先修要求）：先修课程包括高等数学上册（简称高数上）和程序设计基础。高等数学上册中的极限、对数与求和知识用于分析时间复杂度；程序设计基础中的函数、指针和递归用于实现链表、树与图算法。课程大纲把高数上列为数据分析类课程的基础，但本助手只把它作为知识图谱中的先修课程节点，不展开数学推导。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.374,
+          "category": "alias"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（先修要求）：先修课程包括高等数学上册（简称高数上）和程序设计基础。高等数学上册中的极限、对数与求和知识用于分析时间复杂度；程序设计基础中的函数、指针和递归用于实现链表、树与图算法。课程大纲把高数上列为数据分析类课程的基础，但本助手只把它作为知识图谱中的先修课程节点，不展开数学推导。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.52,
+          "category": "alias"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「高等数学」出现在（1.4 复杂度分析）。原文：在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.822,
+          "category": "alias"
+        }
+      }
+    },
+    {
+      "id": "S18-V2",
+      "seed_id": "S18",
+      "category": "alias",
+      "question": "请根据课程资料回答：高数上指的是哪门课，在哪一讲提到？",
+      "expected_sources": [
+        "第1讲_线性表.md"
+      ],
+      "keywords": [
+        "高等数学"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「高等数学」出现在《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）。原文：在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 5.687,
+          "category": "alias"
+        },
+        "keyword_retrieval": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（先修要求）：先修课程包括高等数学上册（简称高数上）和程序设计基础。高等数学上册中的极限、对数与求和知识用于分析时间复杂度；程序设计基础中的函数、指针和递归用于实现链表、树与图算法。课程大纲把高数上列为数据分析类课程的基础，但本助手只把它作为知识图谱中的先修课程节点，不展开数学推导。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.563,
+          "category": "alias"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（先修要求）：先修课程包括高等数学上册（简称高数上）和程序设计基础。高等数学上册中的极限、对数与求和知识用于分析时间复杂度；程序设计基础中的函数、指针和递归用于实现链表、树与图算法。课程大纲把高数上列为数据分析类课程的基础，但本助手只把它作为知识图谱中的先修课程节点，不展开数学推导。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.619,
+          "category": "alias"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「高等数学」出现在（1.4 复杂度分析）。原文：在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.322,
+          "category": "alias"
+        }
+      }
+    },
+    {
+      "id": "S18-V3",
+      "seed_id": "S18",
+      "category": "alias",
+      "question": "复习时我想确认：高数上指的是哪门课，在哪一讲提到？",
+      "expected_sources": [
+        "第1讲_线性表.md"
+      ],
+      "keywords": [
+        "高等数学"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「高等数学」出现在《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）。原文：在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 5.283,
+          "category": "alias"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2024 年）：### 第13题\n\n线性表、栈和队列都是线性结构，它们的操作限制有何不同？请结合应用场景说明。\n\n### 第14题\n\n什么是连通分量？如何用深度优先搜索求无向图的连通分量个数？请写出基本步骤。\n\n### 第15题\n\n请分析递归实现的二叉树后序遍历的时间复杂度和空间复杂度。若改用显式栈，空间复杂度是否一定下降？\n\n### 第16题\n\n高数上中的对数知识如何用于比较 O(log n)、O(n) 和 O(n log n)？请结合快速排序和归并排序说明。\n\n### 第17题\n\n拓扑排序的 Kahn 算法如何判断有向图中存在环？若图中存在环，能否得到完整拓扑序列？\n\n### 第18题\n\n数据结构期末复习",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.45,
+          "category": "alias"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（先修要求）：先修课程包括高等数学上册（简称高数上）和程序设计基础。高等数学上册中的极限、对数与求和知识用于分析时间复杂度；程序设计基础中的函数、指针和递归用于实现链表、树与图算法。课程大纲把高数上列为数据分析类课程的基础，但本助手只把它作为知识图谱中的先修课程节点，不展开数学推导。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.636,
+          "category": "alias"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「高等数学」出现在（1.4 复杂度分析）。原文：在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 7.609,
+          "category": "alias"
+        }
+      }
+    },
+    {
+      "id": "S19-V1",
+      "seed_id": "S19",
+      "category": "alias",
+      "question": "Binary Tree 的定义在哪一讲？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉树」出现在《第3讲_树与二叉树.md》第 3 讲（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 8.518,
+          "category": "alias"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.1 从数据元素到线性表）：数据结构研究数据元素之间的关系以及在这些关系上定义的操作。线性表是最基本、最常用的一种线性结构，它由 n（n≥0）个类型相同的数据元素组成一个有限序列。除第一个元素外，每个元素都有且仅有一个直接前驱；除最后一个元素外，每个元素都有且仅有一个直接后继。线性表包括顺序表和链表，两者都支持查找、插入和删除等基本操作，但在存储方式和代价上差别明显。线性表也是学习栈、队列和树等内容的基础。\n\n从抽象数据类型角度看，线性表最重要的不是元素存放在哪里，而是元素之间保持“一对一”的逻辑次序。只要操作能够维护这种次序，具体实现可以不同。考试中常见的问法是：给定一个顺序表或链表，要求分析在第 i 个位置插入元素的",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.278,
+          "category": "alias"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（讲义安排与重点）：第一次专题课是线性表，重点掌握线性表、顺序表、链表、时间复杂度和空间复杂度的差异。第二次专题课是栈与队列，重点掌握栈（堆栈）、队列、循环队列以及递归与调用栈的关系。第三次专题课是树与二叉树，重点掌握树、森林、二叉树（Binary Tree）、遍历、二叉搜索树、平衡二叉树和堆。第四次专题课是图，重点掌握图、邻接矩阵、邻接表、深度优先搜索（DFS）、广度优先搜索（BFS）、连通分量、拓扑排序、最小生成树和最短路径。第五次专题课是排序与查找，重点掌握稳定性、冒泡排序、插入排序、选择排序、快速排序、归并排序和哈希表。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.531,
+          "category": "alias"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉树」出现在（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 7.374,
+          "category": "alias"
+        }
+      }
+    },
+    {
+      "id": "S19-V2",
+      "seed_id": "S19",
+      "category": "alias",
+      "question": "请根据课程资料回答：Binary Tree 的定义在哪一讲？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉树」出现在《第3讲_树与二叉树.md》第 3 讲（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.136,
+          "category": "alias"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（先修要求）：先修课程包括高等数学上册（简称高数上）和程序设计基础。高等数学上册中的极限、对数与求和知识用于分析时间复杂度；程序设计基础中的函数、指针和递归用于实现链表、树与图算法。课程大纲把高数上列为数据分析类课程的基础，但本助手只把它作为知识图谱中的先修课程节点，不展开数学推导。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.448,
+          "category": "alias"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（复习建议与评分）：建议按“概念定义—结构性质—基本操作—复杂度—应用”五步复习，每个知识点至少能举一个例子。往年题中反复出现的知识点应优先复习，但不能只背答案。期末总评由平时作业、实验和闭卷考试组成，具体比例以教务系统为准。本大纲为合成教学资料，仅用于课程项目演示，不对应任何真实学校或真实课程。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.603,
+          "category": "alias"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉树」出现在（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 8.08,
+          "category": "alias"
+        }
+      }
+    },
+    {
+      "id": "S19-V3",
+      "seed_id": "S19",
+      "category": "alias",
+      "question": "复习时我想确认：Binary Tree 的定义在哪一讲？",
+      "expected_sources": [
+        "第3讲_树与二叉树.md"
+      ],
+      "keywords": [
+        "二叉树"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「二叉树」出现在《第3讲_树与二叉树.md》第 3 讲（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [
+            "第3讲_树与二叉树.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 6.251,
+          "category": "alias"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.0,
+          "source_score": 0.0,
+          "score": 0.0,
+          "accurate": false,
+          "answer": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时间复杂度与空间复杂度常常需要折中，复习时应结合具体操作说明最好、最坏和平均情况。\n\n在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。顺序表的随机访问是 O(1)，链",
+          "sources": [
+            "第1讲_线性表.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.421,
+          "category": "alias"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "《syllabus.md》第 1 讲（讲义安排与重点）：第一次专题课是线性表，重点掌握线性表、顺序表、链表、时间复杂度和空间复杂度的差异。第二次专题课是栈与队列，重点掌握栈（堆栈）、队列、循环队列以及递归与调用栈的关系。第三次专题课是树与二叉树，重点掌握树、森林、二叉树（Binary Tree）、遍历、二叉搜索树、平衡二叉树和堆。第四次专题课是图，重点掌握图、邻接矩阵、邻接表、深度优先搜索（DFS）、广度优先搜索（BFS）、连通分量、拓扑排序、最小生成树和最短路径。第五次专题课是排序与查找，重点掌握稳定性、冒泡排序、插入排序、选择排序、快速排序、归并排序和哈希表。",
+          "sources": [
+            "syllabus.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.597,
+          "category": "alias"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「二叉树」出现在（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 6.859,
+          "category": "alias"
+        }
+      }
+    },
+    {
+      "id": "S20-V1",
+      "seed_id": "S20",
+      "category": "multi_constraint",
+      "question": "DFS 和 BFS 有什么区别？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "深度优先搜索",
+        "广度优先搜索"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「深度优先搜索」出现在《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）。原文：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。\n「广度优先搜索」出现在《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）。原文：广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 15.7,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 0.0,
+          "score": 0.3,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.257,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。DFS 通常用递归实现，也可以显式使用栈。若图中有 n 个顶点、m 条边，用邻接表存储时 DFS 的时间复杂度为 O(n+m)，空间复杂度为 O(n)，其中调用栈的深度最坏可达 n。DFS 可以求连通分量、判断环、生成深度优先生成树，也可以用于拓扑排序。\n\n在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。BFS 第一次到达某个顶点时所经过的边数，就是无权图中从起点到该顶点",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.562,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「深度优先搜索」出现在（4.3 深度优先搜索与广度优先搜索）。原文：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。\n「广度优先搜索」出现在（4.3 深度优先搜索与广度优先搜索）。原文：广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 18.781,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S20-V2",
+      "seed_id": "S20",
+      "category": "multi_constraint",
+      "question": "请根据课程资料回答：DFS 和 BFS 有什么区别？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "深度优先搜索",
+        "广度优先搜索"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「深度优先搜索」出现在《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）。原文：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。\n「广度优先搜索」出现在《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）。原文：广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 13.635,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 0.0,
+          "score": 0.3,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.428,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。DFS 通常用递归实现，也可以显式使用栈。若图中有 n 个顶点、m 条边，用邻接表存储时 DFS 的时间复杂度为 O(n+m)，空间复杂度为 O(n)，其中调用栈的深度最坏可达 n。DFS 可以求连通分量、判断环、生成深度优先生成树，也可以用于拓扑排序。\n\n在学习深度优先搜索之前需要掌握递归，因为递归写法最直观，回溯过程依赖调用栈。广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。BFS 第一次到达某个顶点时所经过的边数，就是无权图中从起点到该顶点",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.604,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「深度优先搜索」出现在（4.3 深度优先搜索与广度优先搜索）。原文：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。\n「广度优先搜索」出现在（4.3 深度优先搜索与广度优先搜索）。原文：广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 14.46,
+          "category": "multi_constraint"
+        }
+      }
+    },
+    {
+      "id": "S20-V3",
+      "seed_id": "S20",
+      "category": "multi_constraint",
+      "question": "复习时我想确认：DFS 和 BFS 有什么区别？",
+      "expected_sources": [
+        "第4讲_图.md"
+      ],
+      "keywords": [
+        "深度优先搜索",
+        "广度优先搜索"
+      ],
+      "expect_refusal": false,
+      "systems": {
+        "full": {
+          "answer_score": 1.0,
+          "source_score": 1.0,
+          "score": 1.0,
+          "accurate": true,
+          "answer": "「深度优先搜索」出现在《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）。原文：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。\n「广度优先搜索」出现在《第4讲_图.md》第 4 讲（4.3 深度优先搜索与广度优先搜索）。原文：广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "graph_locate",
+          "error": "",
+          "elapsed_ms": 12.698,
+          "category": "multi_constraint"
+        },
+        "keyword_retrieval": {
+          "answer_score": 0.5,
+          "source_score": 0.0,
+          "score": 0.3,
+          "accurate": false,
+          "answer": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请说明该算法的适用条件和时间复杂度。\n\n### 第10题\n\n请比较快速排序和归并排序的平均时间复杂度、最坏时间复杂度、空间复杂度和稳定性。\n\n### 第11题\n\n哈希表使用线性探测法解决冲突。请说明删除元素时为什么不能直接置空，并给出一种处理办法。\n\n### 第12题\n\n请判断冒泡排序、插入排序、",
+          "sources": [
+            "past_exam.md"
+          ],
+          "refused": false,
+          "mode": "keyword",
+          "error": "",
+          "elapsed_ms": 0.406,
+          "category": "multi_constraint"
+        },
+        "no_graph": {
+          "answer_score": 0.0,
+          "source_score": 1.0,
+          "score": 0.4,
+          "accurate": false,
+          "answer": "《第4讲_图.md》第 4 讲（4.6 本讲小结）：本讲先建立图的基本术语，再讨论邻接矩阵和邻接表两种存储结构，最后介绍 DFS、BFS、连通分量、拓扑排序、最小生成树和最短路径。DFS 依赖递归和栈，BFS 依赖队列，复习时应同时掌握类型前提与复杂度。",
+          "sources": [
+            "第4讲_图.md"
+          ],
+          "refused": false,
+          "mode": "bm25",
+          "error": "",
+          "elapsed_ms": 0.605,
+          "category": "multi_constraint"
+        },
+        "no_provenance": {
+          "answer_score": 1.0,
+          "source_score": 0.0,
+          "score": 0.6,
+          "accurate": false,
+          "answer": "「深度优先搜索」出现在（4.3 深度优先搜索与广度优先搜索）。原文：深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。\n「广度优先搜索」出现在（4.3 深度优先搜索与广度优先搜索）。原文：广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。",
+          "sources": [],
+          "refused": false,
+          "mode": "no_provenance:graph_locate",
+          "error": "",
+          "elapsed_ms": 18.642,
+          "category": "multi_constraint"
+        }
+      }
+    }
+  ],
+  "failure_cases": {
+    "full": [],
+    "keyword_retrieval": [
+      {
+        "id": "S01-V1",
+        "category": "location",
+        "question": "栈在哪一讲、哪一节被定义？",
+        "expected_sources": [
+          "第2讲_栈与队列.md"
+        ],
+        "expected_keywords": [
+          "栈",
+          "后进先出"
+        ],
+        "actual_sources": [
+          "第1讲_线性表.md"
+        ],
+        "answer_preview": "《第1讲_线性表.md》第 1 讲（1.1 从数据元素到线性表）：数据结构研究数据元素之间的关系以及在这些关系上定义的操作。线性表是最基本、最常用的一种线性结构，它由 n（n≥0）个类型相同的数据元素组成一个有限序列。除第一个元素外，每个元素都有且仅有一个直接前驱；除最后一个元素外，每个元素都有且仅有一个直接后继。线性表包括顺序表和链表，两者都支持查找、插入",
+        "score": 0.3,
+        "answer_score": 0.5,
+        "source_score": 0.0,
+        "mode": "keyword",
+        "error": ""
+      },
+      {
+        "id": "S01-V2",
+        "category": "location",
+        "question": "请根据课程资料回答：栈在哪一讲、哪一节被定义？",
+        "expected_sources": [
+          "第2讲_栈与队列.md"
+        ],
+        "expected_keywords": [
+          "栈",
+          "后进先出"
+        ],
+        "actual_sources": [
+          "syllabus.md"
+        ],
+        "answer_preview": "《syllabus.md》第 1 讲（先修要求）：先修课程包括高等数学上册（简称高数上）和程序设计基础。高等数学上册中的极限、对数与求和知识用于分析时间复杂度；程序设计基础中的函数、指针和递归用于实现链表、树与图算法。课程大纲把高数上列为数据分析类课程的基础，但本助手只把它作为知识图谱中的先修课程节点，不展开数学推导。",
+        "score": 0.0,
+        "answer_score": 0.0,
+        "source_score": 0.0,
+        "mode": "keyword",
+        "error": ""
+      },
+      {
+        "id": "S01-V3",
+        "category": "location",
+        "question": "复习时我想确认：栈在哪一讲、哪一节被定义？",
+        "expected_sources": [
+          "第2讲_栈与队列.md"
+        ],
+        "expected_keywords": [
+          "栈",
+          "后进先出"
+        ],
+        "actual_sources": [
+          "第1讲_线性表.md"
+        ],
+        "answer_preview": "《第1讲_线性表.md》第 1 讲（1.4 复杂度分析）：时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。分析时保留最高阶项并忽略常数因子，例如 3n²+5n+7 记为 O(n²)。空间复杂度衡量算法除输入之外额外占用的存储空间。顺序表通常只需要 O(1) 的额外空间即可完成遍历，而链表和递归算法往往需要额外的指针或调用栈空间。时",
+        "score": 0.3,
+        "answer_score": 0.5,
+        "source_score": 0.0,
+        "mode": "keyword",
+        "error": ""
+      },
+      {
+        "id": "S09-V1",
+        "category": "prerequisite",
+        "question": "在学习哈希表之前需要掌握哪个线性结构？",
+        "expected_sources": [
+          "第5讲_排序与查找.md"
+        ],
+        "expected_keywords": [
+          "哈希表",
+          "线性表"
+        ],
+        "actual_sources": [
+          "第5讲_排序与查找.md"
+        ],
+        "answer_preview": "《第5讲_排序与查找.md》第 5 讲（5.5 哈希表）：哈希表是一种通过哈希函数把关键字映射到存储位置、从而实现快速查找的数据结构。理想情况下，哈希表查找、插入和删除的平均时间复杂度为 O(1)，最坏情况下所有关键字冲突，退化为 O(n)。哈希函数应尽量均匀，常见方法有除留余数法、直接定址法和数字分析法。装载因子是已存元素数与表长之比，装载因子越大，冲突概",
+        "score": 0.7,
+        "answer_score": 0.5,
+        "source_score": 1.0,
+        "mode": "keyword",
+        "error": ""
+      },
+      {
+        "id": "S09-V2",
+        "category": "prerequisite",
+        "question": "请根据课程资料回答：在学习哈希表之前需要掌握哪个线性结构？",
+        "expected_sources": [
+          "第5讲_排序与查找.md"
+        ],
+        "expected_keywords": [
+          "哈希表",
+          "线性表"
+        ],
+        "actual_sources": [
+          "第5讲_排序与查找.md"
+        ],
+        "answer_preview": "《第5讲_排序与查找.md》第 5 讲（5.5 哈希表）：哈希表是一种通过哈希函数把关键字映射到存储位置、从而实现快速查找的数据结构。理想情况下，哈希表查找、插入和删除的平均时间复杂度为 O(1)，最坏情况下所有关键字冲突，退化为 O(n)。哈希函数应尽量均匀，常见方法有除留余数法、直接定址法和数字分析法。装载因子是已存元素数与表长之比，装载因子越大，冲突概",
+        "score": 0.7,
+        "answer_score": 0.5,
+        "source_score": 1.0,
+        "mode": "keyword",
+        "error": ""
+      },
+      {
+        "id": "S09-V3",
+        "category": "prerequisite",
+        "question": "复习时我想确认：在学习哈希表之前需要掌握哪个线性结构？",
+        "expected_sources": [
+          "第5讲_排序与查找.md"
+        ],
+        "expected_keywords": [
+          "哈希表",
+          "线性表"
+        ],
+        "actual_sources": [
+          "第5讲_排序与查找.md"
+        ],
+        "answer_preview": "《第5讲_排序与查找.md》第 5 讲（5.5 哈希表）：哈希表是一种通过哈希函数把关键字映射到存储位置、从而实现快速查找的数据结构。理想情况下，哈希表查找、插入和删除的平均时间复杂度为 O(1)，最坏情况下所有关键字冲突，退化为 O(n)。哈希函数应尽量均匀，常见方法有除留余数法、直接定址法和数字分析法。装载因子是已存元素数与表长之比，装载因子越大，冲突概",
+        "score": 0.7,
+        "answer_score": 0.5,
+        "source_score": 1.0,
+        "mode": "keyword",
+        "error": ""
+      },
+      {
+        "id": "S10-V1",
+        "category": "importance",
+        "question": "图为什么是重点？",
+        "expected_sources": [
+          "第4讲_图.md"
+        ],
+        "expected_keywords": [
+          "排名第1",
+          "度中心性"
+        ],
+        "actual_sources": [
+          "past_exam.md"
+        ],
+        "answer_preview": "《past_exam.md》第 1 讲（2022 年）：### 第1题\n\n栈是后进先出的线性表。请写出栈的入栈、出栈和取栈顶操作，并说明为什么用栈可以检查括号是否匹配。\n\n### 第2题\n\n循环队列采用牺牲一个存储单元的方案，数组容量为 8，front=5，rear=2。请判断队空还是队满，并计算当前元素个数。\n\n### 第3题\n\n给定一棵二叉树的先序序列和",
+        "score": 0.0,
+        "answer_score": 0.0,
+        "source_score": 0.0,
+        "mode": "keyword",
+        "error": ""
+      },
+      {
+        "id": "S10-V2",
+        "category": "importance",
+        "question": "请根据课程资料回答：图为什么是重点？",
+        "expected_sources": [
+          "第4讲_图.md"
+        ],
+        "expected_keywords": [
+          "排名第1",
+          "度中心性"
+        ],
+        "actual_sources": [
+          "past_exam.md"
+        ],
+        "answer_preview": "《past_exam.md》第 1 讲（2022 年）：### 第1题\n\n栈是后进先出的线性表。请写出栈的入栈、出栈和取栈顶操作，并说明为什么用栈可以检查括号是否匹配。\n\n### 第2题\n\n循环队列采用牺牲一个存储单元的方案，数组容量为 8，front=5，rear=2。请判断队空还是队满，并计算当前元素个数。\n\n### 第3题\n\n给定一棵二叉树的先序序列和",
+        "score": 0.0,
+        "answer_score": 0.0,
+        "source_score": 0.0,
+        "mode": "keyword",
+        "error": ""
+      }
+    ],
+    "no_graph": [
+      {
+        "id": "S01-V1",
+        "category": "location",
+        "question": "栈在哪一讲、哪一节被定义？",
+        "expected_sources": [
+          "第2讲_栈与队列.md"
+        ],
+        "expected_keywords": [
+          "栈",
+          "后进先出"
+        ],
+        "actual_sources": [
+          "第1讲_线性表.md"
+        ],
+        "answer_preview": "《第1讲_线性表.md》第 1 讲（1.1 从数据元素到线性表）：数据结构研究数据元素之间的关系以及在这些关系上定义的操作。线性表是最基本、最常用的一种线性结构，它由 n（n≥0）个类型相同的数据元素组成一个有限序列。除第一个元素外，每个元素都有且仅有一个直接前驱；除最后一个元素外，每个元素都有且仅有一个直接后继。线性表包括顺序表和链表，两者都支持查找、插入",
+        "score": 0.3,
+        "answer_score": 0.5,
+        "source_score": 0.0,
+        "mode": "bm25",
+        "error": ""
+      },
+      {
+        "id": "S01-V2",
+        "category": "location",
+        "question": "请根据课程资料回答：栈在哪一讲、哪一节被定义？",
+        "expected_sources": [
+          "第2讲_栈与队列.md"
+        ],
+        "expected_keywords": [
+          "栈",
+          "后进先出"
+        ],
+        "actual_sources": [
+          "syllabus.md"
+        ],
+        "answer_preview": "《syllabus.md》第 1 讲（复习建议与评分）：建议按“概念定义—结构性质—基本操作—复杂度—应用”五步复习，每个知识点至少能举一个例子。往年题中反复出现的知识点应优先复习，但不能只背答案。期末总评由平时作业、实验和闭卷考试组成，具体比例以教务系统为准。本大纲为合成教学资料，仅用于课程项目演示，不对应任何真实学校或真实课程。",
+        "score": 0.0,
+        "answer_score": 0.0,
+        "source_score": 0.0,
+        "mode": "bm25",
+        "error": ""
+      },
+      {
+        "id": "S01-V3",
+        "category": "location",
+        "question": "复习时我想确认：栈在哪一讲、哪一节被定义？",
+        "expected_sources": [
+          "第2讲_栈与队列.md"
+        ],
+        "expected_keywords": [
+          "栈",
+          "后进先出"
+        ],
+        "actual_sources": [
+          "第2讲_栈与队列.md"
+        ],
+        "answer_preview": "《第2讲_栈与队列.md》第 2 讲（2.5 本讲小结）：栈和队列都是操作受限的线性表，区别在于受限的位置不同：栈在同一端进出，队列在一端进、另一端出。循环队列通过取模把顺序存储的空间循环利用，但必须把队空和队满的判定规则记牢。递归不是一种数据结构，但它与栈紧密相关，是后续树遍历和图搜索的重要基础。复习时应能够手写循环队列入队出队代码，并说明递归出口和复杂度",
+        "score": 0.7,
+        "answer_score": 0.5,
+        "source_score": 1.0,
+        "mode": "bm25",
+        "error": ""
+      },
+      {
+        "id": "S02-V1",
+        "category": "location",
+        "question": "二叉树的定义在哪一讲？",
+        "expected_sources": [
+          "第3讲_树与二叉树.md"
+        ],
+        "expected_keywords": [
+          "二叉树",
+          "子结点"
+        ],
+        "actual_sources": [
+          "syllabus.md"
+        ],
+        "answer_preview": "《syllabus.md》第 1 讲（考试范围）：考试覆盖讲义中加粗或单独成节的概念。定义题要求写出严格定义和必要条件；复杂度题要求给出最好、最坏和平均情况并说明变量含义；综合题要求结合存储结构画图或模拟操作。以下内容要求熟练掌握：线性表的顺序存储与链式存储、循环队列判空判满、二叉树的三种深度优先遍历和层序遍历、二叉搜索树的插入删除、AVL 旋转、堆的上浮下",
+        "score": 0.3,
+        "answer_score": 0.5,
+        "source_score": 0.0,
+        "mode": "bm25",
+        "error": ""
+      },
+      {
+        "id": "S02-V2",
+        "category": "location",
+        "question": "请根据课程资料回答：二叉树的定义在哪一讲？",
+        "expected_sources": [
+          "第3讲_树与二叉树.md"
+        ],
+        "expected_keywords": [
+          "二叉树",
+          "子结点"
+        ],
+        "actual_sources": [
+          "syllabus.md"
+        ],
+        "answer_preview": "《syllabus.md》第 1 讲（课程信息）：本课程为计算机类专业核心课，期末闭卷考试。课程使用自编讲义，共五次专题课：线性表、栈与队列、树与二叉树、图、排序与查找。考试题型包括填空、选择、判断、简答和综合应用。复习时以讲义的原文定义为准，往年题仅用于了解命题风格，不能代替讲义。",
+        "score": 0.3,
+        "answer_score": 0.5,
+        "source_score": 0.0,
+        "mode": "bm25",
+        "error": ""
+      },
+      {
+        "id": "S02-V3",
+        "category": "location",
+        "question": "复习时我想确认：二叉树的定义在哪一讲？",
+        "expected_sources": [
+          "第3讲_树与二叉树.md"
+        ],
+        "expected_keywords": [
+          "二叉树",
+          "子结点"
+        ],
+        "actual_sources": [
+          "第3讲_树与二叉树.md"
+        ],
+        "answer_preview": "《第3讲_树与二叉树.md》第 3 讲（3.6 本讲小结）：本讲从树的层次结构出发，依次讨论了二叉树、二叉搜索树、平衡二叉树和堆。二叉树给出基本形态和遍历，二叉搜索树增加有序性，平衡二叉树增加高度约束，堆则用完全二叉树实现优先队列。复习时应把“结构约束—操作—复杂度—典型应用”串成一条线。",
+        "score": 0.7,
+        "answer_score": 0.5,
+        "source_score": 1.0,
+        "mode": "bm25",
+        "error": ""
+      },
+      {
+        "id": "S05-V1",
+        "category": "definition",
+        "question": "快速排序的基本思想是什么？",
+        "expected_sources": [
+          "第5讲_排序与查找.md"
+        ],
+        "expected_keywords": [
+          "快速排序"
+        ],
+        "actual_sources": [
+          "past_exam.md"
+        ],
+        "answer_preview": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请",
+        "score": 0.6,
+        "answer_score": 1.0,
+        "source_score": 0.0,
+        "mode": "bm25",
+        "error": ""
+      },
+      {
+        "id": "S05-V2",
+        "category": "definition",
+        "question": "请根据课程资料回答：快速排序的基本思想是什么？",
+        "expected_sources": [
+          "第5讲_排序与查找.md"
+        ],
+        "expected_keywords": [
+          "快速排序"
+        ],
+        "actual_sources": [
+          "past_exam.md"
+        ],
+        "answer_preview": "《past_exam.md》第 1 讲（2023 年）：### 第7题\n\n图的邻接矩阵和邻接表各适合什么场景？分别写出在两种存储结构上执行深度优先搜索的时间复杂度。\n\n### 第8题\n\n给定一个带权无向连通图，分别用 Prim 算法和 Kruskal 算法求最小生成树，写出每一步选择的边。\n\n### 第9题\n\nDijkstra 算法能否处理负权边？为什么？请",
+        "score": 0.6,
+        "answer_score": 1.0,
+        "source_score": 0.0,
+        "mode": "bm25",
+        "error": ""
+      }
+    ],
+    "no_provenance": [
+      {
+        "id": "S01-V1",
+        "category": "location",
+        "question": "栈在哪一讲、哪一节被定义？",
+        "expected_sources": [
+          "第2讲_栈与队列.md"
+        ],
+        "expected_keywords": [
+          "栈",
+          "后进先出"
+        ],
+        "actual_sources": [],
+        "answer_preview": "「栈」出现在（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。",
+        "score": 0.6,
+        "answer_score": 1.0,
+        "source_score": 0.0,
+        "mode": "no_provenance:graph_locate",
+        "error": ""
+      },
+      {
+        "id": "S01-V2",
+        "category": "location",
+        "question": "请根据课程资料回答：栈在哪一讲、哪一节被定义？",
+        "expected_sources": [
+          "第2讲_栈与队列.md"
+        ],
+        "expected_keywords": [
+          "栈",
+          "后进先出"
+        ],
+        "actual_sources": [],
+        "answer_preview": "「栈」出现在（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。",
+        "score": 0.6,
+        "answer_score": 1.0,
+        "source_score": 0.0,
+        "mode": "no_provenance:graph_locate",
+        "error": ""
+      },
+      {
+        "id": "S01-V3",
+        "category": "location",
+        "question": "复习时我想确认：栈在哪一讲、哪一节被定义？",
+        "expected_sources": [
+          "第2讲_栈与队列.md"
+        ],
+        "expected_keywords": [
+          "栈",
+          "后进先出"
+        ],
+        "actual_sources": [],
+        "answer_preview": "「栈」出现在（2.1 栈：操作受限的线性表）。原文：栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。",
+        "score": 0.6,
+        "answer_score": 1.0,
+        "source_score": 0.0,
+        "mode": "no_provenance:graph_locate",
+        "error": ""
+      },
+      {
+        "id": "S02-V1",
+        "category": "location",
+        "question": "二叉树的定义在哪一讲？",
+        "expected_sources": [
+          "第3讲_树与二叉树.md"
+        ],
+        "expected_keywords": [
+          "二叉树",
+          "子结点"
+        ],
+        "actual_sources": [],
+        "answer_preview": "「二叉树」出现在（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+        "score": 0.6,
+        "answer_score": 1.0,
+        "source_score": 0.0,
+        "mode": "no_provenance:graph_locate",
+        "error": ""
+      },
+      {
+        "id": "S02-V2",
+        "category": "location",
+        "question": "请根据课程资料回答：二叉树的定义在哪一讲？",
+        "expected_sources": [
+          "第3讲_树与二叉树.md"
+        ],
+        "expected_keywords": [
+          "二叉树",
+          "子结点"
+        ],
+        "actual_sources": [],
+        "answer_preview": "「二叉树」出现在（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+        "score": 0.6,
+        "answer_score": 1.0,
+        "source_score": 0.0,
+        "mode": "no_provenance:graph_locate",
+        "error": ""
+      },
+      {
+        "id": "S02-V3",
+        "category": "location",
+        "question": "复习时我想确认：二叉树的定义在哪一讲？",
+        "expected_sources": [
+          "第3讲_树与二叉树.md"
+        ],
+        "expected_keywords": [
+          "二叉树",
+          "子结点"
+        ],
+        "actual_sources": [],
+        "answer_preview": "「二叉树」出现在（3.2 二叉树与遍历）。原文：二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。",
+        "score": 0.6,
+        "answer_score": 1.0,
+        "source_score": 0.0,
+        "mode": "no_provenance:graph_locate",
+        "error": ""
+      },
+      {
+        "id": "S03-V1",
+        "category": "location",
+        "question": "邻接矩阵主要在第几讲介绍？",
+        "expected_sources": [
+          "第4讲_图.md"
+        ],
+        "expected_keywords": [
+          "邻接矩阵"
+        ],
+        "actual_sources": [],
+        "answer_preview": "「邻接矩阵」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；",
+        "score": 0.6,
+        "answer_score": 1.0,
+        "source_score": 0.0,
+        "mode": "no_provenance:graph_locate",
+        "error": ""
+      },
+      {
+        "id": "S03-V2",
+        "category": "location",
+        "question": "请根据课程资料回答：邻接矩阵主要在第几讲介绍？",
+        "expected_sources": [
+          "第4讲_图.md"
+        ],
+        "expected_keywords": [
+          "邻接矩阵"
+        ],
+        "actual_sources": [],
+        "answer_preview": "「邻接矩阵」出现在（4.2 图的存储：邻接矩阵与邻接表）。原文：邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；",
+        "score": 0.6,
+        "answer_score": 1.0,
+        "source_score": 0.0,
+        "mode": "no_provenance:graph_locate",
+        "error": ""
+      }
+    ]
+  }
+}

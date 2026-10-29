@@ -1,0 +1,31 @@
+{
+  "layout": "pipeline",
+  "title": "Semantica 知识图构建与安全决策流水线",
+  "output": "docs/semantica_pipeline.png",
+  "steps": [
+    {
+      "title": "FileIngestor",
+      "desc": "读入三份原始 JSON\n保留路径元数据"
+    },
+    {
+      "title": "MenuExtractor",
+      "desc": "中文规则抽取\n336 实体 / 317 关系"
+    },
+    {
+      "title": "TextSplitter",
+      "desc": "recursive 600/60\n生成 86 个块"
+    },
+    {
+      "title": "GraphBuilder",
+      "desc": "merge_entities=True\n142 节点 / 317 边"
+    },
+    {
+      "title": "ContextGraph",
+      "desc": "两跳安全遍历\nget_neighbors"
+    },
+    {
+      "title": "审计与导出",
+      "desc": "record_decision / 溯源\nJSON · RDF · GraphML"
+    }
+  ]
+}

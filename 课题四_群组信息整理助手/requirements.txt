@@ -1,0 +1,7 @@
+# 运行环境：conda activate sem（Python 3.12）
+# 注意：不要用默认 Python 3.14，它无法导入本项目依赖的 Semantica。
+semantica==0.7.0
+
+# 文档/配图生成（可选，仅构建设计文档时需要）
+python-docx==1.2.0
+matplotlib>=3.8

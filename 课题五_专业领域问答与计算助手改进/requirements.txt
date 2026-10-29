@@ -1,0 +1,7 @@
+# 直接依赖（本机已验证：Python 3.12.15）
+semantica==0.7.0
+python-docx>=0.8.11
+matplotlib>=3.7
+numpy>=1.24
+requests>=2.31
+networkx>=3.0

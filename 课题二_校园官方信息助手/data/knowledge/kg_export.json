@@ -1,0 +1,3167 @@
+{
+  "entities": [
+    {
+      "id": "aud:软件工程",
+      "name": "软件工程",
+      "type": "AUDIENCE",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "aud:软件工程",
+              "name": "软件工程",
+              "source": "data/raw/pages_v2/p01_undergrad_contest.html"
+            },
+            {
+              "id": "aud:软件工程",
+              "name": "软件工程",
+              "source": "data/raw/pages_v2/p02_college_internship.html"
+            },
+            {
+              "id": "aud:软件工程",
+              "name": "软件工程",
+              "source": "data/raw/pages_v2/p10_innovation_project.html"
+            }
+          ],
+          "merge_count": 3
+        }
+      },
+      "merged_from": [
+        "aud:软件工程",
+        "aud:软件工程",
+        "aud:软件工程"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "aud:本科生",
+      "name": "本科生",
+      "type": "AUDIENCE",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages_v2/p01_undergrad_contest.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages_v2/p02_college_internship.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p03_exam_arrangement.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p04_career_fair.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p06_graduate_recommendation.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p07_expired_practice.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p08_humanities_lecture.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages/p09_scholarship.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages_v2/p10_innovation_project.html"
+            },
+            {
+              "id": "aud:本科生",
+              "name": "本科生",
+              "source": "data/raw/pages_v2/p11_poetry_workshop.html"
+            }
+          ],
+          "merge_count": 10
+        }
+      },
+      "merged_from": [
+        "aud:本科生",
+        "aud:本科生",
+        "aud:本科生",
+        "aud:本科生",
+        "aud:本科生",
+        "aud:本科生",
+        "aud:本科生",
+        "aud:本科生",
+        "aud:本科生",
+        "aud:本科生"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "aud:2024级",
+      "name": "2024级",
+      "type": "AUDIENCE",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "aud:2024级",
+              "name": "2024级",
+              "source": "data/raw/pages_v2/p01_undergrad_contest.html"
+            },
+            {
+              "id": "aud:2024级",
+              "name": "2024级",
+              "source": "data/raw/pages_v2/p02_college_internship.html"
+            },
+            {
+              "id": "aud:2024级",
+              "name": "2024级",
+              "source": "data/raw/pages/p04_career_fair.html"
+            },
+            {
+              "id": "aud:2024级",
+              "name": "2024级",
+              "source": "data/raw/pages/p06_graduate_recommendation.html"
+            },
+            {
+              "id": "aud:2024级",
+              "name": "2024级",
+              "source": "data/raw/pages_v2/p10_innovation_project.html"
+            }
+          ],
+          "merge_count": 5
+        }
+      },
+      "merged_from": [
+        "aud:2024级",
+        "aud:2024级",
+        "aud:2024级",
+        "aud:2024级",
+        "aud:2024级"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "mat:个人简历",
+      "name": "个人简历",
+      "type": "MATERIAL",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "个人简历",
+        "location": "li[10]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "mat:个人简历",
+              "name": "个人简历",
+              "source": "data/raw/pages_v2/p01_undergrad_contest.html"
+            },
+            {
+              "id": "mat:个人简历",
+              "name": "个人简历",
+              "source": "data/raw/pages_v2/p02_college_internship.html"
+            },
+            {
+              "id": "mat:个人简历",
+              "name": "个人简历",
+              "source": "data/raw/pages/p04_career_fair.html"
+            }
+          ],
+          "merge_count": 3
+        }
+      },
+      "merged_from": [
+        "mat:个人简历",
+        "mat:个人简历",
+        "mat:个人简历"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "topic:竞赛",
+      "name": "竞赛",
+      "type": "TOPIC",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "竞赛",
+        "location": "p[3]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "topic:竞赛",
+              "name": "竞赛",
+              "source": "data/raw/pages_v2/p01_undergrad_contest.html"
+            },
+            {
+              "id": "topic:竞赛",
+              "name": "竞赛",
+              "source": "data/raw/pages_v2/p10_innovation_project.html"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "topic:竞赛",
+        "topic:竞赛"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "aud:大三",
+      "name": "大三",
+      "type": "AUDIENCE",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "计算机学院软件工程、网络工程专业2024级本科生（大三）。",
+        "location": "p[5]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "aud:大三",
+              "name": "大三",
+              "source": "data/raw/pages_v2/p02_college_internship.html"
+            },
+            {
+              "id": "aud:大三",
+              "name": "大三",
+              "source": "data/raw/pages/p04_career_fair.html"
+            },
+            {
+              "id": "aud:大三",
+              "name": "大三",
+              "source": "data/raw/pages/p06_graduate_recommendation.html"
+            },
+            {
+              "id": "aud:大三",
+              "name": "大三",
+              "source": "data/raw/pages_v2/p10_innovation_project.html"
+            }
+          ],
+          "merge_count": 4
+        }
+      },
+      "merged_from": [
+        "aud:大三",
+        "aud:大三",
+        "aud:大三",
+        "aud:大三"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "mat:本科成绩单",
+      "name": "本科成绩单",
+      "type": "MATERIAL",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "本科成绩单",
+        "location": "li[10]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "mat:本科成绩单",
+              "name": "本科成绩单",
+              "source": "data/raw/pages_v2/p02_college_internship.html"
+            },
+            {
+              "id": "mat:本科成绩单",
+              "name": "本科成绩单",
+              "source": "data/raw/pages/p06_graduate_recommendation.html"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "mat:本科成绩单",
+        "mat:本科成绩单"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "aud:全体学生",
+      "name": "全体学生",
+      "type": "AUDIENCE",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全体在校本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "aud:全体学生",
+              "name": "全体学生",
+              "source": "data/raw/pages/p03_exam_arrangement.html"
+            },
+            {
+              "id": "aud:全体学生",
+              "name": "全体学生",
+              "source": "data/raw/pages_v2/p05_library_lecture.html"
+            },
+            {
+              "id": "aud:全体学生",
+              "name": "全体学生",
+              "source": "data/raw/pages/p07_expired_practice.html"
+            }
+          ],
+          "merge_count": 3
+        }
+      },
+      "merged_from": [
+        "aud:全体学生",
+        "aud:全体学生",
+        "aud:全体学生"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "mat:学生证",
+      "name": "学生证",
+      "type": "MATERIAL",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "学生证",
+        "location": "li[10]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "mat:学生证",
+              "name": "学生证",
+              "source": "data/raw/pages/p03_exam_arrangement.html"
+            },
+            {
+              "id": "mat:学生证",
+              "name": "学生证",
+              "source": "data/raw/pages/p04_career_fair.html"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "mat:学生证",
+        "mat:学生证"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "topic:讲座",
+      "name": "讲座",
+      "type": "TOPIC",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages_v2/p05_library_lecture.html",
+        "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "讲座",
+        "location": "p[3]",
+        "posted_at": "2026-10-20T00:00:00",
+        "category": "讲座",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "topic:讲座",
+              "name": "讲座",
+              "source": "data/raw/pages_v2/p05_library_lecture.html"
+            },
+            {
+              "id": "topic:讲座",
+              "name": "讲座",
+              "source": "data/raw/pages/p06_graduate_recommendation.html"
+            },
+            {
+              "id": "topic:讲座",
+              "name": "讲座",
+              "source": "data/raw/pages/p08_humanities_lecture.html"
+            },
+            {
+              "id": "topic:讲座",
+              "name": "讲座",
+              "source": "data/raw/pages_v2/p11_poetry_workshop.html"
+            }
+          ],
+          "merge_count": 4
+        }
+      },
+      "merged_from": [
+        "topic:讲座",
+        "topic:讲座",
+        "topic:讲座",
+        "topic:讲座"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "org:创新创业学院",
+      "name": "创新创业学院",
+      "type": "ORGANIZATION",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "创新创业学院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "org:创新创业学院",
+              "name": "创新创业学院",
+              "source": "data/raw/pages/p07_expired_practice.html"
+            },
+            {
+              "id": "org:创新创业学院",
+              "name": "创新创业学院",
+              "source": "data/raw/pages_v2/p10_innovation_project.html"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "org:创新创业学院",
+        "org:创新创业学院"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "org:文学院",
+      "name": "文学院",
+      "type": "ORGANIZATION",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "文学院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "org:文学院",
+              "name": "文学院",
+              "source": "data/raw/pages/p08_humanities_lecture.html"
+            },
+            {
+              "id": "org:文学院",
+              "name": "文学院",
+              "source": "data/raw/pages_v2/p11_poetry_workshop.html"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "org:文学院",
+        "org:文学院"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "aud:汉语言文学",
+      "name": "汉语言文学",
+      "type": "AUDIENCE",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "汉语言文学、新闻学专业本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "aud:汉语言文学",
+              "name": "汉语言文学",
+              "source": "data/raw/pages/p08_humanities_lecture.html"
+            },
+            {
+              "id": "aud:汉语言文学",
+              "name": "汉语言文学",
+              "source": "data/raw/pages_v2/p11_poetry_workshop.html"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "aud:汉语言文学",
+        "aud:汉语言文学"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "topic:文学",
+      "name": "文学",
+      "type": "TOPIC",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "文学",
+        "location": "p[3]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "topic:文学",
+              "name": "文学",
+              "source": "data/raw/pages/p08_humanities_lecture.html"
+            },
+            {
+              "id": "topic:文学",
+              "name": "文学",
+              "source": "data/raw/pages_v2/p11_poetry_workshop.html"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "topic:文学",
+        "topic:文学"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "p01",
+      "name": "关于举办2026年校园程序设计竞赛的通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "title",
+        "quote": "关于举办2026年校园程序设计竞赛的通知",
+        "location": "h1[0]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "deadline:p01",
+      "name": "p01 截止 2026-11-22 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "因报名踊跃，经研究决定，报名截止时间延长至2026年11月22日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛",
+        "deadline": "2026-11-22T17:00:00"
+      }
+    },
+    {
+      "id": "org:本科生院",
+      "name": "本科生院",
+      "type": "ORGANIZATION",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "本科生院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "aud:计算机科学与技术",
+      "name": "计算机科学与技术",
+      "type": "AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "aud:人工智能",
+      "name": "人工智能",
+      "type": "AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "mat:2026年校园程序设计竞赛报名表",
+      "name": "2026年校园程序设计竞赛报名表",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "2026年校园程序设计竞赛报名表",
+        "location": "li[10]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "mat:学生证复印件",
+      "name": "学生证复印件",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "学生证复印件",
+        "location": "li[10]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "p02",
+      "name": "关于推荐2024级本科生参加2026年秋季企业实习的通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "title",
+        "quote": "关于推荐2024级本科生参加2026年秋季企业实习的通知",
+        "location": "h1[0]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "id": "deadline:p02",
+      "name": "p02 截止 2026-11-20 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "报名截止时间：2026年11月20日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习",
+        "deadline": "2026-11-20T17:00:00"
+      }
+    },
+    {
+      "id": "org:计算机学院",
+      "name": "计算机学院",
+      "type": "ORGANIZATION",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "计算机学院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "id": "aud:网络工程",
+      "name": "网络工程",
+      "type": "AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "计算机学院软件工程、网络工程专业2024级本科生（大三）。",
+        "location": "p[5]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "id": "mat:实习意向表",
+      "name": "实习意向表",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "实习意向表",
+        "location": "li[10]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "id": "mat:项目作品集",
+      "name": "项目作品集",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "项目作品集",
+        "location": "li[10]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "id": "topic:实习",
+      "name": "实习",
+      "type": "TOPIC",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "实习",
+        "location": "p[3]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "id": "p03",
+      "name": "关于2026-2027学年第一学期期末考试安排及缓考申请的通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "title",
+        "quote": "关于2026-2027学年第一学期期末考试安排及缓考申请的通知",
+        "location": "h1[0]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "id": "deadline:p03",
+      "name": "p03 截止 2026-12-05 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "缓考申请截止时间：2026年12月5日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试",
+        "deadline": "2026-12-05T17:00:00"
+      }
+    },
+    {
+      "id": "org:教务处",
+      "name": "教务处",
+      "type": "ORGANIZATION",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "教务处",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "id": "mat:准考证",
+      "name": "准考证",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "准考证",
+        "location": "li[10]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "id": "mat:缓考申请表",
+      "name": "缓考申请表",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "缓考申请表",
+        "location": "li[10]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "id": "topic:考试",
+      "name": "考试",
+      "type": "TOPIC",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "考试",
+        "location": "p[3]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "id": "p04",
+      "name": "关于举办2026年秋季校园双选会的通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "title",
+        "quote": "关于举办2026年秋季校园双选会的通知",
+        "location": "h1[0]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "id": "deadline:p04",
+      "name": "p04 截止 2026-11-08 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "报名截止时间：2026年11月8日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业",
+        "deadline": "2026-11-08T17:00:00"
+      }
+    },
+    {
+      "id": "org:就业指导中心",
+      "name": "就业指导中心",
+      "type": "ORGANIZATION",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "就业指导中心",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "id": "aud:2028届",
+      "name": "2028届",
+      "type": "AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "2024级大三学生、2028届本科毕业生，以及有实习意向的本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "id": "mat:就业推荐表",
+      "name": "就业推荐表",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "就业推荐表",
+        "location": "li[10]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "id": "topic:就业",
+      "name": "就业",
+      "type": "TOPIC",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "就业",
+        "location": "p[3]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "id": "p05",
+      "name": "图书馆“信息素养与文献检索”专题讲座通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages_v2/p05_library_lecture.html",
+        "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+        "page": 1,
+        "section": "title",
+        "quote": "图书馆“信息素养与文献检索”专题讲座通知",
+        "location": "h1[0]",
+        "posted_at": "2026-10-20T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "id": "deadline:p05",
+      "name": "p05 截止 2026-10-20 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages_v2/p05_library_lecture.html",
+        "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "报名截止时间：2026年10月20日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-20T00:00:00",
+        "category": "讲座",
+        "deadline": "2026-10-20T17:00:00"
+      }
+    },
+    {
+      "id": "org:图书馆",
+      "name": "图书馆",
+      "type": "ORGANIZATION",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages_v2/p05_library_lecture.html",
+        "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "图书馆",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-20T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "id": "mat:校园卡",
+      "name": "校园卡",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p05_library_lecture.html",
+        "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "校园卡",
+        "location": "li[10]",
+        "posted_at": "2026-10-20T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "id": "p06",
+      "name": "研究生院关于2028届推荐免试研究生政策宣讲及预报名通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "title",
+        "quote": "研究生院关于2028届推荐免试研究生政策宣讲及预报名通知",
+        "location": "h1[0]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "id": "deadline:p06",
+      "name": "p06 截止 2026-11-25 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "预报名截止时间：2026年11月25日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研",
+        "deadline": "2026-11-25T17:00:00"
+      }
+    },
+    {
+      "id": "org:研究生院",
+      "name": "研究生院",
+      "type": "ORGANIZATION",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "研究生院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "id": "mat:个人陈述",
+      "name": "个人陈述",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "个人陈述",
+        "location": "li[10]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "id": "mat:推免意向登记表",
+      "name": "推免意向登记表",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "推免意向登记表",
+        "location": "li[10]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "id": "topic:考研",
+      "name": "考研",
+      "type": "TOPIC",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "考研",
+        "location": "p[3]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "id": "p07",
+      "name": "关于征集2026年暑期社会实践优秀案例的通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "title",
+        "quote": "关于征集2026年暑期社会实践优秀案例的通知",
+        "location": "h1[0]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "id": "deadline:p07",
+      "name": "p07 截止 2026-10-10 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "提交截止时间：2026年10月10日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践",
+        "deadline": "2026-10-10T17:00:00"
+      }
+    },
+    {
+      "id": "mat:实践报告",
+      "name": "实践报告",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "实践报告",
+        "location": "li[9]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "id": "mat:证明材料",
+      "name": "证明材料",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "证明材料",
+        "location": "li[9]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "id": "mat:团队合影",
+      "name": "团队合影",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "团队合影",
+        "location": "li[9]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "id": "topic:社会实践",
+      "name": "社会实践",
+      "type": "TOPIC",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "社会实践",
+        "location": "p[3]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "id": "p08",
+      "name": "文学院“唐诗鉴赏”系列讲座通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "title",
+        "quote": "文学院“唐诗鉴赏”系列讲座通知",
+        "location": "h1[0]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "id": "deadline:p08",
+      "name": "p08 截止 2026-11-30 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "报名截止时间：2026年11月30日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座",
+        "deadline": "2026-11-30T17:00:00"
+      }
+    },
+    {
+      "id": "aud:新闻学",
+      "name": "新闻学",
+      "type": "AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "汉语言文学、新闻学专业本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "id": "p09",
+      "name": "关于开展2026年国家励志奖学金评审工作的通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "title",
+        "quote": "关于开展2026年国家励志奖学金评审工作的通知",
+        "location": "h1[0]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "id": "deadline:p09",
+      "name": "p09 截止 2026-11-05 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "申请截止时间：2026年11月5日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金",
+        "deadline": "2026-11-05T17:00:00"
+      }
+    },
+    {
+      "id": "org:学生工作处",
+      "name": "学生工作处",
+      "type": "ORGANIZATION",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "学生工作处",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "id": "aud:家庭经济困难学生",
+      "name": "家庭经济困难学生",
+      "type": "AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全日制本科生，家庭经济困难学生优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "id": "mat:国家励志奖学金申请表",
+      "name": "国家励志奖学金申请表",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "国家励志奖学金申请表",
+        "location": "li[9]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "id": "mat:成绩单",
+      "name": "成绩单",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "成绩单",
+        "location": "li[9]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "id": "mat:家庭经济情况说明",
+      "name": "家庭经济情况说明",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "家庭经济情况说明",
+        "location": "li[9]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "id": "topic:奖学金",
+      "name": "奖学金",
+      "type": "TOPIC",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "奖学金",
+        "location": "p[3]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "id": "p10",
+      "name": "关于申报2027年大学生创新创业训练计划项目的通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "title",
+        "quote": "关于申报2027年大学生创新创业训练计划项目的通知",
+        "location": "h1[0]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "deadline:p10",
+      "name": "p10 截止 2026-12-05 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "申报截止时间：2026年12月5日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛",
+        "deadline": "2026-12-05T17:00:00"
+      }
+    },
+    {
+      "id": "mat:大学生创新创业训练计划项目申报书",
+      "name": "大学生创新创业训练计划项目申报书",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "大学生创新创业训练计划项目申报书",
+        "location": "li[10]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "mat:指导教师意见",
+      "name": "指导教师意见",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "指导教师意见",
+        "location": "li[10]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "mat:项目预算表",
+      "name": "项目预算表",
+      "type": "MATERIAL",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "项目预算表",
+        "location": "li[10]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "topic:创新创业",
+      "name": "创新创业",
+      "type": "TOPIC",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "创新创业",
+        "location": "p[3]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "id": "p11",
+      "name": "关于举办“古典诗词吟诵”工作坊的通知",
+      "type": "NOTICE",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/pages_v2/p11_poetry_workshop.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1026-poetry-workshop.html",
+        "page": 1,
+        "section": "title",
+        "quote": "关于举办“古典诗词吟诵”工作坊的通知",
+        "location": "h1[0]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "id": "deadline:p11",
+      "name": "p11 截止 2026-11-28 17:00",
+      "type": "DEADLINE",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages_v2/p11_poetry_workshop.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1026-poetry-workshop.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "报名截止时间：2026年11月28日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "讲座",
+        "deadline": "2026-11-28T17:00:00"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "source": "p01",
+      "target": "deadline:p01",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "因报名踊跃，经研究决定，报名截止时间延长至2026年11月22日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p01",
+      "target": "org:本科生院",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "本科生院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p01",
+      "target": "aud:软件工程",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p01",
+      "target": "aud:计算机科学与技术",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p01",
+      "target": "aud:人工智能",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p01",
+      "target": "aud:本科生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p01",
+      "target": "aud:2024级",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "软件工程、计算机科学与技术、人工智能等专业的全日制本科生，年级不限；2024级同学优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p01",
+      "target": "mat:2026年校园程序设计竞赛报名表",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "2026年校园程序设计竞赛报名表",
+        "location": "li[10]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p01",
+      "target": "mat:学生证复印件",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "学生证复印件",
+        "location": "li[10]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p01",
+      "target": "mat:个人简历",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "个人简历",
+        "location": "li[10]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p01",
+      "target": "topic:竞赛",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages_v2/p01_undergrad_contest.html",
+        "url": "https://www.example.edu.cn/undergraduate/notice/2026/1008-programming-contest.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "竞赛",
+        "location": "p[3]",
+        "posted_at": "2026-10-08T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "deadline:p02",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "报名截止时间：2026年11月20日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "org:计算机学院",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "计算机学院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "aud:软件工程",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "计算机学院软件工程、网络工程专业2024级本科生（大三）。",
+        "location": "p[5]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "aud:网络工程",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "计算机学院软件工程、网络工程专业2024级本科生（大三）。",
+        "location": "p[5]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "aud:本科生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "计算机学院软件工程、网络工程专业2024级本科生（大三）。",
+        "location": "p[5]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "aud:大三",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "计算机学院软件工程、网络工程专业2024级本科生（大三）。",
+        "location": "p[5]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "aud:2024级",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "计算机学院软件工程、网络工程专业2024级本科生（大三）。",
+        "location": "p[5]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "mat:个人简历",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "个人简历",
+        "location": "li[10]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "mat:本科成绩单",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "本科成绩单",
+        "location": "li[10]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "mat:实习意向表",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "实习意向表",
+        "location": "li[10]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "mat:项目作品集",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "项目作品集",
+        "location": "li[10]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p02",
+      "target": "topic:实习",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages_v2/p02_college_internship.html",
+        "url": "https://www.example.edu.cn/cs/notice/2026/1012-internship.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "实习",
+        "location": "p[3]",
+        "posted_at": "2026-10-12T00:00:00",
+        "category": "实习"
+      }
+    },
+    {
+      "source": "p03",
+      "target": "deadline:p03",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "缓考申请截止时间：2026年12月5日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "source": "p03",
+      "target": "org:教务处",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "教务处",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "source": "p03",
+      "target": "aud:本科生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全体在校本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "source": "p03",
+      "target": "aud:全体学生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全体在校本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "source": "p03",
+      "target": "mat:学生证",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "学生证",
+        "location": "li[10]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "source": "p03",
+      "target": "mat:准考证",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "准考证",
+        "location": "li[10]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "source": "p03",
+      "target": "mat:缓考申请表",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "缓考申请表",
+        "location": "li[10]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "source": "p03",
+      "target": "topic:考试",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p03_exam_arrangement.html",
+        "url": "https://www.example.edu.cn/jwc/notice/2026/1018-final-exam.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "考试",
+        "location": "p[3]",
+        "posted_at": "2026-10-18T00:00:00",
+        "category": "考试"
+      }
+    },
+    {
+      "source": "p04",
+      "target": "deadline:p04",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "报名截止时间：2026年11月8日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "source": "p04",
+      "target": "org:就业指导中心",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "就业指导中心",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "source": "p04",
+      "target": "aud:本科生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "2024级大三学生、2028届本科毕业生，以及有实习意向的本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "source": "p04",
+      "target": "aud:大三",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "2024级大三学生、2028届本科毕业生，以及有实习意向的本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "source": "p04",
+      "target": "aud:2024级",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "2024级大三学生、2028届本科毕业生，以及有实习意向的本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "source": "p04",
+      "target": "aud:2028届",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "2024级大三学生、2028届本科毕业生，以及有实习意向的本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "source": "p04",
+      "target": "mat:个人简历",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "个人简历",
+        "location": "li[10]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "source": "p04",
+      "target": "mat:学生证",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "学生证",
+        "location": "li[10]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "source": "p04",
+      "target": "mat:就业推荐表",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "就业推荐表",
+        "location": "li[10]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "source": "p04",
+      "target": "topic:就业",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p04_career_fair.html",
+        "url": "https://www.example.edu.cn/career/notice/2026/1015-job-fair.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "就业",
+        "location": "p[3]",
+        "posted_at": "2026-10-15T00:00:00",
+        "category": "就业"
+      }
+    },
+    {
+      "source": "p05",
+      "target": "deadline:p05",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages_v2/p05_library_lecture.html",
+        "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "报名截止时间：2026年10月20日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-20T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p05",
+      "target": "org:图书馆",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages_v2/p05_library_lecture.html",
+        "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "图书馆",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-20T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p05",
+      "target": "aud:全体学生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p05_library_lecture.html",
+        "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全校学生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-20T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p05",
+      "target": "mat:校园卡",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p05_library_lecture.html",
+        "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "校园卡",
+        "location": "li[10]",
+        "posted_at": "2026-10-20T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p05",
+      "target": "topic:讲座",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages_v2/p05_library_lecture.html",
+        "url": "https://www.example.edu.cn/library/notice/2026/1020-literacy-lecture.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "讲座",
+        "location": "p[3]",
+        "posted_at": "2026-10-20T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p06",
+      "target": "deadline:p06",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "预报名截止时间：2026年11月25日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "source": "p06",
+      "target": "org:研究生院",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "研究生院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "source": "p06",
+      "target": "aud:本科生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "2024级全日制本科生（大三），有意向申请推荐免试研究生的同学。",
+        "location": "p[5]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "source": "p06",
+      "target": "aud:大三",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "2024级全日制本科生（大三），有意向申请推荐免试研究生的同学。",
+        "location": "p[5]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "source": "p06",
+      "target": "aud:2024级",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "2024级全日制本科生（大三），有意向申请推荐免试研究生的同学。",
+        "location": "p[5]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "source": "p06",
+      "target": "mat:本科成绩单",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "本科成绩单",
+        "location": "li[10]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "source": "p06",
+      "target": "mat:个人陈述",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "个人陈述",
+        "location": "li[10]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "source": "p06",
+      "target": "mat:推免意向登记表",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "推免意向登记表",
+        "location": "li[10]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "source": "p06",
+      "target": "topic:考研",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "考研",
+        "location": "p[3]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "source": "p06",
+      "target": "topic:讲座",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p06_graduate_recommendation.html",
+        "url": "https://www.example.edu.cn/graduate/notice/2026/1022-recommendation.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "讲座",
+        "location": "p[3]",
+        "posted_at": "2026-10-22T00:00:00",
+        "category": "考研"
+      }
+    },
+    {
+      "source": "p07",
+      "target": "deadline:p07",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "提交截止时间：2026年10月10日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "source": "p07",
+      "target": "org:创新创业学院",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "创新创业学院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "source": "p07",
+      "target": "aud:本科生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全体本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "source": "p07",
+      "target": "aud:全体学生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全体本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "source": "p07",
+      "target": "mat:实践报告",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "实践报告",
+        "location": "li[9]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "source": "p07",
+      "target": "mat:证明材料",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "证明材料",
+        "location": "li[9]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "source": "p07",
+      "target": "mat:团队合影",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "团队合影",
+        "location": "li[9]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "source": "p07",
+      "target": "topic:社会实践",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p07_expired_practice.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/0901-practice-cases.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "社会实践",
+        "location": "p[3]",
+        "posted_at": "2026-09-01T00:00:00",
+        "category": "社会实践"
+      }
+    },
+    {
+      "source": "p08",
+      "target": "deadline:p08",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "报名截止时间：2026年11月30日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p08",
+      "target": "org:文学院",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "文学院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p08",
+      "target": "aud:汉语言文学",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "汉语言文学、新闻学专业本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p08",
+      "target": "aud:新闻学",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "汉语言文学、新闻学专业本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p08",
+      "target": "aud:本科生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "汉语言文学、新闻学专业本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p08",
+      "target": "topic:文学",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "文学",
+        "location": "p[3]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p08",
+      "target": "topic:讲座",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p08_humanities_lecture.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1025-tang-poetry.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "讲座",
+        "location": "p[3]",
+        "posted_at": "2026-10-25T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p09",
+      "target": "deadline:p09",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "申请截止时间：2026年11月5日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "source": "p09",
+      "target": "org:学生工作处",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "学生工作处",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "source": "p09",
+      "target": "aud:本科生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全日制本科生，家庭经济困难学生优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "source": "p09",
+      "target": "aud:家庭经济困难学生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全日制本科生，家庭经济困难学生优先。",
+        "location": "p[5]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "source": "p09",
+      "target": "mat:国家励志奖学金申请表",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "国家励志奖学金申请表",
+        "location": "li[9]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "source": "p09",
+      "target": "mat:成绩单",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "成绩单",
+        "location": "li[9]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "source": "p09",
+      "target": "mat:家庭经济情况说明",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "家庭经济情况说明",
+        "location": "li[9]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "source": "p09",
+      "target": "topic:奖学金",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages/p09_scholarship.html",
+        "url": "https://www.example.edu.cn/students/notice/2026/1016-scholarship.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "奖学金",
+        "location": "p[3]",
+        "posted_at": "2026-10-16T00:00:00",
+        "category": "奖学金"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "deadline:p10",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "申报截止时间：2026年12月5日17:00。",
+        "location": "p[7]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "org:创新创业学院",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "创新创业学院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "aud:软件工程",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全日制本科生，2024级本科生（大三）优先，软件工程等工科专业学生可跨学院组队。",
+        "location": "p[5]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "aud:本科生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全日制本科生，2024级本科生（大三）优先，软件工程等工科专业学生可跨学院组队。",
+        "location": "p[5]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "aud:大三",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全日制本科生，2024级本科生（大三）优先，软件工程等工科专业学生可跨学院组队。",
+        "location": "p[5]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "aud:2024级",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "全日制本科生，2024级本科生（大三）优先，软件工程等工科专业学生可跨学院组队。",
+        "location": "p[5]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "mat:大学生创新创业训练计划项目申报书",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "大学生创新创业训练计划项目申报书",
+        "location": "li[10]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "mat:指导教师意见",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "指导教师意见",
+        "location": "li[10]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "mat:项目预算表",
+      "type": "REQUIRES",
+      "confidence": 0.94,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "materials",
+        "quote": "项目预算表",
+        "location": "li[10]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "topic:创新创业",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "创新创业",
+        "location": "p[3]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p10",
+      "target": "topic:竞赛",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages_v2/p10_innovation_project.html",
+        "url": "https://www.example.edu.cn/innovation/notice/2026/1026-innovation-project.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "竞赛",
+        "location": "p[3]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "竞赛"
+      }
+    },
+    {
+      "source": "p11",
+      "target": "deadline:p11",
+      "type": "DUE_AT",
+      "confidence": 0.98,
+      "metadata": {
+        "source": "data/raw/pages_v2/p11_poetry_workshop.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1026-poetry-workshop.html",
+        "page": 1,
+        "section": "deadline",
+        "quote": "报名截止时间：2026年11月28日17:00。",
+        "location": "p[8]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p11",
+      "target": "org:文学院",
+      "type": "PUBLISHED_BY",
+      "confidence": 0.92,
+      "metadata": {
+        "source": "data/raw/pages_v2/p11_poetry_workshop.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1026-poetry-workshop.html",
+        "page": 1,
+        "section": "organization",
+        "quote": "文学院",
+        "location": "sources.json:publisher",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p11",
+      "target": "aud:汉语言文学",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p11_poetry_workshop.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1026-poetry-workshop.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "汉语言文学专业本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p11",
+      "target": "aud:本科生",
+      "type": "FOR_AUDIENCE",
+      "confidence": 0.9,
+      "metadata": {
+        "source": "data/raw/pages_v2/p11_poetry_workshop.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1026-poetry-workshop.html",
+        "page": 1,
+        "section": "audience",
+        "quote": "汉语言文学专业本科生。",
+        "location": "p[5]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p11",
+      "target": "topic:文学",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages_v2/p11_poetry_workshop.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1026-poetry-workshop.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "文学",
+        "location": "p[3]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "讲座"
+      }
+    },
+    {
+      "source": "p11",
+      "target": "topic:讲座",
+      "type": "ABOUT",
+      "confidence": 0.86,
+      "metadata": {
+        "source": "data/raw/pages_v2/p11_poetry_workshop.html",
+        "url": "https://www.example.edu.cn/literature/notice/2026/1026-poetry-workshop.html",
+        "page": 1,
+        "section": "summary",
+        "quote": "讲座",
+        "location": "p[3]",
+        "posted_at": "2026-10-26T00:00:00",
+        "category": "讲座"
+      }
+    }
+  ],
+  "nodes": [],
+  "edges": [],
+  "metadata": {
+    "exported_at": "2026-10-27T14:12:55.549176+00:00",
+    "num_entities": 75,
+    "num_relationships": 96,
+    "temporal_enabled": true,
+    "timestamp": "2026-10-27T22:12:54.397215",
+    "entity_resolution_applied": true,
+    "rejected_relationships": 0,
+    "format": "json"
+  }
+}

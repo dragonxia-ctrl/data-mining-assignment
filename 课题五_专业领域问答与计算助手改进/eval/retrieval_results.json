@@ -1,0 +1,1972 @@
+{
+  "meta": {
+    "generated_at": "2026-10-29T05:08:04+00:00",
+    "n_questions": 60,
+    "n_retrieval_questions": 51,
+    "method": "别名/变量/关键词 + BM25 + 字符 TF-IDF + ContextGraph 图扩展"
+  },
+  "full": {
+    "summary": {
+      "label": "full",
+      "n": 51,
+      "recall@1": 0.980392,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.990196,
+      "ndcg@5": 0.992763,
+      "categories": {
+        "chain": {
+          "n": 8,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "concept": {
+          "n": 4,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "formula": {
+          "n": 5,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "invalid": {
+          "n": 5,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "missing": {
+          "n": 5,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "multi_turn": {
+          "n": 2,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "numeric": {
+          "n": 15,
+          "recall@1": 0.933333,
+          "recall@3": 1.0,
+          "mrr": 0.966667
+        },
+        "unit": {
+          "n": 7,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "q001",
+        "category": "numeric",
+        "question": "使用 N=8、t=1/125 s，求 EV100。",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "ev_luminance",
+          "dof_total",
+          "dof_far",
+          "dof_near"
+        ],
+        "rank": 1,
+        "top_score": 12.3,
+        "top_formula": "ev100"
+      },
+      {
+        "id": "q002",
+        "category": "numeric",
+        "question": "EV100=12、ISO=400，求 EV_ISO。",
+        "relevant": [
+          "ev_iso"
+        ],
+        "top5": [
+          "ev_iso",
+          "ev100",
+          "ev_luminance",
+          "sunny16",
+          "gn_iso"
+        ],
+        "rank": 1,
+        "top_score": 14.5668,
+        "top_formula": "ev_iso"
+      },
+      {
+        "id": "q003",
+        "category": "numeric",
+        "question": "EV100=15、K=12.5，求场景亮度 L。",
+        "relevant": [
+          "ev_luminance"
+        ],
+        "top5": [
+          "ev_luminance",
+          "ev100",
+          "ev_iso",
+          "sunny16",
+          "ev_difference"
+        ],
+        "rank": 1,
+        "top_score": 18.3,
+        "top_formula": "ev_luminance"
+      },
+      {
+        "id": "q004",
+        "category": "numeric",
+        "question": "t1=1/125 s、N1=8、ISO1=100，改为 N2=4、ISO2=200，求等效快门 t2。",
+        "relevant": [
+          "equiv_exposure"
+        ],
+        "top5": [
+          "equiv_exposure",
+          "ev100",
+          "gn_iso",
+          "nd_time",
+          "exposure_compensation"
+        ],
+        "rank": 1,
+        "top_score": 7.65,
+        "top_formula": "equiv_exposure"
+      },
+      {
+        "id": "q005",
+        "category": "numeric",
+        "question": "ISO=200 时，阳光十六法则的快门 t 是多少？",
+        "relevant": [
+          "sunny16"
+        ],
+        "top5": [
+          "sunny16",
+          "equiv_exposure",
+          "ev100",
+          "ev_iso",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 14.05,
+        "top_formula": "sunny16"
+      },
+      {
+        "id": "q006",
+        "category": "numeric",
+        "question": "t_base=1/125 s、EC=+1，求曝光补偿后的快门 t_new。",
+        "relevant": [
+          "exposure_compensation"
+        ],
+        "top5": [
+          "exposure_compensation",
+          "nd_time",
+          "ev100",
+          "equiv_exposure",
+          "bellows_factor"
+        ],
+        "rank": 1,
+        "top_score": 19.2,
+        "top_formula": "exposure_compensation"
+      },
+      {
+        "id": "q007",
+        "category": "numeric",
+        "question": "ND8 是几档？",
+        "relevant": [
+          "nd_filter"
+        ],
+        "top5": [
+          "nd_filter",
+          "exposure_compensation",
+          "nd_density",
+          "nd_stacked_factor",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 2.75,
+        "top_formula": "nd_filter"
+      },
+      {
+        "id": "q008",
+        "category": "numeric",
+        "question": "OD=0.9 的 ND 滤镜是几档？",
+        "relevant": [
+          "nd_density"
+        ],
+        "top5": [
+          "nd_filter",
+          "nd_density",
+          "nd_time",
+          "nd_stacked_factor",
+          "nd_stacked"
+        ],
+        "rank": 2,
+        "top_score": 8.75,
+        "top_formula": "nd_filter"
+      },
+      {
+        "id": "q009",
+        "category": "numeric",
+        "question": "t_base=1/125 s，装 ND8 后快门 t_new 是多少？",
+        "relevant": [
+          "nd_time"
+        ],
+        "top5": [
+          "nd_time",
+          "exposure_compensation",
+          "ev100",
+          "equiv_exposure",
+          "magnification"
+        ],
+        "rank": 1,
+        "top_score": 4.5028,
+        "top_formula": "nd_time"
+      },
+      {
+        "id": "q010",
+        "category": "numeric",
+        "question": "GN=40 m、闪光距离 d=5 m，求光圈 N。",
+        "relevant": [
+          "flash_guide"
+        ],
+        "top5": [
+          "flash_guide",
+          "gn_iso",
+          "flash_power",
+          "inverse_square",
+          "magnification"
+        ],
+        "rank": 1,
+        "top_score": 11.9,
+        "top_formula": "flash_guide"
+      },
+      {
+        "id": "q011",
+        "category": "numeric",
+        "question": "GN1=40 m、ISO1=100、ISO2=400，求 GN2。",
+        "relevant": [
+          "gn_iso"
+        ],
+        "top5": [
+          "gn_iso",
+          "magnification",
+          "flash_power",
+          "equiv_exposure",
+          "macro_dof"
+        ],
+        "rank": 1,
+        "top_score": 4.3028,
+        "top_formula": "gn_iso"
+      },
+      {
+        "id": "q012",
+        "category": "numeric",
+        "question": "E1=1000 lux、d1=2 m、d2=4 m，求 E2。",
+        "relevant": [
+          "inverse_square"
+        ],
+        "top5": [
+          "inverse_square",
+          "magnification",
+          "bellows_factor",
+          "macro_dof",
+          "macro_aperture"
+        ],
+        "rank": 1,
+        "top_score": 4.0,
+        "top_formula": "inverse_square"
+      },
+      {
+        "id": "q013",
+        "category": "numeric",
+        "question": "f=50 mm、N=8、c=0.03 mm，求超焦距 H。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 14.55,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q014",
+        "category": "numeric",
+        "question": "f=50 mm、N=8、c=0.03 mm、s=3000 mm，求景深总深 DOF。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "macro_dof",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 22.5,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q015",
+        "category": "numeric",
+        "question": "1:1 微距、镜头标称 f/8，求有效光圈 N_eff。",
+        "relevant": [
+          "macro_aperture"
+        ],
+        "top5": [
+          "macro_aperture",
+          "macro_dof",
+          "magnification",
+          "flash_guide",
+          "airy_disk"
+        ],
+        "rank": 1,
+        "top_score": 13.55,
+        "top_formula": "macro_aperture"
+      },
+      {
+        "id": "q016",
+        "category": "chain",
+        "question": "EV_ISO=14、ISO=400、N=8，求快门 t。",
+        "relevant": [
+          "ev100",
+          "ev_iso"
+        ],
+        "top5": [
+          "ev_iso",
+          "ev100",
+          "sunny16",
+          "equiv_exposure",
+          "exposure_compensation"
+        ],
+        "rank": 1,
+        "top_score": 13.643,
+        "top_formula": "ev_iso"
+      },
+      {
+        "id": "q017",
+        "category": "chain",
+        "question": "EV100=12、ISO=400、N=8，求快门 t。",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "sunny16",
+          "ev_iso",
+          "equiv_exposure",
+          "ev_luminance"
+        ],
+        "rank": 1,
+        "top_score": 13.4,
+        "top_formula": "ev100"
+      },
+      {
+        "id": "q018",
+        "category": "chain",
+        "question": "已知超焦距 H=10466.6667 mm、N=8、c=0.03 mm，求焦距 f。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 14.55,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q019",
+        "category": "chain",
+        "question": "已知景深总深 DOF=1847.3626 mm、f=50 mm、N=8、c=0.03 mm，求对焦距离 s。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "hyperfocal",
+          "magnification"
+        ],
+        "rank": 1,
+        "top_score": 23.6,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q020",
+        "category": "chain",
+        "question": "已知新快门 t_new=0.016 s、t_base=1/125 s，求曝光补偿 EC。",
+        "relevant": [
+          "exposure_compensation"
+        ],
+        "top5": [
+          "exposure_compensation",
+          "equiv_exposure",
+          "ev100",
+          "nd_time",
+          "bellows_factor"
+        ],
+        "rank": 1,
+        "top_score": 14.8,
+        "top_formula": "exposure_compensation"
+      },
+      {
+        "id": "q021",
+        "category": "chain",
+        "question": "已知 ND 档位 stops=3，求衰减倍率 factor。",
+        "relevant": [
+          "nd_filter"
+        ],
+        "top5": [
+          "nd_filter",
+          "nd_density",
+          "nd_stacked_factor",
+          "nd_stacked",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 14.45,
+        "top_formula": "nd_filter"
+      },
+      {
+        "id": "q022",
+        "category": "chain",
+        "question": "已知 GN2=80 m、GN1=40 m、ISO1=100，求 ISO2。",
+        "relevant": [
+          "gn_iso"
+        ],
+        "top5": [
+          "gn_iso",
+          "magnification",
+          "flash_power",
+          "equiv_exposure",
+          "macro_dof"
+        ],
+        "rank": 1,
+        "top_score": 4.3028,
+        "top_formula": "gn_iso"
+      },
+      {
+        "id": "q023",
+        "category": "chain",
+        "question": "已知水平视场角 FOV=40 度、W=36 mm，求焦距 f。",
+        "relevant": [
+          "fov"
+        ],
+        "top5": [
+          "fov",
+          "camera_shake",
+          "magnification",
+          "hyperfocal",
+          "dof_total"
+        ],
+        "rank": 1,
+        "top_score": 26.9,
+        "top_formula": "fov"
+      },
+      {
+        "id": "q024",
+        "category": "unit",
+        "question": "f=50 mm、N=8、c=0.03 mm、对焦距离 s=3 m，求景深总深 DOF（mm）。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "magnification",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 23.6,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q025",
+        "category": "unit",
+        "question": "N=8、t=125 ms，求 EV100。",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "ev_luminance",
+          "ev_iso",
+          "sunny16",
+          "airy_disk"
+        ],
+        "rank": 1,
+        "top_score": 12.3,
+        "top_formula": "ev100"
+      },
+      {
+        "id": "q026",
+        "category": "unit",
+        "question": "f=50 mm、N=8、c=30 um，求超焦距 H。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 14.55,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q027",
+        "category": "unit",
+        "question": "波长 lambda=550 nm、N=8，求艾里斑直径 d_Airy。",
+        "relevant": [
+          "airy_disk"
+        ],
+        "top5": [
+          "airy_disk",
+          "diffraction_limit",
+          "hyperfocal",
+          "macro_dof",
+          "ev100"
+        ],
+        "rank": 1,
+        "top_score": 18.4,
+        "top_formula": "airy_disk"
+      },
+      {
+        "id": "q028",
+        "category": "unit",
+        "question": "GN=40 m、闪光距离 d=500 cm，求光圈 N。",
+        "relevant": [
+          "flash_guide"
+        ],
+        "top5": [
+          "flash_guide",
+          "gn_iso",
+          "flash_power",
+          "inverse_square",
+          "magnification"
+        ],
+        "rank": 1,
+        "top_score": 11.9,
+        "top_formula": "flash_guide"
+      },
+      {
+        "id": "q029",
+        "category": "unit",
+        "question": "f=50 mm、N=8、c=0.03 mm、s=3000 mm，求景深总深，结果用 cm。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "macro_dof",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 17.45,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q030",
+        "category": "unit",
+        "question": "ND 滤镜倍率 factor=1000，求档位 stops。",
+        "relevant": [
+          "nd_filter"
+        ],
+        "top5": [
+          "nd_filter",
+          "nd_density",
+          "nd_stacked_factor",
+          "nd_stacked",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 11.85,
+        "top_formula": "nd_filter"
+      },
+      {
+        "id": "q031",
+        "category": "missing",
+        "question": "f=50 mm、光圈 f/8，求超焦距 H。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 14.1,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q032",
+        "category": "missing",
+        "question": "N=8，求 EV100。",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "ev_luminance",
+          "ev_iso",
+          "airy_disk",
+          "macro_aperture"
+        ],
+        "rank": 1,
+        "top_score": 11.85,
+        "top_formula": "ev100"
+      },
+      {
+        "id": "q033",
+        "category": "missing",
+        "question": "f=50 mm、N=8、s=3000 mm，求景深总深 DOF。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "macro_dof",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 22.05,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q034",
+        "category": "missing",
+        "question": "GN=40 m，求闪光光圈 N。",
+        "relevant": [
+          "flash_guide"
+        ],
+        "top5": [
+          "flash_guide",
+          "gn_iso",
+          "flash_power",
+          "magnification",
+          "ev100"
+        ],
+        "rank": 1,
+        "top_score": 10.35,
+        "top_formula": "flash_guide"
+      },
+      {
+        "id": "q035",
+        "category": "missing",
+        "question": "ISO=400，求 EV_ISO。",
+        "relevant": [
+          "ev_iso"
+        ],
+        "top5": [
+          "ev_iso",
+          "sunny16",
+          "gn_iso",
+          "equiv_exposure",
+          "ev100"
+        ],
+        "rank": 1,
+        "top_score": 14.25,
+        "top_formula": "ev_iso"
+      },
+      {
+        "id": "q036",
+        "category": "invalid",
+        "question": "f=50 mm、N=8、c=0.03 mm、s=20000 mm，求景深总深 DOF。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "macro_dof",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 22.5,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q037",
+        "category": "invalid",
+        "question": "f=50 mm、N=0、c=0.03 mm，求超焦距 H。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 14.55,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q038",
+        "category": "invalid",
+        "question": "f=50 mm、N=8、c=0.03 mm、s=40 mm，求景深总深 DOF。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "macro_dof",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 22.5,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q039",
+        "category": "invalid",
+        "question": "ND 滤镜倍率 factor=0，求档位 stops。",
+        "relevant": [
+          "nd_filter"
+        ],
+        "top5": [
+          "nd_filter",
+          "nd_density",
+          "nd_stacked_factor",
+          "nd_stacked",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 11.85,
+        "top_formula": "nd_filter"
+      },
+      {
+        "id": "q040",
+        "category": "invalid",
+        "question": "ND 光学密度 OD=-0.5，求档位 stops。",
+        "relevant": [
+          "nd_density"
+        ],
+        "top5": [
+          "nd_density",
+          "nd_filter",
+          "nd_stacked",
+          "nd_stacked_factor",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 13.15,
+        "top_formula": "nd_density"
+      },
+      {
+        "id": "q041",
+        "category": "formula",
+        "question": "超焦距的公式是什么？",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "fov"
+        ],
+        "rank": 1,
+        "top_score": 12.328,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q042",
+        "category": "formula",
+        "question": "EV100 的公式和变量有哪些？",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "ev_luminance",
+          "ev_iso",
+          "macro_dof",
+          "dof_total"
+        ],
+        "rank": 1,
+        "top_score": 11.4,
+        "top_formula": "ev100"
+      },
+      {
+        "id": "q043",
+        "category": "formula",
+        "question": "微距有效光圈怎么算？",
+        "relevant": [
+          "macro_aperture"
+        ],
+        "top5": [
+          "macro_aperture",
+          "macro_dof",
+          "flash_guide",
+          "ev100",
+          "airy_disk"
+        ],
+        "rank": 1,
+        "top_score": 18.25,
+        "top_formula": "macro_aperture"
+      },
+      {
+        "id": "q044",
+        "category": "formula",
+        "question": "ND 光学密度的公式是什么？",
+        "relevant": [
+          "nd_density"
+        ],
+        "top5": [
+          "nd_density",
+          "nd_filter",
+          "nd_time",
+          "nd_stacked_factor",
+          "nd_stacked"
+        ],
+        "rank": 1,
+        "top_score": 10.5,
+        "top_formula": "nd_density"
+      },
+      {
+        "id": "q045",
+        "category": "formula",
+        "question": "景深总深的公式是什么？",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "macro_dof",
+          "dof_far",
+          "dof_near",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 15.65,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q046",
+        "category": "concept",
+        "question": "什么是超焦距？",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "fov"
+        ],
+        "rank": 1,
+        "top_score": 12.55,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q047",
+        "category": "concept",
+        "question": "容许弥散圆是什么意思？",
+        "relevant": [
+          "coc_diagonal"
+        ],
+        "top5": [
+          "coc_diagonal",
+          "hyperfocal",
+          "diffraction_limit",
+          "macro_dof",
+          "dof_total"
+        ],
+        "rank": 1,
+        "top_score": 12.3,
+        "top_formula": "coc_diagonal"
+      },
+      {
+        "id": "q048",
+        "category": "concept",
+        "question": "GN 是什么？",
+        "relevant": [
+          "flash_guide"
+        ],
+        "top5": [
+          "flash_guide",
+          "gn_iso",
+          "flash_power"
+        ],
+        "rank": 1,
+        "top_score": 7.7,
+        "top_formula": "flash_guide"
+      },
+      {
+        "id": "q049",
+        "category": "concept",
+        "question": "安全快门怎么理解？",
+        "relevant": [
+          "camera_shake"
+        ],
+        "top5": [
+          "camera_shake",
+          "ev100",
+          "nd_time",
+          "exposure_compensation",
+          "equiv_exposure"
+        ],
+        "rank": 1,
+        "top_score": 12.3,
+        "top_formula": "camera_shake"
+      },
+      {
+        "id": "q059",
+        "category": "multi_turn",
+        "question": "f=50 mm、光圈 f/8，求超焦距 H。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 14.1,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q060",
+        "category": "multi_turn",
+        "question": "N=8，求 EV100。",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "ev_luminance",
+          "ev_iso",
+          "airy_disk",
+          "macro_aperture"
+        ],
+        "rank": 1,
+        "top_score": 11.85,
+        "top_formula": "ev100"
+      }
+    ]
+  },
+  "no_graph": {
+    "summary": {
+      "label": "no_graph",
+      "n": 51,
+      "recall@1": 0.980392,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.990196,
+      "ndcg@5": 0.992763,
+      "categories": {
+        "chain": {
+          "n": 8,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "concept": {
+          "n": 4,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "formula": {
+          "n": 5,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "invalid": {
+          "n": 5,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "missing": {
+          "n": 5,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "multi_turn": {
+          "n": 2,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        },
+        "numeric": {
+          "n": 15,
+          "recall@1": 0.933333,
+          "recall@3": 1.0,
+          "mrr": 0.966667
+        },
+        "unit": {
+          "n": 7,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "q001",
+        "category": "numeric",
+        "question": "使用 N=8、t=1/125 s，求 EV100。",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "ev_luminance",
+          "dof_total",
+          "dof_far",
+          "dof_near"
+        ],
+        "rank": 1,
+        "top_score": 11.75,
+        "top_formula": "ev100"
+      },
+      {
+        "id": "q002",
+        "category": "numeric",
+        "question": "EV100=12、ISO=400，求 EV_ISO。",
+        "relevant": [
+          "ev_iso"
+        ],
+        "top5": [
+          "ev_iso",
+          "ev100",
+          "ev_luminance",
+          "sunny16",
+          "gn_iso"
+        ],
+        "rank": 1,
+        "top_score": 14.15,
+        "top_formula": "ev_iso"
+      },
+      {
+        "id": "q003",
+        "category": "numeric",
+        "question": "EV100=15、K=12.5，求场景亮度 L。",
+        "relevant": [
+          "ev_luminance"
+        ],
+        "top5": [
+          "ev_luminance",
+          "ev100",
+          "ev_iso",
+          "sunny16"
+        ],
+        "rank": 1,
+        "top_score": 17.75,
+        "top_formula": "ev_luminance"
+      },
+      {
+        "id": "q004",
+        "category": "numeric",
+        "question": "t1=1/125 s、N1=8、ISO1=100，改为 N2=4、ISO2=200，求等效快门 t2。",
+        "relevant": [
+          "equiv_exposure"
+        ],
+        "top5": [
+          "equiv_exposure",
+          "ev100",
+          "gn_iso",
+          "nd_time",
+          "exposure_compensation"
+        ],
+        "rank": 1,
+        "top_score": 7.1,
+        "top_formula": "equiv_exposure"
+      },
+      {
+        "id": "q005",
+        "category": "numeric",
+        "question": "ISO=200 时，阳光十六法则的快门 t 是多少？",
+        "relevant": [
+          "sunny16"
+        ],
+        "top5": [
+          "sunny16",
+          "equiv_exposure",
+          "ev100",
+          "ev_iso",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 13.5,
+        "top_formula": "sunny16"
+      },
+      {
+        "id": "q006",
+        "category": "numeric",
+        "question": "t_base=1/125 s、EC=+1，求曝光补偿后的快门 t_new。",
+        "relevant": [
+          "exposure_compensation"
+        ],
+        "top5": [
+          "exposure_compensation",
+          "nd_time",
+          "ev100",
+          "equiv_exposure",
+          "bellows_factor"
+        ],
+        "rank": 1,
+        "top_score": 18.65,
+        "top_formula": "exposure_compensation"
+      },
+      {
+        "id": "q007",
+        "category": "numeric",
+        "question": "ND8 是几档？",
+        "relevant": [
+          "nd_filter"
+        ],
+        "top5": [
+          "nd_filter",
+          "exposure_compensation",
+          "nd_density",
+          "nd_stacked_factor"
+        ],
+        "rank": 1,
+        "top_score": 2.2,
+        "top_formula": "nd_filter"
+      },
+      {
+        "id": "q008",
+        "category": "numeric",
+        "question": "OD=0.9 的 ND 滤镜是几档？",
+        "relevant": [
+          "nd_density"
+        ],
+        "top5": [
+          "nd_filter",
+          "nd_density",
+          "nd_time",
+          "nd_stacked_factor",
+          "nd_stacked"
+        ],
+        "rank": 2,
+        "top_score": 8.2,
+        "top_formula": "nd_filter"
+      },
+      {
+        "id": "q009",
+        "category": "numeric",
+        "question": "t_base=1/125 s，装 ND8 后快门 t_new 是多少？",
+        "relevant": [
+          "nd_time"
+        ],
+        "top5": [
+          "nd_time",
+          "exposure_compensation",
+          "ev100",
+          "equiv_exposure",
+          "magnification"
+        ],
+        "rank": 1,
+        "top_score": 4.2,
+        "top_formula": "nd_time"
+      },
+      {
+        "id": "q010",
+        "category": "numeric",
+        "question": "GN=40 m、闪光距离 d=5 m，求光圈 N。",
+        "relevant": [
+          "flash_guide"
+        ],
+        "top5": [
+          "flash_guide",
+          "gn_iso",
+          "flash_power",
+          "inverse_square",
+          "magnification"
+        ],
+        "rank": 1,
+        "top_score": 11.35,
+        "top_formula": "flash_guide"
+      },
+      {
+        "id": "q011",
+        "category": "numeric",
+        "question": "GN1=40 m、ISO1=100、ISO2=400，求 GN2。",
+        "relevant": [
+          "gn_iso"
+        ],
+        "top5": [
+          "gn_iso",
+          "magnification",
+          "flash_power",
+          "equiv_exposure",
+          "macro_dof"
+        ],
+        "rank": 1,
+        "top_score": 4.0,
+        "top_formula": "gn_iso"
+      },
+      {
+        "id": "q012",
+        "category": "numeric",
+        "question": "E1=1000 lux、d1=2 m、d2=4 m，求 E2。",
+        "relevant": [
+          "inverse_square"
+        ],
+        "top5": [
+          "inverse_square",
+          "magnification",
+          "bellows_factor",
+          "macro_dof",
+          "macro_aperture"
+        ],
+        "rank": 1,
+        "top_score": 4.0,
+        "top_formula": "inverse_square"
+      },
+      {
+        "id": "q013",
+        "category": "numeric",
+        "question": "f=50 mm、N=8、c=0.03 mm，求超焦距 H。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 14.0,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q014",
+        "category": "numeric",
+        "question": "f=50 mm、N=8、c=0.03 mm、s=3000 mm，求景深总深 DOF。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "macro_dof",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 21.95,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q015",
+        "category": "numeric",
+        "question": "1:1 微距、镜头标称 f/8，求有效光圈 N_eff。",
+        "relevant": [
+          "macro_aperture"
+        ],
+        "top5": [
+          "macro_aperture",
+          "macro_dof",
+          "magnification",
+          "flash_guide",
+          "airy_disk"
+        ],
+        "rank": 1,
+        "top_score": 13.0,
+        "top_formula": "macro_aperture"
+      },
+      {
+        "id": "q016",
+        "category": "chain",
+        "question": "EV_ISO=14、ISO=400、N=8，求快门 t。",
+        "relevant": [
+          "ev100",
+          "ev_iso"
+        ],
+        "top5": [
+          "ev_iso",
+          "ev100",
+          "sunny16",
+          "equiv_exposure",
+          "exposure_compensation"
+        ],
+        "rank": 1,
+        "top_score": 13.093,
+        "top_formula": "ev_iso"
+      },
+      {
+        "id": "q017",
+        "category": "chain",
+        "question": "EV100=12、ISO=400、N=8，求快门 t。",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "sunny16",
+          "ev_iso",
+          "equiv_exposure",
+          "ev_luminance"
+        ],
+        "rank": 1,
+        "top_score": 12.85,
+        "top_formula": "ev100"
+      },
+      {
+        "id": "q018",
+        "category": "chain",
+        "question": "已知超焦距 H=10466.6667 mm、N=8、c=0.03 mm，求焦距 f。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 14.0,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q019",
+        "category": "chain",
+        "question": "已知景深总深 DOF=1847.3626 mm、f=50 mm、N=8、c=0.03 mm，求对焦距离 s。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "hyperfocal",
+          "macro_dof"
+        ],
+        "rank": 1,
+        "top_score": 23.05,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q020",
+        "category": "chain",
+        "question": "已知新快门 t_new=0.016 s、t_base=1/125 s，求曝光补偿 EC。",
+        "relevant": [
+          "exposure_compensation"
+        ],
+        "top5": [
+          "exposure_compensation",
+          "equiv_exposure",
+          "nd_time",
+          "ev100",
+          "bellows_factor"
+        ],
+        "rank": 1,
+        "top_score": 14.25,
+        "top_formula": "exposure_compensation"
+      },
+      {
+        "id": "q021",
+        "category": "chain",
+        "question": "已知 ND 档位 stops=3，求衰减倍率 factor。",
+        "relevant": [
+          "nd_filter"
+        ],
+        "top5": [
+          "nd_filter",
+          "nd_density",
+          "nd_stacked_factor",
+          "nd_stacked",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 13.9,
+        "top_formula": "nd_filter"
+      },
+      {
+        "id": "q022",
+        "category": "chain",
+        "question": "已知 GN2=80 m、GN1=40 m、ISO1=100，求 ISO2。",
+        "relevant": [
+          "gn_iso"
+        ],
+        "top5": [
+          "gn_iso",
+          "magnification",
+          "flash_power",
+          "equiv_exposure",
+          "macro_dof"
+        ],
+        "rank": 1,
+        "top_score": 4.0,
+        "top_formula": "gn_iso"
+      },
+      {
+        "id": "q023",
+        "category": "chain",
+        "question": "已知水平视场角 FOV=40 度、W=36 mm，求焦距 f。",
+        "relevant": [
+          "fov"
+        ],
+        "top5": [
+          "fov",
+          "camera_shake",
+          "magnification",
+          "hyperfocal",
+          "dof_total"
+        ],
+        "rank": 1,
+        "top_score": 26.35,
+        "top_formula": "fov"
+      },
+      {
+        "id": "q024",
+        "category": "unit",
+        "question": "f=50 mm、N=8、c=0.03 mm、对焦距离 s=3 m，求景深总深 DOF（mm）。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "magnification",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 23.05,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q025",
+        "category": "unit",
+        "question": "N=8、t=125 ms，求 EV100。",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "ev_luminance",
+          "ev_iso",
+          "sunny16",
+          "airy_disk"
+        ],
+        "rank": 1,
+        "top_score": 11.75,
+        "top_formula": "ev100"
+      },
+      {
+        "id": "q026",
+        "category": "unit",
+        "question": "f=50 mm、N=8、c=30 um，求超焦距 H。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 14.0,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q027",
+        "category": "unit",
+        "question": "波长 lambda=550 nm、N=8，求艾里斑直径 d_Airy。",
+        "relevant": [
+          "airy_disk"
+        ],
+        "top5": [
+          "airy_disk",
+          "diffraction_limit",
+          "hyperfocal",
+          "macro_dof",
+          "ev100"
+        ],
+        "rank": 1,
+        "top_score": 17.85,
+        "top_formula": "airy_disk"
+      },
+      {
+        "id": "q028",
+        "category": "unit",
+        "question": "GN=40 m、闪光距离 d=500 cm，求光圈 N。",
+        "relevant": [
+          "flash_guide"
+        ],
+        "top5": [
+          "flash_guide",
+          "gn_iso",
+          "flash_power",
+          "inverse_square",
+          "magnification"
+        ],
+        "rank": 1,
+        "top_score": 11.35,
+        "top_formula": "flash_guide"
+      },
+      {
+        "id": "q029",
+        "category": "unit",
+        "question": "f=50 mm、N=8、c=0.03 mm、s=3000 mm，求景深总深，结果用 cm。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "macro_dof",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 16.9,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q030",
+        "category": "unit",
+        "question": "ND 滤镜倍率 factor=1000，求档位 stops。",
+        "relevant": [
+          "nd_filter"
+        ],
+        "top5": [
+          "nd_filter",
+          "nd_density",
+          "nd_stacked_factor",
+          "nd_stacked",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 11.3,
+        "top_formula": "nd_filter"
+      },
+      {
+        "id": "q031",
+        "category": "missing",
+        "question": "f=50 mm、光圈 f/8，求超焦距 H。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 13.55,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q032",
+        "category": "missing",
+        "question": "N=8，求 EV100。",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "ev_luminance",
+          "ev_iso",
+          "airy_disk",
+          "macro_aperture"
+        ],
+        "rank": 1,
+        "top_score": 11.3,
+        "top_formula": "ev100"
+      },
+      {
+        "id": "q033",
+        "category": "missing",
+        "question": "f=50 mm、N=8、s=3000 mm，求景深总深 DOF。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "macro_dof",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 21.5,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q034",
+        "category": "missing",
+        "question": "GN=40 m，求闪光光圈 N。",
+        "relevant": [
+          "flash_guide"
+        ],
+        "top5": [
+          "flash_guide",
+          "gn_iso",
+          "flash_power",
+          "magnification",
+          "ev100"
+        ],
+        "rank": 1,
+        "top_score": 9.8,
+        "top_formula": "flash_guide"
+      },
+      {
+        "id": "q035",
+        "category": "missing",
+        "question": "ISO=400，求 EV_ISO。",
+        "relevant": [
+          "ev_iso"
+        ],
+        "top5": [
+          "ev_iso",
+          "sunny16",
+          "gn_iso",
+          "equiv_exposure",
+          "ev100"
+        ],
+        "rank": 1,
+        "top_score": 13.7,
+        "top_formula": "ev_iso"
+      },
+      {
+        "id": "q036",
+        "category": "invalid",
+        "question": "f=50 mm、N=8、c=0.03 mm、s=20000 mm，求景深总深 DOF。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "macro_dof",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 21.95,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q037",
+        "category": "invalid",
+        "question": "f=50 mm、N=0、c=0.03 mm，求超焦距 H。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 14.0,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q038",
+        "category": "invalid",
+        "question": "f=50 mm、N=8、c=0.03 mm、s=40 mm，求景深总深 DOF。",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "macro_dof",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 21.95,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q039",
+        "category": "invalid",
+        "question": "ND 滤镜倍率 factor=0，求档位 stops。",
+        "relevant": [
+          "nd_filter"
+        ],
+        "top5": [
+          "nd_filter",
+          "nd_density",
+          "nd_stacked_factor",
+          "nd_stacked",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 11.3,
+        "top_formula": "nd_filter"
+      },
+      {
+        "id": "q040",
+        "category": "invalid",
+        "question": "ND 光学密度 OD=-0.5，求档位 stops。",
+        "relevant": [
+          "nd_density"
+        ],
+        "top5": [
+          "nd_density",
+          "nd_filter",
+          "nd_stacked",
+          "nd_stacked_factor",
+          "nd_time"
+        ],
+        "rank": 1,
+        "top_score": 12.6,
+        "top_formula": "nd_density"
+      },
+      {
+        "id": "q041",
+        "category": "formula",
+        "question": "超焦距的公式是什么？",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "fov"
+        ],
+        "rank": 1,
+        "top_score": 11.778,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q042",
+        "category": "formula",
+        "question": "EV100 的公式和变量有哪些？",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "ev_luminance",
+          "ev_iso",
+          "macro_dof",
+          "dof_total"
+        ],
+        "rank": 1,
+        "top_score": 10.85,
+        "top_formula": "ev100"
+      },
+      {
+        "id": "q043",
+        "category": "formula",
+        "question": "微距有效光圈怎么算？",
+        "relevant": [
+          "macro_aperture"
+        ],
+        "top5": [
+          "macro_aperture",
+          "macro_dof",
+          "flash_guide",
+          "ev100",
+          "airy_disk"
+        ],
+        "rank": 1,
+        "top_score": 17.7,
+        "top_formula": "macro_aperture"
+      },
+      {
+        "id": "q044",
+        "category": "formula",
+        "question": "ND 光学密度的公式是什么？",
+        "relevant": [
+          "nd_density"
+        ],
+        "top5": [
+          "nd_density",
+          "nd_filter",
+          "nd_time",
+          "nd_stacked_factor",
+          "nd_stacked"
+        ],
+        "rank": 1,
+        "top_score": 9.95,
+        "top_formula": "nd_density"
+      },
+      {
+        "id": "q045",
+        "category": "formula",
+        "question": "景深总深的公式是什么？",
+        "relevant": [
+          "dof_total"
+        ],
+        "top5": [
+          "dof_total",
+          "macro_dof",
+          "dof_far",
+          "dof_near",
+          "hyperfocal"
+        ],
+        "rank": 1,
+        "top_score": 15.1,
+        "top_formula": "dof_total"
+      },
+      {
+        "id": "q046",
+        "category": "concept",
+        "question": "什么是超焦距？",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "fov"
+        ],
+        "rank": 1,
+        "top_score": 12.0,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q047",
+        "category": "concept",
+        "question": "容许弥散圆是什么意思？",
+        "relevant": [
+          "coc_diagonal"
+        ],
+        "top5": [
+          "coc_diagonal",
+          "hyperfocal",
+          "diffraction_limit",
+          "macro_dof",
+          "dof_total"
+        ],
+        "rank": 1,
+        "top_score": 11.75,
+        "top_formula": "coc_diagonal"
+      },
+      {
+        "id": "q048",
+        "category": "concept",
+        "question": "GN 是什么？",
+        "relevant": [
+          "flash_guide"
+        ],
+        "top5": [
+          "flash_guide",
+          "gn_iso",
+          "flash_power"
+        ],
+        "rank": 1,
+        "top_score": 7.15,
+        "top_formula": "flash_guide"
+      },
+      {
+        "id": "q049",
+        "category": "concept",
+        "question": "安全快门怎么理解？",
+        "relevant": [
+          "camera_shake"
+        ],
+        "top5": [
+          "camera_shake",
+          "ev100",
+          "nd_time",
+          "exposure_compensation",
+          "equiv_exposure"
+        ],
+        "rank": 1,
+        "top_score": 11.75,
+        "top_formula": "camera_shake"
+      },
+      {
+        "id": "q059",
+        "category": "multi_turn",
+        "question": "f=50 mm、光圈 f/8，求超焦距 H。",
+        "relevant": [
+          "hyperfocal"
+        ],
+        "top5": [
+          "hyperfocal",
+          "dof_total",
+          "dof_far",
+          "dof_near",
+          "camera_shake"
+        ],
+        "rank": 1,
+        "top_score": 13.55,
+        "top_formula": "hyperfocal"
+      },
+      {
+        "id": "q060",
+        "category": "multi_turn",
+        "question": "N=8，求 EV100。",
+        "relevant": [
+          "ev100"
+        ],
+        "top5": [
+          "ev100",
+          "ev_luminance",
+          "ev_iso",
+          "airy_disk",
+          "macro_aperture"
+        ],
+        "rank": 1,
+        "top_score": 11.3,
+        "top_formula": "ev100"
+      }
+    ]
+  },
+  "refusal_scores": {
+    "out_of_scope_max": 7.6029,
+    "out_of_scope_mean": 3.083817,
+    "in_domain_min": 2.75,
+    "in_domain_mean": 13.816592
+  }
+}

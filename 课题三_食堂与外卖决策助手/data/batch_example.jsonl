@@ -1,0 +1,5 @@
+{"tool":"recommend","params":{"query":"想吃清淡的，15块以内","count":3}}
+{"tool":"explain_dish","params":{"dish_id":"D04"}}
+{"tool":"search_menu","params":{"query":"汤","limit":5}}
+{"tool":"make_order_slip","params":{"dish_ids":["D01","D35"],"note":"少盐，不要香菜"}}
+{"tool":"show_history","params":{"limit":5}}

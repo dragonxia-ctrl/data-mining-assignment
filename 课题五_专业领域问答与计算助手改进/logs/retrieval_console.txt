@@ -1,0 +1,4 @@
+检索评测：n=51 Recall@1=0.980 Recall@3=1.000 Recall@5=1.000 MRR=0.990 nDCG@5=0.993
+无图扩展：Recall@1=0.980 MRR=0.990
+输出：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\retrieval_results.json
+报告：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\retrieval_report.md

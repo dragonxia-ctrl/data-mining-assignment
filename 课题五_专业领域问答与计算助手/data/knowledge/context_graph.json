@@ -1,0 +1,6214 @@
+{
+  "graph_id": "2e85ad6d-8b93-4fe7-81c3-06f42091ee50",
+  "nodes": [
+    {
+      "id": "COND:focus_infinity",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "focus_infinity",
+        "text": "对焦在无穷远",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.1 超焦距",
+        "page": 9,
+        "quote": "H = f² / (N × c) + f",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "COND:focus_infinity",
+              "name": "对焦在无穷远",
+              "source": "data/raw/library/摄影曝光与景深计算手册.md"
+            },
+            {
+              "id": "COND:far_focus",
+              "name": "对焦在无穷远",
+              "source": "data/raw/library/摄影曝光与景深计算手册.md"
+            }
+          ],
+          "merge_count": 2
+        },
+        "content": "对焦在无穷远"
+      }
+    },
+    {
+      "id": "UNIT:f-number",
+      "type": "UNIT",
+      "properties": {
+        "unit": "f-number",
+        "label": "光圈 f-number（无量纲）",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "page": 3,
+        "content": "光圈 f-number（无量纲）"
+      }
+    },
+    {
+      "id": "UNIT:s",
+      "type": "UNIT",
+      "properties": {
+        "unit": "s",
+        "label": "秒（s）",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "page": 3,
+        "content": "秒（s）"
+      }
+    },
+    {
+      "id": "UNIT:EV",
+      "type": "UNIT",
+      "properties": {
+        "unit": "EV",
+        "label": "曝光值（EV）",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "page": 3,
+        "content": "曝光值（EV）"
+      }
+    },
+    {
+      "id": "UNIT:ISO",
+      "type": "UNIT",
+      "properties": {
+        "unit": "ISO",
+        "label": "感光度（ISO）",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "page": 4,
+        "content": "感光度（ISO）"
+      }
+    },
+    {
+      "id": "UNIT:m",
+      "type": "UNIT",
+      "properties": {
+        "unit": "m",
+        "label": "米（m）",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "page": 7,
+        "content": "米（m）"
+      }
+    },
+    {
+      "id": "UNIT:mm",
+      "type": "UNIT",
+      "properties": {
+        "unit": "mm",
+        "label": "毫米（mm）",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "page": 9,
+        "content": "毫米（mm）"
+      }
+    },
+    {
+      "id": "UNIT:dimensionless",
+      "type": "UNIT",
+      "properties": {
+        "unit": "dimensionless",
+        "label": "无量纲",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "page": 13,
+        "content": "无量纲"
+      }
+    },
+    {
+      "id": "UNIT:rad",
+      "type": "UNIT",
+      "properties": {
+        "unit": "rad",
+        "label": "弧度（rad）",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "page": 14,
+        "content": "弧度（rad）"
+      }
+    },
+    {
+      "id": "UNIT:um",
+      "type": "UNIT",
+      "properties": {
+        "unit": "um",
+        "label": "微米（μm）",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "page": 17,
+        "content": "微米（μm）"
+      }
+    },
+    {
+      "id": "FORMULA:ev100",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "ev100",
+        "name": "EV100 曝光值",
+        "display": "EV100 = log2(N² / t)",
+        "expression": "log2((N**2)/t)",
+        "output_symbol": "EV100",
+        "aliases": [
+          "EV100",
+          "EV 100",
+          "曝光值 EV100",
+          "曝光值",
+          "EV值"
+        ],
+        "keywords": [
+          "EV100",
+          "曝光值",
+          "曝光组合",
+          "exposure value",
+          "光圈快门"
+        ],
+        "related": [
+          "ev_iso",
+          "equiv_exposure"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.1 EV100 曝光值",
+        "page": 3,
+        "quote": "EV100 = log2(N² / t)",
+        "content": "EV100 曝光值"
+      }
+    },
+    {
+      "id": "FORMULA:ev_iso",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "ev_iso",
+        "name": "EV_ISO 与 ISO 扩展",
+        "display": "EV_ISO = EV100 + log2(ISO / 100)",
+        "expression": "EV100 + log2(ISO/100)",
+        "output_symbol": "EV_ISO",
+        "aliases": [
+          "EV_ISO",
+          "EVISO",
+          "ISO 曝光值",
+          "ISO扩展",
+          "感光度曝光值"
+        ],
+        "keywords": [
+          "EV_ISO",
+          "ISO",
+          "感光度",
+          "曝光值扩展"
+        ],
+        "related": [
+          "ev100"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.2 EV_ISO 与感光度扩展",
+        "page": 4,
+        "quote": "EV_ISO = EV100 + log2(ISO / 100)",
+        "content": "EV_ISO 与 ISO 扩展"
+      }
+    },
+    {
+      "id": "FORMULA:equiv_exposure",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "name": "等效曝光时间",
+        "display": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "expression": "t1 * (N2/N1)**2 * (ISO1/ISO2)",
+        "output_symbol": "t2",
+        "aliases": [
+          "等效曝光",
+          "等效曝光时间",
+          "曝光等效",
+          "曝光组合换算"
+        ],
+        "keywords": [
+          "等效曝光",
+          "曝光组合",
+          "快门换算",
+          "光圈换算",
+          "ISO换算"
+        ],
+        "related": [
+          "ev100",
+          "ev_iso"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "等效曝光时间"
+      }
+    },
+    {
+      "id": "FORMULA:sunny16",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "sunny16",
+        "name": "阳光十六法则",
+        "display": "t = 1 / ISO",
+        "expression": "1/ISO",
+        "output_symbol": "t",
+        "aliases": [
+          "阳光十六",
+          "Sunny 16",
+          "阳光十六法则",
+          "晴天法则"
+        ],
+        "keywords": [
+          "阳光十六",
+          "Sunny 16",
+          "晴天曝光",
+          "f/16",
+          "快门"
+        ],
+        "related": [
+          "ev100"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.4 阳光十六法则",
+        "page": 6,
+        "quote": "t = 1 / ISO",
+        "content": "阳光十六法则"
+      }
+    },
+    {
+      "id": "FORMULA:flash_guide",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "flash_guide",
+        "name": "闪光指数与光圈",
+        "display": "N = GN / d",
+        "expression": "GN/d",
+        "output_symbol": "N",
+        "aliases": [
+          "闪光指数",
+          "GN",
+          "闪光灯指数",
+          "闪光距离光圈"
+        ],
+        "keywords": [
+          "闪光指数",
+          "GN",
+          "闪光灯",
+          "距离",
+          "光圈"
+        ],
+        "related": [
+          "gn_iso"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.5 闪光指数与光圈",
+        "page": 7,
+        "quote": "N = GN / d",
+        "content": "闪光指数与光圈"
+      }
+    },
+    {
+      "id": "FORMULA:gn_iso",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "gn_iso",
+        "name": "闪光指数的 ISO 换算",
+        "display": "GN2 = GN1 × sqrt(ISO2 / ISO1)",
+        "expression": "GN1 * sqrt(ISO2/ISO1)",
+        "output_symbol": "GN2",
+        "aliases": [
+          "GN_ISO",
+          "GN ISO",
+          "闪光指数 ISO 换算",
+          "闪光指数感光度换算"
+        ],
+        "keywords": [
+          "GN_ISO",
+          "闪光指数",
+          "ISO换算",
+          "平方根"
+        ],
+        "related": [
+          "flash_guide"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.6 闪光指数的 ISO 换算",
+        "page": 8,
+        "quote": "GN2 = GN1 × sqrt(ISO2 / ISO1)",
+        "content": "闪光指数的 ISO 换算"
+      }
+    },
+    {
+      "id": "FORMULA:hyperfocal",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "hyperfocal",
+        "name": "超焦距",
+        "display": "H = f² / (N × c) + f",
+        "expression": "(f**2)/(N*c) + f",
+        "output_symbol": "H",
+        "aliases": [
+          "超焦距",
+          "hyperfocal",
+          "H 值"
+        ],
+        "keywords": [
+          "超焦距",
+          "hyperfocal",
+          "景深",
+          "CoC",
+          "容许弥散圆"
+        ],
+        "related": [
+          "dof_near",
+          "dof_far",
+          "dof_total"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.1 超焦距",
+        "page": 9,
+        "quote": "H = f² / (N × c) + f",
+        "content": "超焦距"
+      }
+    },
+    {
+      "id": "FORMULA:dof_near",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "dof_near",
+        "name": "景深近界",
+        "display": "Dn = s × (H − f) / (H + s − 2f)",
+        "expression": "s*(H-f)/(H+s-2*f)",
+        "output_symbol": "Dn",
+        "aliases": [
+          "景深近界",
+          "近界",
+          "前景深",
+          "Dn"
+        ],
+        "keywords": [
+          "景深近界",
+          "前景深",
+          "Dn",
+          "景深",
+          "超焦距"
+        ],
+        "related": [
+          "hyperfocal",
+          "dof_far",
+          "dof_total"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.2 景深近界",
+        "page": 10,
+        "quote": "Dn = s × (H − f) / (H + s − 2f)",
+        "content": "景深近界"
+      }
+    },
+    {
+      "id": "FORMULA:dof_far",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "dof_far",
+        "name": "景深远界",
+        "display": "Df = s × (H − f) / (H − s)",
+        "expression": "s*(H-f)/(H-s)",
+        "output_symbol": "Df",
+        "aliases": [
+          "景深远界",
+          "远界",
+          "后景深",
+          "Df"
+        ],
+        "keywords": [
+          "景深远界",
+          "后景深",
+          "Df",
+          "景深",
+          "超焦距"
+        ],
+        "related": [
+          "hyperfocal",
+          "dof_near",
+          "dof_total"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.3 景深远界",
+        "page": 11,
+        "quote": "Df = s × (H − f) / (H − s)",
+        "content": "景深远界"
+      }
+    },
+    {
+      "id": "FORMULA:dof_total",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "dof_total",
+        "name": "景深总深",
+        "display": "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))",
+        "expression": "(2*s*(H-f)*(s-f))/((H-s)*(H+s-2*f))",
+        "output_symbol": "DOF",
+        "aliases": [
+          "景深总深",
+          "总景深",
+          "景深范围",
+          "景深",
+          "DOF"
+        ],
+        "keywords": [
+          "景深总深",
+          "总景深",
+          "景深范围",
+          "DOF",
+          "景深"
+        ],
+        "related": [
+          "hyperfocal",
+          "dof_near",
+          "dof_far"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.4 景深总深",
+        "page": 12,
+        "quote": "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))",
+        "content": "景深总深"
+      }
+    },
+    {
+      "id": "FORMULA:magnification",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "magnification",
+        "name": "横向放大倍率",
+        "display": "m = f / (s − f)",
+        "expression": "f/(s-f)",
+        "output_symbol": "m",
+        "aliases": [
+          "放大倍率",
+          "横向放大倍率",
+          "微距倍率"
+        ],
+        "keywords": [
+          "放大倍率",
+          "微距",
+          "1:1",
+          "物距",
+          "焦距"
+        ],
+        "related": [
+          "macro_aperture",
+          "hyperfocal"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 几何光学补充",
+        "section": "3.5 横向放大倍率",
+        "page": 13,
+        "quote": "m = f / (s − f)",
+        "content": "横向放大倍率"
+      }
+    },
+    {
+      "id": "FORMULA:fov",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "fov",
+        "name": "水平视场角",
+        "display": "FOV = 2 × atan(W / (2f))",
+        "expression": "2*atan(W/(2*f))",
+        "output_symbol": "FOV",
+        "aliases": [
+          "视场角",
+          "水平视场角",
+          "FOV"
+        ],
+        "keywords": [
+          "视场角",
+          "FOV",
+          "画幅宽度",
+          "焦距",
+          "atan"
+        ],
+        "related": [
+          "crop_focal"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 几何光学补充",
+        "section": "3.6 水平视场角",
+        "page": 14,
+        "quote": "FOV = 2 × atan(W / (2f))",
+        "content": "水平视场角"
+      }
+    },
+    {
+      "id": "FORMULA:nd_filter",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "nd_filter",
+        "name": "ND 滤镜档位",
+        "display": "stops = log2(factor)",
+        "expression": "log2(factor)",
+        "output_symbol": "stops",
+        "aliases": [
+          "ND 滤镜",
+          "ND滤镜",
+          "ND 档位",
+          "减光镜",
+          "ND"
+        ],
+        "keywords": [
+          "ND",
+          "滤镜",
+          "减光镜",
+          "档位",
+          "log2"
+        ],
+        "related": [
+          "exposure_compensation"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.1 ND 滤镜档位",
+        "page": 15,
+        "quote": "stops = log2(factor)",
+        "content": "ND 滤镜档位"
+      }
+    },
+    {
+      "id": "FORMULA:exposure_compensation",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "exposure_compensation",
+        "name": "曝光补偿后的快门",
+        "display": "t_new = t_base × 2^(+EC)",
+        "expression": "t_base*(2**(EC))",
+        "output_symbol": "t_new",
+        "aliases": [
+          "曝光补偿",
+          "EC",
+          "补偿快门",
+          "曝光补偿快门"
+        ],
+        "keywords": [
+          "曝光补偿",
+          "EC",
+          "快门换算",
+          "EV",
+          "加减曝光"
+        ],
+        "related": [
+          "nd_filter",
+          "ev100"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.2 曝光补偿后的快门",
+        "page": 16,
+        "quote": "t_new = t_base × 2^(+EC)",
+        "content": "曝光补偿后的快门"
+      }
+    },
+    {
+      "id": "FORMULA:airy_disk",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "airy_disk",
+        "name": "艾里斑直径",
+        "display": "d_Airy = 2.44 × λ × N",
+        "expression": "2.44*lambda_um*N",
+        "output_symbol": "d_Airy",
+        "aliases": [
+          "艾里斑",
+          "Airy 斑",
+          "衍射斑",
+          "艾里斑直径"
+        ],
+        "keywords": [
+          "艾里斑",
+          "衍射",
+          "波长",
+          "微米",
+          "光圈"
+        ],
+        "related": [
+          "macro_aperture"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.1 艾里斑直径",
+        "page": 17,
+        "quote": "d_Airy = 2.44 × λ × N",
+        "content": "艾里斑直径"
+      }
+    },
+    {
+      "id": "FORMULA:macro_aperture",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "macro_aperture",
+        "name": "微距有效光圈",
+        "display": "N_eff = N × (1 + m)",
+        "expression": "N*(1+m)",
+        "output_symbol": "N_eff",
+        "aliases": [
+          "有效光圈",
+          "微距有效光圈",
+          "N_eff"
+        ],
+        "keywords": [
+          "有效光圈",
+          "微距",
+          "放大倍率",
+          "f-number"
+        ],
+        "related": [
+          "magnification",
+          "airy_disk"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.2 微距有效光圈",
+        "page": 18,
+        "quote": "N_eff = N × (1 + m)",
+        "content": "微距有效光圈"
+      }
+    },
+    {
+      "id": "FORMULA:crop_focal",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "crop_focal",
+        "name": "裁切等效焦距",
+        "display": "f_eq = f × crop",
+        "expression": "f*crop",
+        "output_symbol": "f_eq",
+        "aliases": [
+          "等效焦距",
+          "裁切焦距",
+          "裁切等效焦距"
+        ],
+        "keywords": [
+          "等效焦距",
+          "裁切系数",
+          "画幅",
+          "全画幅",
+          "APS-C"
+        ],
+        "related": [
+          "crop_aperture",
+          "fov"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第6章 画幅裁切与等效",
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "page": 19,
+        "quote": "f_eq = f × crop",
+        "content": "裁切等效焦距"
+      }
+    },
+    {
+      "id": "FORMULA:crop_aperture",
+      "type": "FORMULA",
+      "properties": {
+        "formula_id": "crop_aperture",
+        "name": "裁切等效光圈",
+        "display": "N_eq = N × crop",
+        "expression": "N*crop",
+        "output_symbol": "N_eq",
+        "aliases": [
+          "等效光圈",
+          "裁切等效光圈"
+        ],
+        "keywords": [
+          "等效光圈",
+          "裁切系数",
+          "景深",
+          "画幅",
+          "f-number"
+        ],
+        "related": [
+          "crop_focal",
+          "hyperfocal"
+        ],
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第6章 画幅裁切与等效",
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "page": 19,
+        "quote": "N_eq = N × crop",
+        "content": "裁切等效光圈"
+      }
+    },
+    {
+      "id": "VAR:N:f-number",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "N",
+        "label": "光圈值",
+        "unit": "f-number",
+        "min": 0.7,
+        "max": 128.0,
+        "roles": [
+          "input",
+          "output",
+          "dependency"
+        ],
+        "formula_ids": [
+          "ev100",
+          "flash_guide",
+          "hyperfocal",
+          "dof_near",
+          "dof_far",
+          "dof_total",
+          "airy_disk",
+          "macro_aperture",
+          "crop_aperture"
+        ],
+        "aliases": [
+          "N",
+          "光圈",
+          "光圈值",
+          "f-number",
+          "所需光圈",
+          "名义光圈",
+          "物理光圈"
+        ],
+        "description": "光圈 f-number 的数值；f/8 表示 N=8",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.1 EV100 曝光值",
+        "page": 3,
+        "quote": "EV100 = log2(N² / t)",
+        "content": "N（光圈值）"
+      }
+    },
+    {
+      "id": "VAR:t:s",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "t",
+        "label": "快门时间",
+        "unit": "s",
+        "min": 1e-06,
+        "max": 3600.0,
+        "roles": [
+          "input",
+          "output"
+        ],
+        "formula_ids": [
+          "ev100",
+          "sunny16"
+        ],
+        "aliases": [
+          "t",
+          "快门",
+          "快门时间",
+          "曝光时间"
+        ],
+        "description": "单位必须为秒，毫秒需换算",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.1 EV100 曝光值",
+        "page": 3,
+        "quote": "EV100 = log2(N² / t)",
+        "content": "t（快门时间）"
+      }
+    },
+    {
+      "id": "VAR:EV100:EV",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "EV100",
+        "label": "ISO 100 曝光值",
+        "unit": "EV",
+        "min": -10.0,
+        "max": 30.0,
+        "roles": [
+          "output",
+          "input"
+        ],
+        "formula_ids": [
+          "ev100",
+          "ev_iso"
+        ],
+        "aliases": [
+          "EV100",
+          "曝光值",
+          "EV100值",
+          "基准曝光值"
+        ],
+        "description": "ISO 100 标定下的曝光值",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.1 EV100 曝光值",
+        "page": 3,
+        "quote": "EV100 = log2(N² / t)",
+        "content": "EV100（ISO 100 曝光值）"
+      }
+    },
+    {
+      "id": "VAR:ISO:ISO",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "ISO",
+        "label": "感光度",
+        "unit": "ISO",
+        "min": 25.0,
+        "max": 204800.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "ev_iso",
+          "sunny16"
+        ],
+        "aliases": [
+          "ISO",
+          "感光度"
+        ],
+        "description": "算术 ISO 数值",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.2 EV_ISO 与感光度扩展",
+        "page": 4,
+        "quote": "EV_ISO = EV100 + log2(ISO / 100)",
+        "content": "ISO（感光度）"
+      }
+    },
+    {
+      "id": "VAR:EV_ISO:EV",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "EV_ISO",
+        "label": "指定 ISO 曝光值",
+        "unit": "EV",
+        "min": -10.0,
+        "max": 45.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "ev_iso"
+        ],
+        "aliases": [
+          "EV_ISO",
+          "EVISO"
+        ],
+        "description": "指定 ISO 下的曝光值",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.2 EV_ISO 与感光度扩展",
+        "page": 4,
+        "quote": "EV_ISO = EV100 + log2(ISO / 100)",
+        "content": "EV_ISO（指定 ISO 曝光值）"
+      }
+    },
+    {
+      "id": "VAR:t1:s",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "t1",
+        "label": "原快门时间",
+        "unit": "s",
+        "min": 1e-06,
+        "max": 3600.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "equiv_exposure"
+        ],
+        "aliases": [
+          "t1",
+          "原快门",
+          "原始快门"
+        ],
+        "description": "原始曝光组合中的快门时间",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "t1（原快门时间）"
+      }
+    },
+    {
+      "id": "VAR:N1:f-number",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "N1",
+        "label": "原光圈值",
+        "unit": "f-number",
+        "min": 0.7,
+        "max": 128.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "equiv_exposure"
+        ],
+        "aliases": [
+          "N1",
+          "原光圈"
+        ],
+        "description": "原始曝光组合中的光圈值",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "N1（原光圈值）"
+      }
+    },
+    {
+      "id": "VAR:ISO1:ISO",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "ISO1",
+        "label": "原感光度",
+        "unit": "ISO",
+        "min": 25.0,
+        "max": 204800.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "equiv_exposure",
+          "gn_iso"
+        ],
+        "aliases": [
+          "ISO1",
+          "原ISO"
+        ],
+        "description": "原始曝光组合中的 ISO",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "ISO1（原感光度）"
+      }
+    },
+    {
+      "id": "VAR:N2:f-number",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "N2",
+        "label": "新光圈值",
+        "unit": "f-number",
+        "min": 0.7,
+        "max": 128.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "equiv_exposure"
+        ],
+        "aliases": [
+          "N2",
+          "新光圈"
+        ],
+        "description": "目标曝光组合中的光圈值",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "N2（新光圈值）"
+      }
+    },
+    {
+      "id": "VAR:ISO2:ISO",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "ISO2",
+        "label": "新感光度",
+        "unit": "ISO",
+        "min": 25.0,
+        "max": 204800.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "equiv_exposure",
+          "gn_iso"
+        ],
+        "aliases": [
+          "ISO2",
+          "新ISO",
+          "目标ISO"
+        ],
+        "description": "目标曝光组合中的 ISO",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "ISO2（新感光度）"
+      }
+    },
+    {
+      "id": "VAR:t2:s",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "t2",
+        "label": "新快门时间",
+        "unit": "s",
+        "min": 1e-06,
+        "max": 3600.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "equiv_exposure"
+        ],
+        "aliases": [
+          "t2",
+          "新快门"
+        ],
+        "description": "保持等效曝光所需的新快门时间",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "t2（新快门时间）"
+      }
+    },
+    {
+      "id": "VAR:GN:m",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "GN",
+        "label": "闪光指数",
+        "unit": "m",
+        "min": 1.0,
+        "max": 100.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "flash_guide"
+        ],
+        "aliases": [
+          "GN",
+          "闪光指数",
+          "指南数"
+        ],
+        "description": "通常按 ISO 100 标定，单位米",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.5 闪光指数与光圈",
+        "page": 7,
+        "quote": "N = GN / d",
+        "content": "GN（闪光指数）"
+      }
+    },
+    {
+      "id": "VAR:d:m",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "d",
+        "label": "闪光距离",
+        "unit": "m",
+        "min": 0.1,
+        "max": 50.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "flash_guide"
+        ],
+        "aliases": [
+          "d",
+          "距离",
+          "闪光距离",
+          "拍摄距离"
+        ],
+        "description": "闪光灯到被摄体的直线距离",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.5 闪光指数与光圈",
+        "page": 7,
+        "quote": "N = GN / d",
+        "content": "d（闪光距离）"
+      }
+    },
+    {
+      "id": "VAR:GN1:m",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "GN1",
+        "label": "原始闪光指数",
+        "unit": "m",
+        "min": 1.0,
+        "max": 100.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "gn_iso"
+        ],
+        "aliases": [
+          "GN1",
+          "原GN",
+          "原始闪光指数",
+          "GN"
+        ],
+        "description": "ISO1 下标定的闪光指数",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.6 闪光指数的 ISO 换算",
+        "page": 8,
+        "quote": "GN2 = GN1 × sqrt(ISO2 / ISO1)",
+        "content": "GN1（原始闪光指数）"
+      }
+    },
+    {
+      "id": "VAR:GN2:m",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "GN2",
+        "label": "目标闪光指数",
+        "unit": "m",
+        "min": 1.0,
+        "max": 300.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "gn_iso"
+        ],
+        "aliases": [
+          "GN2",
+          "新GN"
+        ],
+        "description": "目标 ISO 下的闪光指数",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.6 闪光指数的 ISO 换算",
+        "page": 8,
+        "quote": "GN2 = GN1 × sqrt(ISO2 / ISO1)",
+        "content": "GN2（目标闪光指数）"
+      }
+    },
+    {
+      "id": "VAR:f:mm",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "f",
+        "label": "焦距",
+        "unit": "mm",
+        "min": 5.0,
+        "max": 2000.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "hyperfocal",
+          "dof_near",
+          "dof_far",
+          "dof_total",
+          "magnification",
+          "fov",
+          "crop_focal"
+        ],
+        "aliases": [
+          "f",
+          "焦距",
+          "镜头焦距",
+          "物理焦距"
+        ],
+        "description": "与 c、H 统一使用毫米",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.1 超焦距",
+        "page": 9,
+        "quote": "H = f² / (N × c) + f",
+        "content": "f（焦距）"
+      }
+    },
+    {
+      "id": "VAR:c:mm",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "c",
+        "label": "容许弥散圆",
+        "unit": "mm",
+        "min": 0.005,
+        "max": 0.1,
+        "roles": [
+          "input",
+          "dependency"
+        ],
+        "formula_ids": [
+          "hyperfocal",
+          "dof_near",
+          "dof_far",
+          "dof_total"
+        ],
+        "aliases": [
+          "c",
+          "CoC",
+          "容许弥散圆",
+          "弥散圆直径"
+        ],
+        "description": "必须由使用者给定，不提供默认值",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.1 超焦距",
+        "page": 9,
+        "quote": "H = f² / (N × c) + f",
+        "content": "c（容许弥散圆）"
+      }
+    },
+    {
+      "id": "VAR:H:mm",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "H",
+        "label": "超焦距",
+        "unit": "mm",
+        "min": 0.1,
+        "max": 1000000000.0,
+        "roles": [
+          "output",
+          "derived"
+        ],
+        "formula_ids": [
+          "hyperfocal",
+          "dof_near",
+          "dof_far",
+          "dof_total"
+        ],
+        "aliases": [
+          "H",
+          "超焦距"
+        ],
+        "description": "对焦在无穷远时景深远界所在的焦点距离",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.1 超焦距",
+        "page": 9,
+        "quote": "H = f² / (N × c) + f",
+        "content": "H（超焦距）"
+      }
+    },
+    {
+      "id": "VAR:s:mm",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "s",
+        "label": "对焦距离",
+        "unit": "mm",
+        "min": 5.1,
+        "max": 100000.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "dof_near",
+          "dof_far",
+          "dof_total",
+          "magnification"
+        ],
+        "aliases": [
+          "s",
+          "对焦距离",
+          "物距",
+          "拍摄距离"
+        ],
+        "description": "从镜头主平面起算",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.2 景深近界",
+        "page": 10,
+        "quote": "Dn = s × (H − f) / (H + s − 2f)",
+        "content": "s（对焦距离）"
+      }
+    },
+    {
+      "id": "VAR:Dn:mm",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "Dn",
+        "label": "景深近界",
+        "unit": "mm",
+        "min": 0.1,
+        "max": 1000000000.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "dof_near"
+        ],
+        "aliases": [
+          "Dn",
+          "景深近界",
+          "近界"
+        ],
+        "description": "通常小于对焦距离",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.2 景深近界",
+        "page": 10,
+        "quote": "Dn = s × (H − f) / (H + s − 2f)",
+        "content": "Dn（景深近界）"
+      }
+    },
+    {
+      "id": "VAR:Df:mm",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "Df",
+        "label": "景深远界",
+        "unit": "mm",
+        "min": 0.1,
+        "max": 1000000000.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "dof_far"
+        ],
+        "aliases": [
+          "Df",
+          "景深远界",
+          "远界"
+        ],
+        "description": "s<H 时为有限值",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.3 景深远界",
+        "page": 11,
+        "quote": "Df = s × (H − f) / (H − s)",
+        "content": "Df（景深远界）"
+      }
+    },
+    {
+      "id": "VAR:DOF:mm",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "DOF",
+        "label": "景深总深",
+        "unit": "mm",
+        "min": 0.1,
+        "max": 1000000000.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "dof_total"
+        ],
+        "aliases": [
+          "DOF",
+          "景深总深",
+          "总景深"
+        ],
+        "description": "远界减近界",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.4 景深总深",
+        "page": 12,
+        "quote": "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))",
+        "content": "DOF（景深总深）"
+      }
+    },
+    {
+      "id": "VAR:m:dimensionless",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "m",
+        "label": "放大倍率",
+        "unit": "dimensionless",
+        "min": 0.0,
+        "max": 20.0,
+        "roles": [
+          "output",
+          "input"
+        ],
+        "formula_ids": [
+          "magnification",
+          "macro_aperture"
+        ],
+        "aliases": [
+          "m",
+          "放大倍率"
+        ],
+        "description": "1:1 对应 m=1",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 几何光学补充",
+        "section": "3.5 横向放大倍率",
+        "page": 13,
+        "quote": "m = f / (s − f)",
+        "content": "m（放大倍率）"
+      }
+    },
+    {
+      "id": "VAR:W:mm",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "W",
+        "label": "传感器宽度",
+        "unit": "mm",
+        "min": 1.0,
+        "max": 100.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "fov"
+        ],
+        "aliases": [
+          "W",
+          "传感器宽度",
+          "画幅宽度",
+          "宽度"
+        ],
+        "description": "水平方向有效宽度",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 几何光学补充",
+        "section": "3.6 水平视场角",
+        "page": 14,
+        "quote": "FOV = 2 × atan(W / (2f))",
+        "content": "W（传感器宽度）"
+      }
+    },
+    {
+      "id": "VAR:FOV:rad",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "FOV",
+        "label": "水平视场角",
+        "unit": "rad",
+        "min": 0.01,
+        "max": 3.13,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "fov"
+        ],
+        "aliases": [
+          "FOV",
+          "视场角"
+        ],
+        "description": "弧度；乘 180/π 可转为度",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 几何光学补充",
+        "section": "3.6 水平视场角",
+        "page": 14,
+        "quote": "FOV = 2 × atan(W / (2f))",
+        "content": "FOV（水平视场角）"
+      }
+    },
+    {
+      "id": "VAR:factor:dimensionless",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "factor",
+        "label": "透光衰减倍率",
+        "unit": "dimensionless",
+        "min": 2.0,
+        "max": 1000000.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "nd_filter"
+        ],
+        "aliases": [
+          "factor",
+          "倍率",
+          "衰减倍率",
+          "ND倍率"
+        ],
+        "description": "2 表示 1 档，8 表示 3 档",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.1 ND 滤镜档位",
+        "page": 15,
+        "quote": "stops = log2(factor)",
+        "content": "factor（透光衰减倍率）"
+      }
+    },
+    {
+      "id": "VAR:stops:EV",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "stops",
+        "label": "曝光档位",
+        "unit": "EV",
+        "min": 1.0,
+        "max": 20.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "nd_filter"
+        ],
+        "aliases": [
+          "stops",
+          "档位",
+          "ND档位"
+        ],
+        "description": "可理解为需要补偿的曝光档数",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.1 ND 滤镜档位",
+        "page": 15,
+        "quote": "stops = log2(factor)",
+        "content": "stops（曝光档位）"
+      }
+    },
+    {
+      "id": "VAR:t_base:s",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "t_base",
+        "label": "原快门时间",
+        "unit": "s",
+        "min": 1e-06,
+        "max": 3600.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "exposure_compensation"
+        ],
+        "aliases": [
+          "t_base",
+          "原快门",
+          "原始快门"
+        ],
+        "description": "补偿前快门",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.2 曝光补偿后的快门",
+        "page": 16,
+        "quote": "t_new = t_base × 2^(+EC)",
+        "content": "t_base（原快门时间）"
+      }
+    },
+    {
+      "id": "VAR:EC:EV",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "EC",
+        "label": "曝光补偿",
+        "unit": "EV",
+        "min": -5.0,
+        "max": 5.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "exposure_compensation"
+        ],
+        "aliases": [
+          "EC",
+          "曝光补偿",
+          "补偿"
+        ],
+        "description": "正数表示增加曝光",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.2 曝光补偿后的快门",
+        "page": 16,
+        "quote": "t_new = t_base × 2^(+EC)",
+        "content": "EC（曝光补偿）"
+      }
+    },
+    {
+      "id": "VAR:t_new:s",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "t_new",
+        "label": "新快门时间",
+        "unit": "s",
+        "min": 1e-06,
+        "max": 3600.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "exposure_compensation"
+        ],
+        "aliases": [
+          "t_new",
+          "新快门"
+        ],
+        "description": "保持光圈与 ISO 不变",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.2 曝光补偿后的快门",
+        "page": 16,
+        "quote": "t_new = t_base × 2^(+EC)",
+        "content": "t_new（新快门时间）"
+      }
+    },
+    {
+      "id": "VAR:lambda_um:um",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "lambda_um",
+        "label": "波长",
+        "unit": "um",
+        "min": 0.2,
+        "max": 2.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "airy_disk"
+        ],
+        "aliases": [
+          "lambda_um",
+          "波长",
+          "λ",
+          "lambda"
+        ],
+        "description": "单位微米；550 nm 应换算为 0.55 μm",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.1 艾里斑直径",
+        "page": 17,
+        "quote": "d_Airy = 2.44 × λ × N",
+        "content": "lambda_um（波长）"
+      }
+    },
+    {
+      "id": "VAR:d_Airy:um",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "d_Airy",
+        "label": "艾里斑直径",
+        "unit": "um",
+        "min": 0.1,
+        "max": 1000.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "airy_disk"
+        ],
+        "aliases": [
+          "d_Airy",
+          "艾里斑直径"
+        ],
+        "description": "第一暗环直径",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.1 艾里斑直径",
+        "page": 17,
+        "quote": "d_Airy = 2.44 × λ × N",
+        "content": "d_Airy（艾里斑直径）"
+      }
+    },
+    {
+      "id": "VAR:N_eff:f-number",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "N_eff",
+        "label": "有效光圈",
+        "unit": "f-number",
+        "min": 0.7,
+        "max": 512.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "macro_aperture"
+        ],
+        "aliases": [
+          "N_eff",
+          "有效光圈"
+        ],
+        "description": "用于曝光与衍射估算",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.2 微距有效光圈",
+        "page": 18,
+        "quote": "N_eff = N × (1 + m)",
+        "content": "N_eff（有效光圈）"
+      }
+    },
+    {
+      "id": "VAR:crop:dimensionless",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "crop",
+        "label": "裁切系数",
+        "unit": "dimensionless",
+        "min": 1.0,
+        "max": 2.0,
+        "roles": [
+          "input"
+        ],
+        "formula_ids": [
+          "crop_focal",
+          "crop_aperture"
+        ],
+        "aliases": [
+          "crop",
+          "裁切系数",
+          "画幅系数"
+        ],
+        "description": "相对 35 mm 全画幅的对角线比例",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第6章 画幅裁切与等效",
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "page": 19,
+        "quote": "f_eq = f × crop",
+        "content": "crop（裁切系数）"
+      }
+    },
+    {
+      "id": "VAR:f_eq:mm",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "f_eq",
+        "label": "等效焦距",
+        "unit": "mm",
+        "min": 5.0,
+        "max": 4000.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "crop_focal"
+        ],
+        "aliases": [
+          "f_eq",
+          "等效焦距"
+        ],
+        "description": "相同对角线视场角",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第6章 画幅裁切与等效",
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "page": 19,
+        "quote": "f_eq = f × crop",
+        "content": "f_eq（等效焦距）"
+      }
+    },
+    {
+      "id": "VAR:N_eq:f-number",
+      "type": "VARIABLE",
+      "properties": {
+        "symbol": "N_eq",
+        "label": "等效光圈",
+        "unit": "f-number",
+        "min": 0.7,
+        "max": 256.0,
+        "roles": [
+          "output"
+        ],
+        "formula_ids": [
+          "crop_aperture"
+        ],
+        "aliases": [
+          "N_eq",
+          "等效光圈"
+        ],
+        "description": "仅表示等效景深，不表示实际光圈改变",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第6章 画幅裁切与等效",
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "page": 19,
+        "quote": "N_eq = N × crop",
+        "content": "N_eq（等效光圈）"
+      }
+    },
+    {
+      "id": "COND:std_iso100",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "std_iso100",
+        "text": "以 ISO 100 为标定基准",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.1 EV100 曝光值",
+        "page": 3,
+        "quote": "EV100 = log2(N² / t)",
+        "content": "以 ISO 100 为标定基准"
+      }
+    },
+    {
+      "id": "COND:reflective_metering",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "reflective_metering",
+        "text": "反射式测光或场景亮度已知",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.1 EV100 曝光值",
+        "page": 3,
+        "quote": "EV100 = log2(N² / t)",
+        "content": "反射式测光或场景亮度已知"
+      }
+    },
+    {
+      "id": "COND:no_nd",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "no_nd",
+        "text": "未使用 ND 等减光滤镜",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.1 EV100 曝光值",
+        "page": 3,
+        "quote": "EV100 = log2(N² / t)",
+        "content": "未使用 ND 等减光滤镜"
+      }
+    },
+    {
+      "id": "COND:no_comp",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "no_comp",
+        "text": "未使用曝光补偿",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.1 EV100 曝光值",
+        "page": 3,
+        "quote": "EV100 = log2(N² / t)",
+        "content": "未使用曝光补偿"
+      }
+    },
+    {
+      "id": "COND:iso_arithmetic",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "iso_arithmetic",
+        "text": "ISO 使用算术标度而不是对数标度",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.2 EV_ISO 与感光度扩展",
+        "page": 4,
+        "quote": "EV_ISO = EV100 + log2(ISO / 100)",
+        "content": "ISO 使用算术标度而不是对数标度"
+      }
+    },
+    {
+      "id": "COND:iso_base100",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "iso_base100",
+        "text": "以 ISO 100 为基准",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.2 EV_ISO 与感光度扩展",
+        "page": 4,
+        "quote": "EV_ISO = EV100 + log2(ISO / 100)",
+        "content": "以 ISO 100 为基准"
+      }
+    },
+    {
+      "id": "COND:same_light",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "same_light",
+        "text": "同一场景亮度",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "同一场景亮度"
+      }
+    },
+    {
+      "id": "COND:same_lens",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "same_lens",
+        "text": "相同镜头与透光率",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "相同镜头与透光率"
+      }
+    },
+    {
+      "id": "COND:no_reciprocity",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "no_reciprocity",
+        "text": "忽略倒易律失效",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "忽略倒易律失效"
+      }
+    },
+    {
+      "id": "COND:no_filter",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "no_filter",
+        "text": "无滤镜且闪光比例不变",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "page": 5,
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "无滤镜且闪光比例不变"
+      }
+    },
+    {
+      "id": "COND:sunny_frontlit",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "sunny_frontlit",
+        "text": "中纬度晴天且主体正面受光",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.4 阳光十六法则",
+        "page": 6,
+        "quote": "t = 1 / ISO",
+        "content": "中纬度晴天且主体正面受光"
+      }
+    },
+    {
+      "id": "COND:sunny_f16",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "sunny_f16",
+        "text": "光圈设定为 f/16",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.4 阳光十六法则",
+        "page": 6,
+        "quote": "t = 1 / ISO",
+        "content": "光圈设定为 f/16"
+      }
+    },
+    {
+      "id": "COND:no_special_reflection",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "no_special_reflection",
+        "text": "无雪地、沙滩等异常高反射环境",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.4 阳光十六法则",
+        "page": 6,
+        "quote": "t = 1 / ISO",
+        "content": "无雪地、沙滩等异常高反射环境"
+      }
+    },
+    {
+      "id": "COND:sunny_time_window",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "sunny_time_window",
+        "text": "日出后约两小时至日落前约两小时",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 曝光基础",
+        "section": "2.4 阳光十六法则",
+        "page": 6,
+        "quote": "t = 1 / ISO",
+        "content": "日出后约两小时至日落前约两小时"
+      }
+    },
+    {
+      "id": "COND:direct_flash",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "direct_flash",
+        "text": "闪光灯直打且无跳闪",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.5 闪光指数与光圈",
+        "page": 7,
+        "quote": "N = GN / d",
+        "content": "闪光灯直打且无跳闪"
+      }
+    },
+    {
+      "id": "COND:flash_full_power",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "flash_full_power",
+        "text": "闪光灯全功率输出",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.5 闪光指数与光圈",
+        "page": 7,
+        "quote": "N = GN / d",
+        "content": "闪光灯全功率输出"
+      }
+    },
+    {
+      "id": "COND:fixed_zoom",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "fixed_zoom",
+        "text": "变焦与覆盖角同 GN 标定一致",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.5 闪光指数与光圈",
+        "page": 7,
+        "quote": "N = GN / d",
+        "content": "变焦与覆盖角同 GN 标定一致"
+      }
+    },
+    {
+      "id": "COND:no_modifier",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "no_modifier",
+        "text": "无柔光罩、滤色片等附件",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.5 闪光指数与光圈",
+        "page": 7,
+        "quote": "N = GN / d",
+        "content": "无柔光罩、滤色片等附件"
+      }
+    },
+    {
+      "id": "COND:flash_iso_ref",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "flash_iso_ref",
+        "text": "GN 与拍摄 ISO 匹配",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.5 闪光指数与光圈",
+        "page": 7,
+        "quote": "N = GN / d",
+        "content": "GN 与拍摄 ISO 匹配"
+      }
+    },
+    {
+      "id": "COND:ambient_ignored",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "ambient_ignored",
+        "text": "环境光可忽略",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.5 闪光指数与光圈",
+        "page": 7,
+        "quote": "N = GN / d",
+        "content": "环境光可忽略"
+      }
+    },
+    {
+      "id": "COND:same_flash",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "same_flash",
+        "text": "同一闪光灯与同一输出功率",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.6 闪光指数的 ISO 换算",
+        "page": 8,
+        "quote": "GN2 = GN1 × sqrt(ISO2 / ISO1)",
+        "content": "同一闪光灯与同一输出功率"
+      }
+    },
+    {
+      "id": "COND:flash_iso_range",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "flash_iso_range",
+        "text": "两个 ISO 均在闪光灯支持范围内",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第2章 闪光曝光",
+        "section": "2.6 闪光指数的 ISO 换算",
+        "page": 8,
+        "quote": "GN2 = GN1 × sqrt(ISO2 / ISO1)",
+        "content": "两个 ISO 均在闪光灯支持范围内"
+      }
+    },
+    {
+      "id": "COND:thin_lens",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "thin_lens",
+        "text": "近轴薄透镜近似",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.1 超焦距",
+        "page": 9,
+        "quote": "H = f² / (N × c) + f",
+        "content": "近轴薄透镜近似"
+      }
+    },
+    {
+      "id": "COND:coc_given",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "coc_given",
+        "text": "CoC 由使用者显式给定",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.1 超焦距",
+        "page": 9,
+        "quote": "H = f² / (N × c) + f",
+        "content": "CoC 由使用者显式给定"
+      }
+    },
+    {
+      "id": "COND:no_diffraction",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "no_diffraction",
+        "text": "忽略衍射与镜头不对称",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.1 超焦距",
+        "page": 9,
+        "quote": "H = f² / (N × c) + f",
+        "content": "忽略衍射与镜头不对称"
+      }
+    },
+    {
+      "id": "COND:s_less_H",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "s_less_H",
+        "text": "对焦距离 s 小于超焦距 H",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.2 景深近界",
+        "page": 10,
+        "quote": "Dn = s × (H − f) / (H + s − 2f)",
+        "content": "对焦距离 s 小于超焦距 H"
+      }
+    },
+    {
+      "id": "COND:s_greater_f",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "s_greater_f",
+        "text": "对焦距离 s 大于焦距 f",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.2 景深近界",
+        "page": 10,
+        "quote": "Dn = s × (H − f) / (H + s − 2f)",
+        "content": "对焦距离 s 大于焦距 f"
+      }
+    },
+    {
+      "id": "COND:finite_far",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "finite_far",
+        "text": "远界为有限值；s=H 时远界趋于无穷",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.3 景深远界",
+        "page": 11,
+        "quote": "Df = s × (H − f) / (H − s)",
+        "content": "远界为有限值；s=H 时远界趋于无穷"
+      }
+    },
+    {
+      "id": "COND:no_breathing",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "no_breathing",
+        "text": "忽略镜头呼吸与主平面间距",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 几何光学补充",
+        "section": "3.5 横向放大倍率",
+        "page": 13,
+        "quote": "m = f / (s − f)",
+        "content": "忽略镜头呼吸与主平面间距"
+      }
+    },
+    {
+      "id": "COND:rectilinear",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "rectilinear",
+        "text": "直线投影镜头，非鱼眼",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 几何光学补充",
+        "section": "3.6 水平视场角",
+        "page": 14,
+        "quote": "FOV = 2 × atan(W / (2f))",
+        "content": "直线投影镜头，非鱼眼"
+      }
+    },
+    {
+      "id": "COND:same_units",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "same_units",
+        "text": "W 与 f 使用相同长度单位",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 几何光学补充",
+        "section": "3.6 水平视场角",
+        "page": 14,
+        "quote": "FOV = 2 × atan(W / (2f))",
+        "content": "W 与 f 使用相同长度单位"
+      }
+    },
+    {
+      "id": "COND:no_distortion",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "no_distortion",
+        "text": "忽略畸变",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第3章 几何光学补充",
+        "section": "3.6 水平视场角",
+        "page": 14,
+        "quote": "FOV = 2 × atan(W / (2f))",
+        "content": "忽略畸变"
+      }
+    },
+    {
+      "id": "COND:nd_uniform",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "nd_uniform",
+        "text": "ND 滤镜均匀且垂直入射",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.1 ND 滤镜档位",
+        "page": 15,
+        "quote": "stops = log2(factor)",
+        "content": "ND 滤镜均匀且垂直入射"
+      }
+    },
+    {
+      "id": "COND:factor_ge_2",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "factor_ge_2",
+        "text": "倍率 factor 不小于 2",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.1 ND 滤镜档位",
+        "page": 15,
+        "quote": "stops = log2(factor)",
+        "content": "倍率 factor 不小于 2"
+      }
+    },
+    {
+      "id": "COND:factor_is_ratio",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "factor_is_ratio",
+        "text": "factor 是透光率倒数，不是密度值",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.1 ND 滤镜档位",
+        "page": 15,
+        "quote": "stops = log2(factor)",
+        "content": "factor 是透光率倒数，不是密度值"
+      }
+    },
+    {
+      "id": "COND:aperture_iso_fixed",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "aperture_iso_fixed",
+        "text": "光圈与 ISO 保持不变",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.2 曝光补偿后的快门",
+        "page": 16,
+        "quote": "t_new = t_base × 2^(+EC)",
+        "content": "光圈与 ISO 保持不变"
+      }
+    },
+    {
+      "id": "COND:no_flash_mix",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "no_flash_mix",
+        "text": "没有闪光比例变化",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.2 曝光补偿后的快门",
+        "page": 16,
+        "quote": "t_new = t_base × 2^(+EC)",
+        "content": "没有闪光比例变化"
+      }
+    },
+    {
+      "id": "COND:circular_aperture",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "circular_aperture",
+        "text": "圆形光孔",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.1 艾里斑直径",
+        "page": 17,
+        "quote": "d_Airy = 2.44 × λ × N",
+        "content": "圆形光孔"
+      }
+    },
+    {
+      "id": "COND:aberration_free",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "aberration_free",
+        "text": "无显著像差",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.1 艾里斑直径",
+        "page": 17,
+        "quote": "d_Airy = 2.44 × λ × N",
+        "content": "无显著像差"
+      }
+    },
+    {
+      "id": "COND:far_field",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "far_field",
+        "text": "远场衍射近似",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.1 艾里斑直径",
+        "page": 17,
+        "quote": "d_Airy = 2.44 × λ × N",
+        "content": "远场衍射近似"
+      }
+    },
+    {
+      "id": "COND:lambda_unit",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "lambda_unit",
+        "text": "波长使用 μm，结果同为 μm",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.1 艾里斑直径",
+        "page": 17,
+        "quote": "d_Airy = 2.44 × λ × N",
+        "content": "波长使用 μm，结果同为 μm"
+      }
+    },
+    {
+      "id": "COND:m_nonnegative",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "m_nonnegative",
+        "text": "放大倍率 m 不小于 0",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.2 微距有效光圈",
+        "page": 18,
+        "quote": "N_eff = N × (1 + m)",
+        "content": "放大倍率 m 不小于 0"
+      }
+    },
+    {
+      "id": "COND:ignore_pupil",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "ignore_pupil",
+        "text": "忽略瞳孔放大率差异与镜头不对称",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第5章 衍射与微距",
+        "section": "5.2 微距有效光圈",
+        "page": 18,
+        "quote": "N_eff = N × (1 + m)",
+        "content": "忽略瞳孔放大率差异与镜头不对称"
+      }
+    },
+    {
+      "id": "COND:crop_diagonal",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "crop_diagonal",
+        "text": "裁切系数按传感器对角线计算",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第6章 画幅裁切与等效",
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "page": 19,
+        "quote": "f_eq = f × crop",
+        "content": "裁切系数按传感器对角线计算"
+      }
+    },
+    {
+      "id": "COND:same_diagonal_fov",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "same_diagonal_fov",
+        "text": "保持相同对角线视场角",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第6章 画幅裁切与等效",
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "page": 19,
+        "quote": "f_eq = f × crop",
+        "content": "保持相同对角线视场角"
+      }
+    },
+    {
+      "id": "COND:same_framing_coc",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "same_framing_coc",
+        "text": "相同取景范围、输出尺寸与 CoC 判据",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第6章 画幅裁切与等效",
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "page": 19,
+        "quote": "N_eq = N × crop",
+        "content": "相同取景范围、输出尺寸与 CoC 判据"
+      }
+    },
+    {
+      "id": "COND:equivalent_not_actual",
+      "type": "CONDITION",
+      "properties": {
+        "condition_id": "equivalent_not_actual",
+        "text": "等效光圈不表示物理光圈或单位面积曝光改变",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "chapter": "第6章 画幅裁切与等效",
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "page": 19,
+        "quote": "N_eq = N × crop",
+        "content": "等效光圈不表示物理光圈或单位面积曝光改变"
+      }
+    },
+    {
+      "id": "SOURCE:P03",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 3,
+        "chapter": "第2章 曝光基础",
+        "section": "2.1 EV100 曝光值",
+        "quote": "EV100 = log2(N² / t)",
+        "content": "手册第3页 · 2.1 EV100 曝光值"
+      }
+    },
+    {
+      "id": "SOURCE:P04",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 4,
+        "chapter": "第2章 曝光基础",
+        "section": "2.2 EV_ISO 与感光度扩展",
+        "quote": "EV_ISO = EV100 + log2(ISO / 100)",
+        "content": "手册第4页 · 2.2 EV_ISO 与感光度扩展"
+      }
+    },
+    {
+      "id": "SOURCE:P05",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 5,
+        "chapter": "第2章 曝光基础",
+        "section": "2.3 等效曝光时间",
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "content": "手册第5页 · 2.3 等效曝光时间"
+      }
+    },
+    {
+      "id": "SOURCE:P06",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 6,
+        "chapter": "第2章 曝光基础",
+        "section": "2.4 阳光十六法则",
+        "quote": "t = 1 / ISO",
+        "content": "手册第6页 · 2.4 阳光十六法则"
+      }
+    },
+    {
+      "id": "SOURCE:P07",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 7,
+        "chapter": "第2章 闪光曝光",
+        "section": "2.5 闪光指数与光圈",
+        "quote": "N = GN / d",
+        "content": "手册第7页 · 2.5 闪光指数与光圈"
+      }
+    },
+    {
+      "id": "SOURCE:P08",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 8,
+        "chapter": "第2章 闪光曝光",
+        "section": "2.6 闪光指数的 ISO 换算",
+        "quote": "GN2 = GN1 × sqrt(ISO2 / ISO1)",
+        "content": "手册第8页 · 2.6 闪光指数的 ISO 换算"
+      }
+    },
+    {
+      "id": "SOURCE:P09",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 9,
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.1 超焦距",
+        "quote": "H = f² / (N × c) + f",
+        "content": "手册第9页 · 3.1 超焦距"
+      }
+    },
+    {
+      "id": "SOURCE:P10",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 10,
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.2 景深近界",
+        "quote": "Dn = s × (H − f) / (H + s − 2f)",
+        "content": "手册第10页 · 3.2 景深近界"
+      }
+    },
+    {
+      "id": "SOURCE:P11",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 11,
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.3 景深远界",
+        "quote": "Df = s × (H − f) / (H − s)",
+        "content": "手册第11页 · 3.3 景深远界"
+      }
+    },
+    {
+      "id": "SOURCE:P12",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 12,
+        "chapter": "第3章 超焦距与景深",
+        "section": "3.4 景深总深",
+        "quote": "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))",
+        "content": "手册第12页 · 3.4 景深总深"
+      }
+    },
+    {
+      "id": "SOURCE:P13",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 13,
+        "chapter": "第3章 几何光学补充",
+        "section": "3.5 横向放大倍率",
+        "quote": "m = f / (s − f)",
+        "content": "手册第13页 · 3.5 横向放大倍率"
+      }
+    },
+    {
+      "id": "SOURCE:P14",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 14,
+        "chapter": "第3章 几何光学补充",
+        "section": "3.6 水平视场角",
+        "quote": "FOV = 2 × atan(W / (2f))",
+        "content": "手册第14页 · 3.6 水平视场角"
+      }
+    },
+    {
+      "id": "SOURCE:P15",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 15,
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.1 ND 滤镜档位",
+        "quote": "stops = log2(factor)",
+        "content": "手册第15页 · 4.1 ND 滤镜档位"
+      }
+    },
+    {
+      "id": "SOURCE:P16",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 16,
+        "chapter": "第4章 滤镜与曝光补偿",
+        "section": "4.2 曝光补偿后的快门",
+        "quote": "t_new = t_base × 2^(+EC)",
+        "content": "手册第16页 · 4.2 曝光补偿后的快门"
+      }
+    },
+    {
+      "id": "SOURCE:P17",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 17,
+        "chapter": "第5章 衍射与微距",
+        "section": "5.1 艾里斑直径",
+        "quote": "d_Airy = 2.44 × λ × N",
+        "content": "手册第17页 · 5.1 艾里斑直径"
+      }
+    },
+    {
+      "id": "SOURCE:P18",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 18,
+        "chapter": "第5章 衍射与微距",
+        "section": "5.2 微距有效光圈",
+        "quote": "N_eff = N × (1 + m)",
+        "content": "手册第18页 · 5.2 微距有效光圈"
+      }
+    },
+    {
+      "id": "SOURCE:P19",
+      "type": "SOURCE",
+      "properties": {
+        "source": "data/raw/library/摄影曝光与景深计算手册.md",
+        "document": "摄影曝光与景深计算手册.md",
+        "page": 19,
+        "chapter": "第6章 画幅裁切与等效",
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "quote": "f_eq = f × crop",
+        "content": "手册第19页 · 6.1 裁切画幅下的等效焦距与等效光圈"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "f5d0d3fb-29cf-54b2-bb80-e7aa3b09ddd3",
+      "familyId": "f5d0d3fb-29cf-54b2-bb80-e7aa3b09ddd3",
+      "source_id": "FORMULA:ev100",
+      "target_id": "SOURCE:P03",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "ev100",
+        "page": 3,
+        "section": "2.1 EV100 曝光值",
+        "quote": "EV100 = log2(N² / t)",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "391d1071-4ab8-574b-8239-a65d7835c0bd",
+      "familyId": "391d1071-4ab8-574b-8239-a65d7835c0bd",
+      "source_id": "FORMULA:ev100",
+      "target_id": "VAR:N:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "ev100",
+        "symbol": "N",
+        "role": "input",
+        "page": 3,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "95255d69-cbc4-589e-b6ec-4b30a9f03847",
+      "familyId": "95255d69-cbc4-589e-b6ec-4b30a9f03847",
+      "source_id": "VAR:N:f-number",
+      "target_id": "UNIT:f-number",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "N",
+        "unit": "f-number",
+        "page": 3
+      }
+    },
+    {
+      "id": "e6826a9b-7dc1-518e-ae39-8d17bc9bcae5",
+      "familyId": "e6826a9b-7dc1-518e-ae39-8d17bc9bcae5",
+      "source_id": "FORMULA:ev100",
+      "target_id": "VAR:t:s",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "ev100",
+        "symbol": "t",
+        "role": "input",
+        "page": 3,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "7bbe31dd-7090-544d-89e6-53d9f96f969f",
+      "familyId": "7bbe31dd-7090-544d-89e6-53d9f96f969f",
+      "source_id": "VAR:t:s",
+      "target_id": "UNIT:s",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "t",
+        "unit": "s",
+        "page": 3
+      }
+    },
+    {
+      "id": "7de7a90a-a398-590d-9094-11099a37629f",
+      "familyId": "7de7a90a-a398-590d-9094-11099a37629f",
+      "source_id": "FORMULA:ev100",
+      "target_id": "VAR:EV100:EV",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "ev100",
+        "symbol": "EV100",
+        "role": "output",
+        "page": 3,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "7438491e-b4f5-5676-a281-be2e66119119",
+      "familyId": "7438491e-b4f5-5676-a281-be2e66119119",
+      "source_id": "VAR:EV100:EV",
+      "target_id": "UNIT:EV",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "EV100",
+        "unit": "EV",
+        "page": 3
+      }
+    },
+    {
+      "id": "f7e84c96-c614-5f80-92b3-440fde8fd84e",
+      "familyId": "f7e84c96-c614-5f80-92b3-440fde8fd84e",
+      "source_id": "FORMULA:ev100",
+      "target_id": "UNIT:EV",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "ev100",
+        "kind": "output_unit",
+        "unit": "EV",
+        "page": 3
+      }
+    },
+    {
+      "id": "c41b2e86-3961-5bdf-aeeb-0b06281e3391",
+      "familyId": "c41b2e86-3961-5bdf-aeeb-0b06281e3391",
+      "source_id": "FORMULA:ev100",
+      "target_id": "COND:std_iso100",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "ev100",
+        "condition_id": "std_iso100",
+        "text": "以 ISO 100 为标定基准",
+        "page": 3,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "8370cb69-142f-5ef3-b30f-3b93c16308c3",
+      "familyId": "8370cb69-142f-5ef3-b30f-3b93c16308c3",
+      "source_id": "FORMULA:ev100",
+      "target_id": "COND:reflective_metering",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "ev100",
+        "condition_id": "reflective_metering",
+        "text": "反射式测光或场景亮度已知",
+        "page": 3,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "351ca505-3651-51d2-8d91-681d0b086082",
+      "familyId": "351ca505-3651-51d2-8d91-681d0b086082",
+      "source_id": "FORMULA:ev100",
+      "target_id": "COND:no_nd",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "ev100",
+        "condition_id": "no_nd",
+        "text": "未使用 ND 等减光滤镜",
+        "page": 3,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "d07b530b-f48a-51f4-a4da-e3a856e53440",
+      "familyId": "d07b530b-f48a-51f4-a4da-e3a856e53440",
+      "source_id": "FORMULA:ev100",
+      "target_id": "COND:no_comp",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "ev100",
+        "condition_id": "no_comp",
+        "text": "未使用曝光补偿",
+        "page": 3,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "f1f90b92-86b7-5487-8e1f-98e4f4836e0f",
+      "familyId": "f1f90b92-86b7-5487-8e1f-98e4f4836e0f",
+      "source_id": "FORMULA:ev_iso",
+      "target_id": "SOURCE:P04",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "ev_iso",
+        "page": 4,
+        "section": "2.2 EV_ISO 与感光度扩展",
+        "quote": "EV_ISO = EV100 + log2(ISO / 100)",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "0968aad5-64fb-5a0e-9dbc-97f30d6f380a",
+      "familyId": "0968aad5-64fb-5a0e-9dbc-97f30d6f380a",
+      "source_id": "FORMULA:ev_iso",
+      "target_id": "VAR:EV100:EV",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "ev_iso",
+        "symbol": "EV100",
+        "role": "input",
+        "page": 4,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "67483038-28f6-50d4-9524-20dfb07d11ac",
+      "familyId": "67483038-28f6-50d4-9524-20dfb07d11ac",
+      "source_id": "FORMULA:ev_iso",
+      "target_id": "VAR:ISO:ISO",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "ev_iso",
+        "symbol": "ISO",
+        "role": "input",
+        "page": 4,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "832d7efc-5317-56fd-b948-2aaff4c6b58a",
+      "familyId": "832d7efc-5317-56fd-b948-2aaff4c6b58a",
+      "source_id": "VAR:ISO:ISO",
+      "target_id": "UNIT:ISO",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "ISO",
+        "unit": "ISO",
+        "page": 4
+      }
+    },
+    {
+      "id": "7e578dbc-6982-5ec8-91ff-0b0c2ff3ab67",
+      "familyId": "7e578dbc-6982-5ec8-91ff-0b0c2ff3ab67",
+      "source_id": "FORMULA:ev_iso",
+      "target_id": "VAR:EV_ISO:EV",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "ev_iso",
+        "symbol": "EV_ISO",
+        "role": "output",
+        "page": 4,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "14c6f6a4-8268-5087-8ab6-ea0e4bc682d5",
+      "familyId": "14c6f6a4-8268-5087-8ab6-ea0e4bc682d5",
+      "source_id": "VAR:EV_ISO:EV",
+      "target_id": "UNIT:EV",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "EV_ISO",
+        "unit": "EV",
+        "page": 4
+      }
+    },
+    {
+      "id": "93b82eb0-8649-5441-9fea-4267b7fec1c3",
+      "familyId": "93b82eb0-8649-5441-9fea-4267b7fec1c3",
+      "source_id": "FORMULA:ev_iso",
+      "target_id": "UNIT:EV",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "ev_iso",
+        "kind": "output_unit",
+        "unit": "EV",
+        "page": 4
+      }
+    },
+    {
+      "id": "48e3ab4b-17c0-53b3-8a29-495ddff13c0f",
+      "familyId": "48e3ab4b-17c0-53b3-8a29-495ddff13c0f",
+      "source_id": "FORMULA:ev_iso",
+      "target_id": "COND:iso_arithmetic",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "ev_iso",
+        "condition_id": "iso_arithmetic",
+        "text": "ISO 使用算术标度而不是对数标度",
+        "page": 4,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "2435e8dc-c013-5724-bf66-557c7fd9dc40",
+      "familyId": "2435e8dc-c013-5724-bf66-557c7fd9dc40",
+      "source_id": "FORMULA:ev_iso",
+      "target_id": "COND:iso_base100",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "ev_iso",
+        "condition_id": "iso_base100",
+        "text": "以 ISO 100 为基准",
+        "page": 4,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "26bc4559-9cee-5549-bb51-c266090a53fa",
+      "familyId": "26bc4559-9cee-5549-bb51-c266090a53fa",
+      "source_id": "FORMULA:ev_iso",
+      "target_id": "COND:no_comp",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "ev_iso",
+        "condition_id": "no_comp",
+        "text": "不包含曝光补偿",
+        "page": 4,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "f8ca97a0-68e0-51ed-8979-4e01c6d71ce7",
+      "familyId": "f8ca97a0-68e0-51ed-8979-4e01c6d71ce7",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "SOURCE:P05",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "page": 5,
+        "section": "2.3 等效曝光时间",
+        "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "e7513261-2c92-5d75-b5ea-827c5dd85ace",
+      "familyId": "e7513261-2c92-5d75-b5ea-827c5dd85ace",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "VAR:t1:s",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "symbol": "t1",
+        "role": "input",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "bb474e4e-fb01-58b7-a906-5daf0ff285a1",
+      "familyId": "bb474e4e-fb01-58b7-a906-5daf0ff285a1",
+      "source_id": "VAR:t1:s",
+      "target_id": "UNIT:s",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "t1",
+        "unit": "s",
+        "page": 5
+      }
+    },
+    {
+      "id": "55fac255-5b50-5a90-ba06-ebe5902f6bf5",
+      "familyId": "55fac255-5b50-5a90-ba06-ebe5902f6bf5",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "VAR:N1:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "symbol": "N1",
+        "role": "input",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "64dd6fc4-16c5-5a4a-8fdf-5a32df6f7477",
+      "familyId": "64dd6fc4-16c5-5a4a-8fdf-5a32df6f7477",
+      "source_id": "VAR:N1:f-number",
+      "target_id": "UNIT:f-number",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "N1",
+        "unit": "f-number",
+        "page": 5
+      }
+    },
+    {
+      "id": "9422b0bb-e9c3-5b52-98a7-de572b084789",
+      "familyId": "9422b0bb-e9c3-5b52-98a7-de572b084789",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "VAR:ISO1:ISO",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "symbol": "ISO1",
+        "role": "input",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "5764cc71-b868-520d-99f1-9c42a321227f",
+      "familyId": "5764cc71-b868-520d-99f1-9c42a321227f",
+      "source_id": "VAR:ISO1:ISO",
+      "target_id": "UNIT:ISO",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "ISO1",
+        "unit": "ISO",
+        "page": 5
+      }
+    },
+    {
+      "id": "87e2912b-84ec-5945-a41d-f55bfdc22a4d",
+      "familyId": "87e2912b-84ec-5945-a41d-f55bfdc22a4d",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "VAR:N2:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "symbol": "N2",
+        "role": "input",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "cb8dd369-60fe-50e7-89c2-5d959d5b34a6",
+      "familyId": "cb8dd369-60fe-50e7-89c2-5d959d5b34a6",
+      "source_id": "VAR:N2:f-number",
+      "target_id": "UNIT:f-number",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "N2",
+        "unit": "f-number",
+        "page": 5
+      }
+    },
+    {
+      "id": "bf4de003-25cd-5bc0-a896-699c916a9e76",
+      "familyId": "bf4de003-25cd-5bc0-a896-699c916a9e76",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "VAR:ISO2:ISO",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "symbol": "ISO2",
+        "role": "input",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "87ba1d5c-5e55-58cf-9989-03e51ff12c89",
+      "familyId": "87ba1d5c-5e55-58cf-9989-03e51ff12c89",
+      "source_id": "VAR:ISO2:ISO",
+      "target_id": "UNIT:ISO",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "ISO2",
+        "unit": "ISO",
+        "page": 5
+      }
+    },
+    {
+      "id": "5cb9ef16-d8f1-53ce-93dc-9cfbdc14442e",
+      "familyId": "5cb9ef16-d8f1-53ce-93dc-9cfbdc14442e",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "VAR:t2:s",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "symbol": "t2",
+        "role": "output",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "0de2110d-74a4-5b72-bd4c-ad3a47e7d5c8",
+      "familyId": "0de2110d-74a4-5b72-bd4c-ad3a47e7d5c8",
+      "source_id": "VAR:t2:s",
+      "target_id": "UNIT:s",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "t2",
+        "unit": "s",
+        "page": 5
+      }
+    },
+    {
+      "id": "2bb5b05a-0706-5e06-90d7-699476acb763",
+      "familyId": "2bb5b05a-0706-5e06-90d7-699476acb763",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "UNIT:s",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "kind": "output_unit",
+        "unit": "s",
+        "page": 5
+      }
+    },
+    {
+      "id": "f3f1f4e6-04eb-5165-b7a8-5b5452b4af4f",
+      "familyId": "f3f1f4e6-04eb-5165-b7a8-5b5452b4af4f",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "COND:same_light",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "condition_id": "same_light",
+        "text": "同一场景亮度",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "57cdb684-24df-559e-b750-4537bc683d60",
+      "familyId": "57cdb684-24df-559e-b750-4537bc683d60",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "COND:same_lens",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "condition_id": "same_lens",
+        "text": "相同镜头与透光率",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "0fdc467e-92dc-54e3-a8fe-922f8fbda4b3",
+      "familyId": "0fdc467e-92dc-54e3-a8fe-922f8fbda4b3",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "COND:no_reciprocity",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "condition_id": "no_reciprocity",
+        "text": "忽略倒易律失效",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "ec3f55fd-5529-5323-87b7-a42e44f26846",
+      "familyId": "ec3f55fd-5529-5323-87b7-a42e44f26846",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "COND:no_filter",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "equiv_exposure",
+        "condition_id": "no_filter",
+        "text": "无滤镜且闪光比例不变",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "4bad95a9-86b3-5f9c-86d5-d52664c45330",
+      "familyId": "4bad95a9-86b3-5f9c-86d5-d52664c45330",
+      "source_id": "FORMULA:sunny16",
+      "target_id": "SOURCE:P06",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "sunny16",
+        "page": 6,
+        "section": "2.4 阳光十六法则",
+        "quote": "t = 1 / ISO",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "d4c0d3fc-523d-548a-964c-81b768dbad22",
+      "familyId": "d4c0d3fc-523d-548a-964c-81b768dbad22",
+      "source_id": "FORMULA:sunny16",
+      "target_id": "VAR:ISO:ISO",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "sunny16",
+        "symbol": "ISO",
+        "role": "input",
+        "page": 6,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "497feabf-4a20-5bbd-938d-7e5a3121be03",
+      "familyId": "497feabf-4a20-5bbd-938d-7e5a3121be03",
+      "source_id": "FORMULA:sunny16",
+      "target_id": "VAR:t:s",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "sunny16",
+        "symbol": "t",
+        "role": "output",
+        "page": 6,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "a1e2d590-dddd-501f-b058-e0dc2269eb45",
+      "familyId": "a1e2d590-dddd-501f-b058-e0dc2269eb45",
+      "source_id": "FORMULA:sunny16",
+      "target_id": "UNIT:s",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "sunny16",
+        "kind": "output_unit",
+        "unit": "s",
+        "page": 6
+      }
+    },
+    {
+      "id": "47032c1d-b3e2-55a9-9e7f-eb8e28639fc9",
+      "familyId": "47032c1d-b3e2-55a9-9e7f-eb8e28639fc9",
+      "source_id": "FORMULA:sunny16",
+      "target_id": "COND:sunny_frontlit",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "sunny16",
+        "condition_id": "sunny_frontlit",
+        "text": "中纬度晴天且主体正面受光",
+        "page": 6,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "64b6693d-78c7-5aee-94c0-549084ed6c45",
+      "familyId": "64b6693d-78c7-5aee-94c0-549084ed6c45",
+      "source_id": "FORMULA:sunny16",
+      "target_id": "COND:sunny_f16",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "sunny16",
+        "condition_id": "sunny_f16",
+        "text": "光圈设定为 f/16",
+        "page": 6,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "aed9083f-c339-596e-b60c-b608d3ad873c",
+      "familyId": "aed9083f-c339-596e-b60c-b608d3ad873c",
+      "source_id": "FORMULA:sunny16",
+      "target_id": "COND:no_special_reflection",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "sunny16",
+        "condition_id": "no_special_reflection",
+        "text": "无雪地、沙滩等异常高反射环境",
+        "page": 6,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "0ce70b7d-a182-5ade-b94b-f3fc4c2ac02b",
+      "familyId": "0ce70b7d-a182-5ade-b94b-f3fc4c2ac02b",
+      "source_id": "FORMULA:sunny16",
+      "target_id": "COND:sunny_time_window",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "sunny16",
+        "condition_id": "sunny_time_window",
+        "text": "日出后约两小时至日落前约两小时",
+        "page": 6,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "4412aae1-3316-54f6-9471-94380d4cc040",
+      "familyId": "4412aae1-3316-54f6-9471-94380d4cc040",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "SOURCE:P07",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "flash_guide",
+        "page": 7,
+        "section": "2.5 闪光指数与光圈",
+        "quote": "N = GN / d",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "93231748-636c-57d9-9ca1-c436e18f3845",
+      "familyId": "93231748-636c-57d9-9ca1-c436e18f3845",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "VAR:GN:m",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "flash_guide",
+        "symbol": "GN",
+        "role": "input",
+        "page": 7,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "06e23a60-3afe-58aa-91a4-727c0bae3405",
+      "familyId": "06e23a60-3afe-58aa-91a4-727c0bae3405",
+      "source_id": "VAR:GN:m",
+      "target_id": "UNIT:m",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "GN",
+        "unit": "m",
+        "page": 7
+      }
+    },
+    {
+      "id": "8df2fa8e-7ea9-5449-9b2b-e816317f784c",
+      "familyId": "8df2fa8e-7ea9-5449-9b2b-e816317f784c",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "VAR:d:m",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "flash_guide",
+        "symbol": "d",
+        "role": "input",
+        "page": 7,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "91752abf-f82c-5fa0-ad0e-6e0dbc41d132",
+      "familyId": "91752abf-f82c-5fa0-ad0e-6e0dbc41d132",
+      "source_id": "VAR:d:m",
+      "target_id": "UNIT:m",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "d",
+        "unit": "m",
+        "page": 7
+      }
+    },
+    {
+      "id": "f4aaccfa-e0a1-5904-bfb0-974ea9ca880e",
+      "familyId": "f4aaccfa-e0a1-5904-bfb0-974ea9ca880e",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "VAR:N:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "flash_guide",
+        "symbol": "N",
+        "role": "output",
+        "page": 7,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "e069dae2-60c4-524d-b20c-dcf7b084fa3e",
+      "familyId": "e069dae2-60c4-524d-b20c-dcf7b084fa3e",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "UNIT:f-number",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "flash_guide",
+        "kind": "output_unit",
+        "unit": "f-number",
+        "page": 7
+      }
+    },
+    {
+      "id": "c7581c0c-0e1e-5cf7-83e2-435e4ec272d5",
+      "familyId": "c7581c0c-0e1e-5cf7-83e2-435e4ec272d5",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "COND:direct_flash",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "flash_guide",
+        "condition_id": "direct_flash",
+        "text": "闪光灯直打且无跳闪",
+        "page": 7,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "e5222ec3-ea52-5d2f-bedb-eeafc2cf0438",
+      "familyId": "e5222ec3-ea52-5d2f-bedb-eeafc2cf0438",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "COND:flash_full_power",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "flash_guide",
+        "condition_id": "flash_full_power",
+        "text": "闪光灯全功率输出",
+        "page": 7,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "19348117-c63e-5383-bc2a-09f18a37a563",
+      "familyId": "19348117-c63e-5383-bc2a-09f18a37a563",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "COND:fixed_zoom",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "flash_guide",
+        "condition_id": "fixed_zoom",
+        "text": "变焦与覆盖角同 GN 标定一致",
+        "page": 7,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "8a065e8c-174b-5555-b472-a3efc423fd1b",
+      "familyId": "8a065e8c-174b-5555-b472-a3efc423fd1b",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "COND:no_modifier",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "flash_guide",
+        "condition_id": "no_modifier",
+        "text": "无柔光罩、滤色片等附件",
+        "page": 7,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "9a124f5c-351c-5086-a27d-2449e7d30248",
+      "familyId": "9a124f5c-351c-5086-a27d-2449e7d30248",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "COND:flash_iso_ref",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "flash_guide",
+        "condition_id": "flash_iso_ref",
+        "text": "GN 与拍摄 ISO 匹配",
+        "page": 7,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "f819a879-705b-5fbc-a406-87dbe0eeaa40",
+      "familyId": "f819a879-705b-5fbc-a406-87dbe0eeaa40",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "COND:ambient_ignored",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "flash_guide",
+        "condition_id": "ambient_ignored",
+        "text": "环境光可忽略",
+        "page": 7,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "e74141a3-3f01-5133-b7dc-195a000a3bb7",
+      "familyId": "e74141a3-3f01-5133-b7dc-195a000a3bb7",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "SOURCE:P08",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "gn_iso",
+        "page": 8,
+        "section": "2.6 闪光指数的 ISO 换算",
+        "quote": "GN2 = GN1 × sqrt(ISO2 / ISO1)",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "69db3586-232b-5b4b-9a84-971351f26d19",
+      "familyId": "69db3586-232b-5b4b-9a84-971351f26d19",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "VAR:GN1:m",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "gn_iso",
+        "symbol": "GN1",
+        "role": "input",
+        "page": 8,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "8f18de00-5fdb-502b-aacf-b9b264ef4222",
+      "familyId": "8f18de00-5fdb-502b-aacf-b9b264ef4222",
+      "source_id": "VAR:GN1:m",
+      "target_id": "UNIT:m",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "GN1",
+        "unit": "m",
+        "page": 8
+      }
+    },
+    {
+      "id": "18a65288-622e-5cfe-af74-c482b77d1fac",
+      "familyId": "18a65288-622e-5cfe-af74-c482b77d1fac",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "VAR:ISO1:ISO",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "gn_iso",
+        "symbol": "ISO1",
+        "role": "input",
+        "page": 8,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "f9cce14e-e64e-5b84-9a36-0631cc151656",
+      "familyId": "f9cce14e-e64e-5b84-9a36-0631cc151656",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "VAR:ISO2:ISO",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "gn_iso",
+        "symbol": "ISO2",
+        "role": "input",
+        "page": 8,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "32d7f8b3-6b18-5a77-a339-d6985dde46a9",
+      "familyId": "32d7f8b3-6b18-5a77-a339-d6985dde46a9",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "VAR:GN2:m",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "gn_iso",
+        "symbol": "GN2",
+        "role": "output",
+        "page": 8,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "3e38e4db-4ade-529b-9bcd-b8dca0960896",
+      "familyId": "3e38e4db-4ade-529b-9bcd-b8dca0960896",
+      "source_id": "VAR:GN2:m",
+      "target_id": "UNIT:m",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "GN2",
+        "unit": "m",
+        "page": 8
+      }
+    },
+    {
+      "id": "ad95c7d3-9678-5151-809c-3e54c300ce16",
+      "familyId": "ad95c7d3-9678-5151-809c-3e54c300ce16",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "UNIT:m",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "gn_iso",
+        "kind": "output_unit",
+        "unit": "m",
+        "page": 8
+      }
+    },
+    {
+      "id": "f27a7406-3790-5b03-9c3b-d4f5da93eb14",
+      "familyId": "f27a7406-3790-5b03-9c3b-d4f5da93eb14",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "COND:same_flash",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "gn_iso",
+        "condition_id": "same_flash",
+        "text": "同一闪光灯与同一输出功率",
+        "page": 8,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "f7a77640-6d63-5d24-bd18-d0c0d0cb6c74",
+      "familyId": "f7a77640-6d63-5d24-bd18-d0c0d0cb6c74",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "COND:fixed_zoom",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "gn_iso",
+        "condition_id": "fixed_zoom",
+        "text": "变焦位置与覆盖角不变",
+        "page": 8,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "a6edfa1c-387e-5233-9fd4-e23b7980386d",
+      "familyId": "a6edfa1c-387e-5233-9fd4-e23b7980386d",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "COND:direct_flash",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "gn_iso",
+        "condition_id": "direct_flash",
+        "text": "直打且无柔光附件",
+        "page": 8,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "ebd8c869-f3e8-586b-b59a-756b9968685a",
+      "familyId": "ebd8c869-f3e8-586b-b59a-756b9968685a",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "COND:flash_iso_range",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "gn_iso",
+        "condition_id": "flash_iso_range",
+        "text": "两个 ISO 均在闪光灯支持范围内",
+        "page": 8,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "82a45a1e-b929-5dda-a8e0-f162bc630139",
+      "familyId": "82a45a1e-b929-5dda-a8e0-f162bc630139",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "SOURCE:P09",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "hyperfocal",
+        "page": 9,
+        "section": "3.1 超焦距",
+        "quote": "H = f² / (N × c) + f",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "0a353526-ad0f-567c-8418-6668e689f6f0",
+      "familyId": "0a353526-ad0f-567c-8418-6668e689f6f0",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "VAR:f:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "hyperfocal",
+        "symbol": "f",
+        "role": "input",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "4d338daa-b96f-5584-8672-e4fa0ccc0ba8",
+      "familyId": "4d338daa-b96f-5584-8672-e4fa0ccc0ba8",
+      "source_id": "VAR:f:mm",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "f",
+        "unit": "mm",
+        "page": 9
+      }
+    },
+    {
+      "id": "18ead8df-3932-5ff1-a200-b91f0823016b",
+      "familyId": "18ead8df-3932-5ff1-a200-b91f0823016b",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "VAR:N:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "hyperfocal",
+        "symbol": "N",
+        "role": "input",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "b21705e6-980d-5a43-8c4d-6d2667319a5b",
+      "familyId": "b21705e6-980d-5a43-8c4d-6d2667319a5b",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "VAR:c:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "hyperfocal",
+        "symbol": "c",
+        "role": "input",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "b26611c8-6fc5-562d-905b-399e85f2923a",
+      "familyId": "b26611c8-6fc5-562d-905b-399e85f2923a",
+      "source_id": "VAR:c:mm",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "c",
+        "unit": "mm",
+        "page": 9
+      }
+    },
+    {
+      "id": "1ff22302-63a9-563a-a3f0-90291f6f5adb",
+      "familyId": "1ff22302-63a9-563a-a3f0-90291f6f5adb",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "VAR:H:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "hyperfocal",
+        "symbol": "H",
+        "role": "output",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "6609c285-eb97-5509-bcfd-055935535594",
+      "familyId": "6609c285-eb97-5509-bcfd-055935535594",
+      "source_id": "VAR:H:mm",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "H",
+        "unit": "mm",
+        "page": 9
+      }
+    },
+    {
+      "id": "bdd6a579-50b2-5086-9467-d2f864000d1f",
+      "familyId": "bdd6a579-50b2-5086-9467-d2f864000d1f",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "hyperfocal",
+        "kind": "output_unit",
+        "unit": "mm",
+        "page": 9
+      }
+    },
+    {
+      "id": "cee0fcb5-51f3-5dca-a551-1ecb0ab990d7",
+      "familyId": "cee0fcb5-51f3-5dca-a551-1ecb0ab990d7",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "COND:thin_lens",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "hyperfocal",
+        "condition_id": "thin_lens",
+        "text": "近轴薄透镜近似",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "a6f31d6d-58c2-5545-ba2b-f74771bc2462",
+      "familyId": "a6f31d6d-58c2-5545-ba2b-f74771bc2462",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "COND:focus_infinity",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "hyperfocal",
+        "condition_id": "focus_infinity",
+        "text": "对焦在无穷远",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "522ae2b0-6a4d-5426-8af1-776f97b6cb2e",
+      "familyId": "522ae2b0-6a4d-5426-8af1-776f97b6cb2e",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "COND:coc_given",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "hyperfocal",
+        "condition_id": "coc_given",
+        "text": "CoC 由使用者显式给定",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "379156e6-f1c9-5b35-ad76-4a2aadcc675a",
+      "familyId": "379156e6-f1c9-5b35-ad76-4a2aadcc675a",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "COND:no_diffraction",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "hyperfocal",
+        "condition_id": "no_diffraction",
+        "text": "忽略衍射与镜头不对称",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "7f88e731-cc3b-5d10-b262-b1d1ccb52acd",
+      "familyId": "7f88e731-cc3b-5d10-b262-b1d1ccb52acd",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "SOURCE:P10",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "dof_near",
+        "page": 10,
+        "section": "3.2 景深近界",
+        "quote": "Dn = s × (H − f) / (H + s − 2f)",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "773708bf-2dac-5815-874d-3ca7aadf506b",
+      "familyId": "773708bf-2dac-5815-874d-3ca7aadf506b",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "VAR:f:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_near",
+        "symbol": "f",
+        "role": "input",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "75881ad6-07e4-51f3-b65b-7ed73e5a1e86",
+      "familyId": "75881ad6-07e4-51f3-b65b-7ed73e5a1e86",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "VAR:s:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_near",
+        "symbol": "s",
+        "role": "input",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "869a907e-9949-5945-8749-36d2fa73d26c",
+      "familyId": "869a907e-9949-5945-8749-36d2fa73d26c",
+      "source_id": "VAR:s:mm",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "s",
+        "unit": "mm",
+        "page": 10
+      }
+    },
+    {
+      "id": "1f995eeb-7cba-5dfe-8573-304191f4f322",
+      "familyId": "1f995eeb-7cba-5dfe-8573-304191f4f322",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "VAR:H:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_near",
+        "symbol": "H",
+        "role": "derived",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "d351b261-2d83-5508-9fee-abdbe0cffc6b",
+      "familyId": "d351b261-2d83-5508-9fee-abdbe0cffc6b",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "VAR:N:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_near",
+        "symbol": "N",
+        "role": "dependency",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "cbff8b96-47b1-5348-a725-3b8f8d5ead0d",
+      "familyId": "cbff8b96-47b1-5348-a725-3b8f8d5ead0d",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "VAR:c:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_near",
+        "symbol": "c",
+        "role": "dependency",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "774a772d-8ec0-57c4-85c4-3605ca4249bf",
+      "familyId": "774a772d-8ec0-57c4-85c4-3605ca4249bf",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "VAR:Dn:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_near",
+        "symbol": "Dn",
+        "role": "output",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "4d995b2c-03a7-57e8-b8c3-7d806a19cf8d",
+      "familyId": "4d995b2c-03a7-57e8-b8c3-7d806a19cf8d",
+      "source_id": "VAR:Dn:mm",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "Dn",
+        "unit": "mm",
+        "page": 10
+      }
+    },
+    {
+      "id": "4d39c503-5bf1-5657-b31e-f793b655ad2c",
+      "familyId": "4d39c503-5bf1-5657-b31e-f793b655ad2c",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "dof_near",
+        "kind": "output_unit",
+        "unit": "mm",
+        "page": 10
+      }
+    },
+    {
+      "id": "78575409-fda5-5f20-b3f7-c19d97f9446a",
+      "familyId": "78575409-fda5-5f20-b3f7-c19d97f9446a",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "COND:thin_lens",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_near",
+        "condition_id": "thin_lens",
+        "text": "近轴薄透镜模型",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "fc3fa7a2-f941-5e36-b73e-fbfe527f9784",
+      "familyId": "fc3fa7a2-f941-5e36-b73e-fbfe527f9784",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "COND:s_less_H",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_near",
+        "condition_id": "s_less_H",
+        "text": "对焦距离 s 小于超焦距 H",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "5d2d7e13-8726-583f-8834-5e341d5d36dc",
+      "familyId": "5d2d7e13-8726-583f-8834-5e341d5d36dc",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "COND:s_greater_f",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_near",
+        "condition_id": "s_greater_f",
+        "text": "对焦距离 s 大于焦距 f",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "3fb658cd-1877-5567-bfe0-91c4497f8059",
+      "familyId": "3fb658cd-1877-5567-bfe0-91c4497f8059",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "COND:coc_given",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_near",
+        "condition_id": "coc_given",
+        "text": "显式给出 c 或 H",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "27498aba-6b89-56d0-892c-cf905771cea5",
+      "familyId": "27498aba-6b89-56d0-892c-cf905771cea5",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "SOURCE:P11",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "dof_far",
+        "page": 11,
+        "section": "3.3 景深远界",
+        "quote": "Df = s × (H − f) / (H − s)",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "c523997e-4df8-5b46-878e-61ff4e401781",
+      "familyId": "c523997e-4df8-5b46-878e-61ff4e401781",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "VAR:f:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_far",
+        "symbol": "f",
+        "role": "input",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "14cb54d1-af22-5ec4-b638-454d7206ca44",
+      "familyId": "14cb54d1-af22-5ec4-b638-454d7206ca44",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "VAR:s:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_far",
+        "symbol": "s",
+        "role": "input",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "94f7a782-c067-5d82-ab05-5d9bb8bb40e3",
+      "familyId": "94f7a782-c067-5d82-ab05-5d9bb8bb40e3",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "VAR:H:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_far",
+        "symbol": "H",
+        "role": "derived",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "c390f8de-28bf-5496-a9c9-632052fa4176",
+      "familyId": "c390f8de-28bf-5496-a9c9-632052fa4176",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "VAR:N:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_far",
+        "symbol": "N",
+        "role": "dependency",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "01ba32ae-c68c-59c3-bf4a-1d7a5ea06493",
+      "familyId": "01ba32ae-c68c-59c3-bf4a-1d7a5ea06493",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "VAR:c:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_far",
+        "symbol": "c",
+        "role": "dependency",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "35056978-f5c9-5813-9054-aeb70aed35be",
+      "familyId": "35056978-f5c9-5813-9054-aeb70aed35be",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "VAR:Df:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_far",
+        "symbol": "Df",
+        "role": "output",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "653cb4b6-3c7c-5ab0-9419-3b2e7857cb8f",
+      "familyId": "653cb4b6-3c7c-5ab0-9419-3b2e7857cb8f",
+      "source_id": "VAR:Df:mm",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "Df",
+        "unit": "mm",
+        "page": 11
+      }
+    },
+    {
+      "id": "0384204d-b166-52e9-a157-349b14eb3f2e",
+      "familyId": "0384204d-b166-52e9-a157-349b14eb3f2e",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "dof_far",
+        "kind": "output_unit",
+        "unit": "mm",
+        "page": 11
+      }
+    },
+    {
+      "id": "99497b0d-69da-50ff-bf12-55115b51b461",
+      "familyId": "99497b0d-69da-50ff-bf12-55115b51b461",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "COND:thin_lens",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_far",
+        "condition_id": "thin_lens",
+        "text": "近轴薄透镜模型",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "9f899c8d-c222-5243-a1c8-8f07bf5770a2",
+      "familyId": "9f899c8d-c222-5243-a1c8-8f07bf5770a2",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "COND:s_less_H",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_far",
+        "condition_id": "s_less_H",
+        "text": "对焦距离 s 严格小于超焦距 H",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "103f0133-dd22-5e24-b4e5-bb19872f9b1d",
+      "familyId": "103f0133-dd22-5e24-b4e5-bb19872f9b1d",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "COND:finite_far",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_far",
+        "condition_id": "finite_far",
+        "text": "远界为有限值；s=H 时远界趋于无穷",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "b0560312-6e7e-517d-9d35-83f67545de08",
+      "familyId": "b0560312-6e7e-517d-9d35-83f67545de08",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "SOURCE:P12",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "dof_total",
+        "page": 12,
+        "section": "3.4 景深总深",
+        "quote": "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "e59ee87c-f551-5621-8ca2-dc0c521a712b",
+      "familyId": "e59ee87c-f551-5621-8ca2-dc0c521a712b",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "VAR:f:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_total",
+        "symbol": "f",
+        "role": "input",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "9d7fb696-89a2-56e8-a0d9-29fda1136dba",
+      "familyId": "9d7fb696-89a2-56e8-a0d9-29fda1136dba",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "VAR:s:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_total",
+        "symbol": "s",
+        "role": "input",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "65bc110b-d27f-5fa6-9865-0df97c116894",
+      "familyId": "65bc110b-d27f-5fa6-9865-0df97c116894",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "VAR:H:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_total",
+        "symbol": "H",
+        "role": "derived",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "9cbaaaf7-02c9-50ec-9b7a-6815a7593f2d",
+      "familyId": "9cbaaaf7-02c9-50ec-9b7a-6815a7593f2d",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "VAR:N:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_total",
+        "symbol": "N",
+        "role": "dependency",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "1f0b4bca-ffdd-580f-96c7-6cbe33f9baa6",
+      "familyId": "1f0b4bca-ffdd-580f-96c7-6cbe33f9baa6",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "VAR:c:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_total",
+        "symbol": "c",
+        "role": "dependency",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "09d9d7c8-d21e-5002-8b4c-ec82924918b7",
+      "familyId": "09d9d7c8-d21e-5002-8b4c-ec82924918b7",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "VAR:DOF:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "dof_total",
+        "symbol": "DOF",
+        "role": "output",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "c2c70279-e2f6-5bd8-b347-657f6bd6460e",
+      "familyId": "c2c70279-e2f6-5bd8-b347-657f6bd6460e",
+      "source_id": "VAR:DOF:mm",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "DOF",
+        "unit": "mm",
+        "page": 12
+      }
+    },
+    {
+      "id": "e3013a63-7a50-5736-bf46-4f8ce1244248",
+      "familyId": "e3013a63-7a50-5736-bf46-4f8ce1244248",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "dof_total",
+        "kind": "output_unit",
+        "unit": "mm",
+        "page": 12
+      }
+    },
+    {
+      "id": "bb0c7bfe-22fe-5279-929d-59cc49af35ec",
+      "familyId": "bb0c7bfe-22fe-5279-929d-59cc49af35ec",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "COND:thin_lens",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_total",
+        "condition_id": "thin_lens",
+        "text": "近轴薄透镜模型",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "d8b25851-95dc-5b71-953e-0243c6f54a26",
+      "familyId": "d8b25851-95dc-5b71-953e-0243c6f54a26",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "COND:s_less_H",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_total",
+        "condition_id": "s_less_H",
+        "text": "对焦距离 s 小于超焦距 H",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "64fb027d-3c75-51ce-be5f-9551c5b70379",
+      "familyId": "64fb027d-3c75-51ce-be5f-9551c5b70379",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "COND:finite_far",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_total",
+        "condition_id": "finite_far",
+        "text": "远界有限，因此总深为有限值",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "7fcc4cb2-b9b9-52aa-a3b6-8d4ed0051882",
+      "familyId": "7fcc4cb2-b9b9-52aa-a3b6-8d4ed0051882",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "COND:coc_given",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "dof_total",
+        "condition_id": "coc_given",
+        "text": "显式给出 c 或 H",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "6465868a-f88c-561b-99d2-965d118dfc93",
+      "familyId": "6465868a-f88c-561b-99d2-965d118dfc93",
+      "source_id": "FORMULA:magnification",
+      "target_id": "SOURCE:P13",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "magnification",
+        "page": 13,
+        "section": "3.5 横向放大倍率",
+        "quote": "m = f / (s − f)",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "5c812184-d1b2-5cfb-b926-71de6b09d35e",
+      "familyId": "5c812184-d1b2-5cfb-b926-71de6b09d35e",
+      "source_id": "FORMULA:magnification",
+      "target_id": "VAR:f:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "magnification",
+        "symbol": "f",
+        "role": "input",
+        "page": 13,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "cfecca9b-1a5a-5310-a4f8-1dea256235af",
+      "familyId": "cfecca9b-1a5a-5310-a4f8-1dea256235af",
+      "source_id": "FORMULA:magnification",
+      "target_id": "VAR:s:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "magnification",
+        "symbol": "s",
+        "role": "input",
+        "page": 13,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "cb91cb41-7bbe-55d9-9191-21b4b77f51aa",
+      "familyId": "cb91cb41-7bbe-55d9-9191-21b4b77f51aa",
+      "source_id": "FORMULA:magnification",
+      "target_id": "VAR:m:dimensionless",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "magnification",
+        "symbol": "m",
+        "role": "output",
+        "page": 13,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "91994c45-24f0-5f3a-9faa-42514c500c8e",
+      "familyId": "91994c45-24f0-5f3a-9faa-42514c500c8e",
+      "source_id": "VAR:m:dimensionless",
+      "target_id": "UNIT:dimensionless",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "m",
+        "unit": "dimensionless",
+        "page": 13
+      }
+    },
+    {
+      "id": "6b1f677c-afdc-520b-b628-f01a3a499044",
+      "familyId": "6b1f677c-afdc-520b-b628-f01a3a499044",
+      "source_id": "FORMULA:magnification",
+      "target_id": "UNIT:dimensionless",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "magnification",
+        "kind": "output_unit",
+        "unit": "dimensionless",
+        "page": 13
+      }
+    },
+    {
+      "id": "e6ad572c-77a8-5615-8217-635770f176a9",
+      "familyId": "e6ad572c-77a8-5615-8217-635770f176a9",
+      "source_id": "FORMULA:magnification",
+      "target_id": "COND:thin_lens",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "magnification",
+        "condition_id": "thin_lens",
+        "text": "近轴薄透镜",
+        "page": 13,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "fa87ddff-5b64-5ab4-aabd-8fd57bab27e3",
+      "familyId": "fa87ddff-5b64-5ab4-aabd-8fd57bab27e3",
+      "source_id": "FORMULA:magnification",
+      "target_id": "COND:s_greater_f",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "magnification",
+        "condition_id": "s_greater_f",
+        "text": "对焦距离严格大于焦距",
+        "page": 13,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "33c0e6bc-e23a-568d-a87f-603ef6e03d8f",
+      "familyId": "33c0e6bc-e23a-568d-a87f-603ef6e03d8f",
+      "source_id": "FORMULA:magnification",
+      "target_id": "COND:no_breathing",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "magnification",
+        "condition_id": "no_breathing",
+        "text": "忽略镜头呼吸与主平面间距",
+        "page": 13,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "976ba8a9-2ed7-53ce-97fd-7507a7792f24",
+      "familyId": "976ba8a9-2ed7-53ce-97fd-7507a7792f24",
+      "source_id": "FORMULA:fov",
+      "target_id": "SOURCE:P14",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "fov",
+        "page": 14,
+        "section": "3.6 水平视场角",
+        "quote": "FOV = 2 × atan(W / (2f))",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "370d9323-5360-51dd-8528-543382fb03eb",
+      "familyId": "370d9323-5360-51dd-8528-543382fb03eb",
+      "source_id": "FORMULA:fov",
+      "target_id": "VAR:W:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "fov",
+        "symbol": "W",
+        "role": "input",
+        "page": 14,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "e17580f2-8c1d-5041-bf5a-b12e3394e96a",
+      "familyId": "e17580f2-8c1d-5041-bf5a-b12e3394e96a",
+      "source_id": "VAR:W:mm",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "W",
+        "unit": "mm",
+        "page": 14
+      }
+    },
+    {
+      "id": "5ac65484-5019-5964-8c36-2080a01cb21c",
+      "familyId": "5ac65484-5019-5964-8c36-2080a01cb21c",
+      "source_id": "FORMULA:fov",
+      "target_id": "VAR:f:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "fov",
+        "symbol": "f",
+        "role": "input",
+        "page": 14,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "b0295a3a-6505-591d-95ea-dd764f7c7cf8",
+      "familyId": "b0295a3a-6505-591d-95ea-dd764f7c7cf8",
+      "source_id": "FORMULA:fov",
+      "target_id": "VAR:FOV:rad",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "fov",
+        "symbol": "FOV",
+        "role": "output",
+        "page": 14,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "de44f222-f60f-5fd2-8c71-b564ed91a3f8",
+      "familyId": "de44f222-f60f-5fd2-8c71-b564ed91a3f8",
+      "source_id": "VAR:FOV:rad",
+      "target_id": "UNIT:rad",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "FOV",
+        "unit": "rad",
+        "page": 14
+      }
+    },
+    {
+      "id": "9dd62f23-6a26-567d-ba5c-1f0c65919347",
+      "familyId": "9dd62f23-6a26-567d-ba5c-1f0c65919347",
+      "source_id": "FORMULA:fov",
+      "target_id": "UNIT:rad",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "fov",
+        "kind": "output_unit",
+        "unit": "rad",
+        "page": 14
+      }
+    },
+    {
+      "id": "a77186e8-f929-5426-8dba-79a217ff3a25",
+      "familyId": "a77186e8-f929-5426-8dba-79a217ff3a25",
+      "source_id": "FORMULA:fov",
+      "target_id": "COND:rectilinear",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "fov",
+        "condition_id": "rectilinear",
+        "text": "直线投影镜头，非鱼眼",
+        "page": 14,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "ecf1f9a5-0bec-50da-a3b5-d0e7982f86ab",
+      "familyId": "ecf1f9a5-0bec-50da-a3b5-d0e7982f86ab",
+      "source_id": "FORMULA:fov",
+      "target_id": "COND:focus_infinity",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "fov",
+        "condition_id": "far_focus",
+        "text": "对焦在无穷远",
+        "page": 14,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "f5bda77f-03f0-5597-82d1-71f5b43aa939",
+      "familyId": "f5bda77f-03f0-5597-82d1-71f5b43aa939",
+      "source_id": "FORMULA:fov",
+      "target_id": "COND:same_units",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "fov",
+        "condition_id": "same_units",
+        "text": "W 与 f 使用相同长度单位",
+        "page": 14,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "f37cf384-968c-51ee-a8f8-6363e62dce89",
+      "familyId": "f37cf384-968c-51ee-a8f8-6363e62dce89",
+      "source_id": "FORMULA:fov",
+      "target_id": "COND:no_distortion",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "fov",
+        "condition_id": "no_distortion",
+        "text": "忽略畸变",
+        "page": 14,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "55f33842-ebbe-5526-8288-ebc7a7ecad76",
+      "familyId": "55f33842-ebbe-5526-8288-ebc7a7ecad76",
+      "source_id": "FORMULA:nd_filter",
+      "target_id": "SOURCE:P15",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "nd_filter",
+        "page": 15,
+        "section": "4.1 ND 滤镜档位",
+        "quote": "stops = log2(factor)",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "50ece0db-fce3-53c3-989d-a199e2bbe6f8",
+      "familyId": "50ece0db-fce3-53c3-989d-a199e2bbe6f8",
+      "source_id": "FORMULA:nd_filter",
+      "target_id": "VAR:factor:dimensionless",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "nd_filter",
+        "symbol": "factor",
+        "role": "input",
+        "page": 15,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "9cf1e9a1-b287-598b-a140-61dc2bf75f05",
+      "familyId": "9cf1e9a1-b287-598b-a140-61dc2bf75f05",
+      "source_id": "VAR:factor:dimensionless",
+      "target_id": "UNIT:dimensionless",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "factor",
+        "unit": "dimensionless",
+        "page": 15
+      }
+    },
+    {
+      "id": "c2d7b830-d9d3-5924-bb32-658af488a6f9",
+      "familyId": "c2d7b830-d9d3-5924-bb32-658af488a6f9",
+      "source_id": "FORMULA:nd_filter",
+      "target_id": "VAR:stops:EV",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "nd_filter",
+        "symbol": "stops",
+        "role": "output",
+        "page": 15,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "a9194229-288d-57d8-8b1a-12f233c1425c",
+      "familyId": "a9194229-288d-57d8-8b1a-12f233c1425c",
+      "source_id": "VAR:stops:EV",
+      "target_id": "UNIT:EV",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "stops",
+        "unit": "EV",
+        "page": 15
+      }
+    },
+    {
+      "id": "90d6e1e7-f30a-57f4-b72e-43a368ab6434",
+      "familyId": "90d6e1e7-f30a-57f4-b72e-43a368ab6434",
+      "source_id": "FORMULA:nd_filter",
+      "target_id": "UNIT:EV",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "nd_filter",
+        "kind": "output_unit",
+        "unit": "EV",
+        "page": 15
+      }
+    },
+    {
+      "id": "721d5d1c-3e7a-5722-b1ba-7cc7c95f61f8",
+      "familyId": "721d5d1c-3e7a-5722-b1ba-7cc7c95f61f8",
+      "source_id": "FORMULA:nd_filter",
+      "target_id": "COND:nd_uniform",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "nd_filter",
+        "condition_id": "nd_uniform",
+        "text": "ND 滤镜均匀且垂直入射",
+        "page": 15,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "fd9b4765-cb77-518c-ba20-b81b712a2c51",
+      "familyId": "fd9b4765-cb77-518c-ba20-b81b712a2c51",
+      "source_id": "FORMULA:nd_filter",
+      "target_id": "COND:factor_ge_2",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "nd_filter",
+        "condition_id": "factor_ge_2",
+        "text": "倍率 factor 不小于 2",
+        "page": 15,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "209b1433-faba-587c-b2dd-b979be3601d0",
+      "familyId": "209b1433-faba-587c-b2dd-b979be3601d0",
+      "source_id": "FORMULA:nd_filter",
+      "target_id": "COND:factor_is_ratio",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "nd_filter",
+        "condition_id": "factor_is_ratio",
+        "text": "factor 是透光率倒数，不是密度值",
+        "page": 15,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "3a82e52b-0841-5c78-b712-00cc510f9034",
+      "familyId": "3a82e52b-0841-5c78-b712-00cc510f9034",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "SOURCE:P16",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "exposure_compensation",
+        "page": 16,
+        "section": "4.2 曝光补偿后的快门",
+        "quote": "t_new = t_base × 2^(+EC)",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "9c13ec81-95b0-5410-a0c2-16c56b4519d6",
+      "familyId": "9c13ec81-95b0-5410-a0c2-16c56b4519d6",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "VAR:t_base:s",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "exposure_compensation",
+        "symbol": "t_base",
+        "role": "input",
+        "page": 16,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "3cfa1cb4-a4ae-5541-bac7-7fdfb4332a93",
+      "familyId": "3cfa1cb4-a4ae-5541-bac7-7fdfb4332a93",
+      "source_id": "VAR:t_base:s",
+      "target_id": "UNIT:s",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "t_base",
+        "unit": "s",
+        "page": 16
+      }
+    },
+    {
+      "id": "800f16cd-b53b-571b-a76c-b3c67eeeb2c7",
+      "familyId": "800f16cd-b53b-571b-a76c-b3c67eeeb2c7",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "VAR:EC:EV",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "exposure_compensation",
+        "symbol": "EC",
+        "role": "input",
+        "page": 16,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "27fb5e65-e401-560d-b405-651ac33b71b8",
+      "familyId": "27fb5e65-e401-560d-b405-651ac33b71b8",
+      "source_id": "VAR:EC:EV",
+      "target_id": "UNIT:EV",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "EC",
+        "unit": "EV",
+        "page": 16
+      }
+    },
+    {
+      "id": "9f818abd-2bcb-5f70-819a-401d501e449d",
+      "familyId": "9f818abd-2bcb-5f70-819a-401d501e449d",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "VAR:t_new:s",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "exposure_compensation",
+        "symbol": "t_new",
+        "role": "output",
+        "page": 16,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "d5974399-6169-5127-ac6d-0da354b174e5",
+      "familyId": "d5974399-6169-5127-ac6d-0da354b174e5",
+      "source_id": "VAR:t_new:s",
+      "target_id": "UNIT:s",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "t_new",
+        "unit": "s",
+        "page": 16
+      }
+    },
+    {
+      "id": "98ce54d6-94b5-554b-af34-cdef61e447aa",
+      "familyId": "98ce54d6-94b5-554b-af34-cdef61e447aa",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "UNIT:s",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "exposure_compensation",
+        "kind": "output_unit",
+        "unit": "s",
+        "page": 16
+      }
+    },
+    {
+      "id": "0ba9532d-de97-59d3-b913-e0c33d183d3a",
+      "familyId": "0ba9532d-de97-59d3-b913-e0c33d183d3a",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "COND:aperture_iso_fixed",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "exposure_compensation",
+        "condition_id": "aperture_iso_fixed",
+        "text": "光圈与 ISO 保持不变",
+        "page": 16,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "767036fb-2e41-5081-9f6a-63c180a80dbc",
+      "familyId": "767036fb-2e41-5081-9f6a-63c180a80dbc",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "COND:same_light",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "exposure_compensation",
+        "condition_id": "same_light",
+        "text": "场景亮度不变",
+        "page": 16,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "7ff9e01f-4054-56ba-a94a-7006225b1dd7",
+      "familyId": "7ff9e01f-4054-56ba-a94a-7006225b1dd7",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "COND:no_flash_mix",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "exposure_compensation",
+        "condition_id": "no_flash_mix",
+        "text": "没有闪光比例变化",
+        "page": 16,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "c155680b-7bc6-5412-87ce-43184bf300ee",
+      "familyId": "c155680b-7bc6-5412-87ce-43184bf300ee",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "COND:no_reciprocity",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "exposure_compensation",
+        "condition_id": "no_reciprocity",
+        "text": "忽略倒易律失效",
+        "page": 16,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "fed6da05-eea0-5230-a0ca-28e47f104a3a",
+      "familyId": "fed6da05-eea0-5230-a0ca-28e47f104a3a",
+      "source_id": "FORMULA:airy_disk",
+      "target_id": "SOURCE:P17",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "airy_disk",
+        "page": 17,
+        "section": "5.1 艾里斑直径",
+        "quote": "d_Airy = 2.44 × λ × N",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "e5637f1a-a039-5b86-93e1-acae80284147",
+      "familyId": "e5637f1a-a039-5b86-93e1-acae80284147",
+      "source_id": "FORMULA:airy_disk",
+      "target_id": "VAR:lambda_um:um",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "airy_disk",
+        "symbol": "lambda_um",
+        "role": "input",
+        "page": 17,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "6c908809-a808-514f-9257-8b83d1474095",
+      "familyId": "6c908809-a808-514f-9257-8b83d1474095",
+      "source_id": "VAR:lambda_um:um",
+      "target_id": "UNIT:um",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "lambda_um",
+        "unit": "um",
+        "page": 17
+      }
+    },
+    {
+      "id": "0abd93f8-3513-5d4e-81d5-ca574b18f47d",
+      "familyId": "0abd93f8-3513-5d4e-81d5-ca574b18f47d",
+      "source_id": "FORMULA:airy_disk",
+      "target_id": "VAR:N:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "airy_disk",
+        "symbol": "N",
+        "role": "input",
+        "page": 17,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "92f2fd72-1fc0-54d0-b9f8-d8fa76f71489",
+      "familyId": "92f2fd72-1fc0-54d0-b9f8-d8fa76f71489",
+      "source_id": "FORMULA:airy_disk",
+      "target_id": "VAR:d_Airy:um",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "airy_disk",
+        "symbol": "d_Airy",
+        "role": "output",
+        "page": 17,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "90738ac9-28a5-5b8e-a225-86177ed634c8",
+      "familyId": "90738ac9-28a5-5b8e-a225-86177ed634c8",
+      "source_id": "VAR:d_Airy:um",
+      "target_id": "UNIT:um",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "d_Airy",
+        "unit": "um",
+        "page": 17
+      }
+    },
+    {
+      "id": "3130ec51-2a52-589c-88c2-38d5f87a5666",
+      "familyId": "3130ec51-2a52-589c-88c2-38d5f87a5666",
+      "source_id": "FORMULA:airy_disk",
+      "target_id": "UNIT:um",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "airy_disk",
+        "kind": "output_unit",
+        "unit": "um",
+        "page": 17
+      }
+    },
+    {
+      "id": "a7aed5ce-58cd-5501-9693-72468a88187f",
+      "familyId": "a7aed5ce-58cd-5501-9693-72468a88187f",
+      "source_id": "FORMULA:airy_disk",
+      "target_id": "COND:circular_aperture",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "airy_disk",
+        "condition_id": "circular_aperture",
+        "text": "圆形光孔",
+        "page": 17,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "408dce53-c359-552c-bebb-d6dd8630f6c0",
+      "familyId": "408dce53-c359-552c-bebb-d6dd8630f6c0",
+      "source_id": "FORMULA:airy_disk",
+      "target_id": "COND:aberration_free",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "airy_disk",
+        "condition_id": "aberration_free",
+        "text": "无显著像差",
+        "page": 17,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "68b1f43c-8c3b-51df-b8ea-3a8d7fdcd963",
+      "familyId": "68b1f43c-8c3b-51df-b8ea-3a8d7fdcd963",
+      "source_id": "FORMULA:airy_disk",
+      "target_id": "COND:far_field",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "airy_disk",
+        "condition_id": "far_field",
+        "text": "远场衍射近似",
+        "page": 17,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "7a52b394-ac2f-541e-8c47-1a0d9f800987",
+      "familyId": "7a52b394-ac2f-541e-8c47-1a0d9f800987",
+      "source_id": "FORMULA:airy_disk",
+      "target_id": "COND:lambda_unit",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "airy_disk",
+        "condition_id": "lambda_unit",
+        "text": "波长使用 μm，结果同为 μm",
+        "page": 17,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "00c9ef92-2969-5266-8ade-306ba384feb5",
+      "familyId": "00c9ef92-2969-5266-8ade-306ba384feb5",
+      "source_id": "FORMULA:macro_aperture",
+      "target_id": "SOURCE:P18",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "macro_aperture",
+        "page": 18,
+        "section": "5.2 微距有效光圈",
+        "quote": "N_eff = N × (1 + m)",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "c67685eb-246c-5821-9ff5-4f4f3adbb658",
+      "familyId": "c67685eb-246c-5821-9ff5-4f4f3adbb658",
+      "source_id": "FORMULA:macro_aperture",
+      "target_id": "VAR:N:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "macro_aperture",
+        "symbol": "N",
+        "role": "input",
+        "page": 18,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "5244323f-1628-54e7-80ed-255c69a6cf75",
+      "familyId": "5244323f-1628-54e7-80ed-255c69a6cf75",
+      "source_id": "FORMULA:macro_aperture",
+      "target_id": "VAR:m:dimensionless",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "macro_aperture",
+        "symbol": "m",
+        "role": "input",
+        "page": 18,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "3f2f3278-c123-5356-9a4a-b030c63c380a",
+      "familyId": "3f2f3278-c123-5356-9a4a-b030c63c380a",
+      "source_id": "FORMULA:macro_aperture",
+      "target_id": "VAR:N_eff:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "macro_aperture",
+        "symbol": "N_eff",
+        "role": "output",
+        "page": 18,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "b1a2c0f9-44b9-5fe2-a3c7-573199d6a2da",
+      "familyId": "b1a2c0f9-44b9-5fe2-a3c7-573199d6a2da",
+      "source_id": "VAR:N_eff:f-number",
+      "target_id": "UNIT:f-number",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "N_eff",
+        "unit": "f-number",
+        "page": 18
+      }
+    },
+    {
+      "id": "da16f31a-004c-5012-bd91-652b2f9275ca",
+      "familyId": "da16f31a-004c-5012-bd91-652b2f9275ca",
+      "source_id": "FORMULA:macro_aperture",
+      "target_id": "UNIT:f-number",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "macro_aperture",
+        "kind": "output_unit",
+        "unit": "f-number",
+        "page": 18
+      }
+    },
+    {
+      "id": "0acfc38e-949c-59f5-820f-ddef4da91c6e",
+      "familyId": "0acfc38e-949c-59f5-820f-ddef4da91c6e",
+      "source_id": "FORMULA:macro_aperture",
+      "target_id": "COND:thin_lens",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "macro_aperture",
+        "condition_id": "thin_lens",
+        "text": "薄透镜与近轴近似",
+        "page": 18,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "db47e9eb-5b14-535d-875c-a9a8363820c6",
+      "familyId": "db47e9eb-5b14-535d-875c-a9a8363820c6",
+      "source_id": "FORMULA:macro_aperture",
+      "target_id": "COND:m_nonnegative",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "macro_aperture",
+        "condition_id": "m_nonnegative",
+        "text": "放大倍率 m 不小于 0",
+        "page": 18,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "adecb8fa-32c4-5003-9b16-7914e620b8aa",
+      "familyId": "adecb8fa-32c4-5003-9b16-7914e620b8aa",
+      "source_id": "FORMULA:macro_aperture",
+      "target_id": "COND:ignore_pupil",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "macro_aperture",
+        "condition_id": "ignore_pupil",
+        "text": "忽略瞳孔放大率差异与镜头不对称",
+        "page": 18,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "4b2ec8d6-8037-5879-821b-797774d05b38",
+      "familyId": "4b2ec8d6-8037-5879-821b-797774d05b38",
+      "source_id": "FORMULA:crop_focal",
+      "target_id": "SOURCE:P19",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "crop_focal",
+        "page": 19,
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "quote": "f_eq = f × crop",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "5f6f5175-c760-576f-9bc4-ae383667ff5d",
+      "familyId": "5f6f5175-c760-576f-9bc4-ae383667ff5d",
+      "source_id": "FORMULA:crop_focal",
+      "target_id": "VAR:f:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "crop_focal",
+        "symbol": "f",
+        "role": "input",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "b02001e0-930f-5933-bb2d-95233ab5f550",
+      "familyId": "b02001e0-930f-5933-bb2d-95233ab5f550",
+      "source_id": "FORMULA:crop_focal",
+      "target_id": "VAR:crop:dimensionless",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "crop_focal",
+        "symbol": "crop",
+        "role": "input",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "9f59340e-92b2-57ff-aa04-12f5dd11f665",
+      "familyId": "9f59340e-92b2-57ff-aa04-12f5dd11f665",
+      "source_id": "VAR:crop:dimensionless",
+      "target_id": "UNIT:dimensionless",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "crop",
+        "unit": "dimensionless",
+        "page": 19
+      }
+    },
+    {
+      "id": "1f1b7c0e-04ea-5ea3-a779-ff8f7b4aaf25",
+      "familyId": "1f1b7c0e-04ea-5ea3-a779-ff8f7b4aaf25",
+      "source_id": "FORMULA:crop_focal",
+      "target_id": "VAR:f_eq:mm",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "crop_focal",
+        "symbol": "f_eq",
+        "role": "output",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "a804b9d6-79f0-50dd-82ba-e5cc4fc5af8c",
+      "familyId": "a804b9d6-79f0-50dd-82ba-e5cc4fc5af8c",
+      "source_id": "VAR:f_eq:mm",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "f_eq",
+        "unit": "mm",
+        "page": 19
+      }
+    },
+    {
+      "id": "54532795-1415-5c07-ae3c-cd89c7595218",
+      "familyId": "54532795-1415-5c07-ae3c-cd89c7595218",
+      "source_id": "FORMULA:crop_focal",
+      "target_id": "UNIT:mm",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "crop_focal",
+        "kind": "output_unit",
+        "unit": "mm",
+        "page": 19
+      }
+    },
+    {
+      "id": "86969696-3354-58cf-92ad-ff6d292cbdf1",
+      "familyId": "86969696-3354-58cf-92ad-ff6d292cbdf1",
+      "source_id": "FORMULA:crop_focal",
+      "target_id": "COND:crop_diagonal",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "crop_focal",
+        "condition_id": "crop_diagonal",
+        "text": "裁切系数按传感器对角线计算",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "71ebc8b4-234f-5da0-84dd-84b0f60a74ae",
+      "familyId": "71ebc8b4-234f-5da0-84dd-84b0f60a74ae",
+      "source_id": "FORMULA:crop_focal",
+      "target_id": "COND:same_diagonal_fov",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "crop_focal",
+        "condition_id": "same_diagonal_fov",
+        "text": "保持相同对角线视场角",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "b5929442-804f-5954-b9eb-5fc361f8efc0",
+      "familyId": "b5929442-804f-5954-b9eb-5fc361f8efc0",
+      "source_id": "FORMULA:crop_focal",
+      "target_id": "COND:rectilinear",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "crop_focal",
+        "condition_id": "rectilinear",
+        "text": "直线投影镜头",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "874f01f3-02ae-5401-ab28-2df92b6e2bf0",
+      "familyId": "874f01f3-02ae-5401-ab28-2df92b6e2bf0",
+      "source_id": "FORMULA:crop_aperture",
+      "target_id": "SOURCE:P19",
+      "type": "CITES",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "crop_aperture",
+        "page": 19,
+        "section": "6.1 裁切画幅下的等效焦距与等效光圈",
+        "quote": "N_eq = N × crop",
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "6979284b-36e2-5e58-9c59-bef5f4654e16",
+      "familyId": "6979284b-36e2-5e58-9c59-bef5f4654e16",
+      "source_id": "FORMULA:crop_aperture",
+      "target_id": "VAR:N:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "crop_aperture",
+        "symbol": "N",
+        "role": "input",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "e7da631a-266c-564a-8ab7-fd24170e1cb1",
+      "familyId": "e7da631a-266c-564a-8ab7-fd24170e1cb1",
+      "source_id": "FORMULA:crop_aperture",
+      "target_id": "VAR:crop:dimensionless",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "crop_aperture",
+        "symbol": "crop",
+        "role": "input",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "ba467b32-f3dc-5eab-bbe8-77afd044e560",
+      "familyId": "ba467b32-f3dc-5eab-bbe8-77afd044e560",
+      "source_id": "FORMULA:crop_aperture",
+      "target_id": "VAR:N_eq:f-number",
+      "type": "HAS_VARIABLE",
+      "weight": 0.98,
+      "properties": {
+        "formula_id": "crop_aperture",
+        "symbol": "N_eq",
+        "role": "output",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "6b1df225-1a5e-56d9-be4d-43e3eba169dd",
+      "familyId": "6b1df225-1a5e-56d9-be4d-43e3eba169dd",
+      "source_id": "VAR:N_eq:f-number",
+      "target_id": "UNIT:f-number",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "symbol": "N_eq",
+        "unit": "f-number",
+        "page": 19
+      }
+    },
+    {
+      "id": "b486f0b6-dea6-573b-88fb-1068816cccd5",
+      "familyId": "b486f0b6-dea6-573b-88fb-1068816cccd5",
+      "source_id": "FORMULA:crop_aperture",
+      "target_id": "UNIT:f-number",
+      "type": "IN_UNIT",
+      "weight": 0.99,
+      "properties": {
+        "formula_id": "crop_aperture",
+        "kind": "output_unit",
+        "unit": "f-number",
+        "page": 19
+      }
+    },
+    {
+      "id": "33d0b6db-08b1-5daf-997b-2a6519202346",
+      "familyId": "33d0b6db-08b1-5daf-997b-2a6519202346",
+      "source_id": "FORMULA:crop_aperture",
+      "target_id": "COND:same_framing_coc",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "crop_aperture",
+        "condition_id": "same_framing_coc",
+        "text": "相同取景范围、输出尺寸与 CoC 判据",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "16a458b6-7001-5874-bd19-e33295b3b48e",
+      "familyId": "16a458b6-7001-5874-bd19-e33295b3b48e",
+      "source_id": "FORMULA:crop_aperture",
+      "target_id": "COND:crop_diagonal",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "crop_aperture",
+        "condition_id": "crop_diagonal",
+        "text": "裁切系数按对角线计算",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "8abfc519-3312-590f-a86a-0766257ca90b",
+      "familyId": "8abfc519-3312-590f-a86a-0766257ca90b",
+      "source_id": "FORMULA:crop_aperture",
+      "target_id": "COND:equivalent_not_actual",
+      "type": "APPLIES_WHEN",
+      "weight": 0.96,
+      "properties": {
+        "formula_id": "crop_aperture",
+        "condition_id": "equivalent_not_actual",
+        "text": "等效光圈不表示物理光圈或单位面积曝光改变",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "1fa18c35-f82e-5713-b86c-2d1695f68bf6",
+      "familyId": "1fa18c35-f82e-5713-b86c-2d1695f68bf6",
+      "source_id": "FORMULA:ev100",
+      "target_id": "FORMULA:ev_iso",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 3,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "c189d180-8f48-53c0-a327-ca75272b5197",
+      "familyId": "c189d180-8f48-53c0-a327-ca75272b5197",
+      "source_id": "FORMULA:ev100",
+      "target_id": "FORMULA:equiv_exposure",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 3,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "0b279b9f-2899-57b4-9bf3-969c1551030e",
+      "familyId": "0b279b9f-2899-57b4-9bf3-969c1551030e",
+      "source_id": "FORMULA:ev_iso",
+      "target_id": "FORMULA:ev100",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 4,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "325dedfe-5472-52a5-bac6-51a2d05f430b",
+      "familyId": "325dedfe-5472-52a5-bac6-51a2d05f430b",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "FORMULA:ev100",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "beadcaaf-92a4-53aa-85df-84d82b4a64d2",
+      "familyId": "beadcaaf-92a4-53aa-85df-84d82b4a64d2",
+      "source_id": "FORMULA:equiv_exposure",
+      "target_id": "FORMULA:ev_iso",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 5,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "e7459b4d-bc17-5cf1-b12c-494c09835e21",
+      "familyId": "e7459b4d-bc17-5cf1-b12c-494c09835e21",
+      "source_id": "FORMULA:sunny16",
+      "target_id": "FORMULA:ev100",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 6,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "40e810fd-1210-50d5-b20e-98c7d50a5a07",
+      "familyId": "40e810fd-1210-50d5-b20e-98c7d50a5a07",
+      "source_id": "FORMULA:flash_guide",
+      "target_id": "FORMULA:gn_iso",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 7,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "8a73fecc-6db2-59df-8fd5-c162eb569683",
+      "familyId": "8a73fecc-6db2-59df-8fd5-c162eb569683",
+      "source_id": "FORMULA:gn_iso",
+      "target_id": "FORMULA:flash_guide",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 8,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "01bb162e-3f36-50d8-8e08-d905324b8bea",
+      "familyId": "01bb162e-3f36-50d8-8e08-d905324b8bea",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "FORMULA:dof_near",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "07e23be8-8965-515c-b0bd-7ffb53c9fabb",
+      "familyId": "07e23be8-8965-515c-b0bd-7ffb53c9fabb",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "FORMULA:dof_far",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "ede406eb-bb33-5fab-b787-68fc880a9e4b",
+      "familyId": "ede406eb-bb33-5fab-b787-68fc880a9e4b",
+      "source_id": "FORMULA:hyperfocal",
+      "target_id": "FORMULA:dof_total",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 9,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "f82d0e91-2f49-5da2-906a-645ba98532a6",
+      "familyId": "f82d0e91-2f49-5da2-906a-645ba98532a6",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "FORMULA:hyperfocal",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "e0707a4e-0e91-5186-a4c5-5ea8d17992ae",
+      "familyId": "e0707a4e-0e91-5186-a4c5-5ea8d17992ae",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "FORMULA:dof_far",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "3e14e096-6504-5c7d-a0b1-20f45291b62b",
+      "familyId": "3e14e096-6504-5c7d-a0b1-20f45291b62b",
+      "source_id": "FORMULA:dof_near",
+      "target_id": "FORMULA:dof_total",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 10,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "abb18c50-8c03-5536-9f42-6cb4a24f3c28",
+      "familyId": "abb18c50-8c03-5536-9f42-6cb4a24f3c28",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "FORMULA:hyperfocal",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "9394320b-4e50-5051-86a0-feca45663316",
+      "familyId": "9394320b-4e50-5051-86a0-feca45663316",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "FORMULA:dof_near",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "1c56d113-fd86-513c-9d6f-9a476e701b4a",
+      "familyId": "1c56d113-fd86-513c-9d6f-9a476e701b4a",
+      "source_id": "FORMULA:dof_far",
+      "target_id": "FORMULA:dof_total",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 11,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "3beccda8-2bae-59ef-b69e-9295cbddb1a0",
+      "familyId": "3beccda8-2bae-59ef-b69e-9295cbddb1a0",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "FORMULA:hyperfocal",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "1f3c3930-c50b-5fb4-a609-07f3d6b273e3",
+      "familyId": "1f3c3930-c50b-5fb4-a609-07f3d6b273e3",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "FORMULA:dof_near",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "a3341b67-09a6-53cc-b2d3-cd4b06dd963b",
+      "familyId": "a3341b67-09a6-53cc-b2d3-cd4b06dd963b",
+      "source_id": "FORMULA:dof_total",
+      "target_id": "FORMULA:dof_far",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 12,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "3f765950-1d1e-5b4f-a1e0-8de4dd24b9ec",
+      "familyId": "3f765950-1d1e-5b4f-a1e0-8de4dd24b9ec",
+      "source_id": "FORMULA:magnification",
+      "target_id": "FORMULA:macro_aperture",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 13,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "198206e5-2512-5add-b558-4bed9c438e3b",
+      "familyId": "198206e5-2512-5add-b558-4bed9c438e3b",
+      "source_id": "FORMULA:magnification",
+      "target_id": "FORMULA:hyperfocal",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 13,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "530fc577-f763-52b1-8d47-c4a6c0b2bf54",
+      "familyId": "530fc577-f763-52b1-8d47-c4a6c0b2bf54",
+      "source_id": "FORMULA:fov",
+      "target_id": "FORMULA:crop_focal",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 14,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "ba15ed59-f88e-51b1-bdaa-3ee5ff602ae9",
+      "familyId": "ba15ed59-f88e-51b1-bdaa-3ee5ff602ae9",
+      "source_id": "FORMULA:nd_filter",
+      "target_id": "FORMULA:exposure_compensation",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 15,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "d802fc7f-cfc3-5ef1-9516-1ec036ef5b0b",
+      "familyId": "d802fc7f-cfc3-5ef1-9516-1ec036ef5b0b",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "FORMULA:nd_filter",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 16,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "c53d90c9-a1b8-501e-b24f-b93721481271",
+      "familyId": "c53d90c9-a1b8-501e-b24f-b93721481271",
+      "source_id": "FORMULA:exposure_compensation",
+      "target_id": "FORMULA:ev100",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 16,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "31229a51-78df-5414-a515-83beb54b22d8",
+      "familyId": "31229a51-78df-5414-a515-83beb54b22d8",
+      "source_id": "FORMULA:airy_disk",
+      "target_id": "FORMULA:macro_aperture",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 17,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "9ac5f093-efc3-57d2-b161-8cc939f8465c",
+      "familyId": "9ac5f093-efc3-57d2-b161-8cc939f8465c",
+      "source_id": "FORMULA:macro_aperture",
+      "target_id": "FORMULA:magnification",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 18,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "57771a2a-f304-534c-9bbe-1bceec4b862a",
+      "familyId": "57771a2a-f304-534c-9bbe-1bceec4b862a",
+      "source_id": "FORMULA:macro_aperture",
+      "target_id": "FORMULA:airy_disk",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 18,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "86d92a3f-5852-5490-8fcb-e449776547d7",
+      "familyId": "86d92a3f-5852-5490-8fcb-e449776547d7",
+      "source_id": "FORMULA:crop_focal",
+      "target_id": "FORMULA:crop_aperture",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "28e08add-f6b2-51b4-a38b-e7464d0f62a2",
+      "familyId": "28e08add-f6b2-51b4-a38b-e7464d0f62a2",
+      "source_id": "FORMULA:crop_focal",
+      "target_id": "FORMULA:fov",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "6e03074b-49c6-5a22-a4a1-132d96b2422a",
+      "familyId": "6e03074b-49c6-5a22-a4a1-132d96b2422a",
+      "source_id": "FORMULA:crop_aperture",
+      "target_id": "FORMULA:crop_focal",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    },
+    {
+      "id": "4c6cfc19-37d8-51e2-806a-2546af6f2aba",
+      "familyId": "4c6cfc19-37d8-51e2-806a-2546af6f2aba",
+      "source_id": "FORMULA:crop_aperture",
+      "target_id": "FORMULA:hyperfocal",
+      "type": "RELATED_TO",
+      "weight": 0.82,
+      "properties": {
+        "reason": "公式卡声明为相关公式",
+        "page": 19,
+        "source": "data/raw/library/摄影曝光与景深计算手册.md"
+      }
+    }
+  ],
+  "links": []
+}

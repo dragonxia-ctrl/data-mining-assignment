@@ -1,0 +1,138 @@
+==============================================================================
+课题五 专业领域问答与计算助手 · 端到端演示
+==============================================================================
+资料说明：本回答依据课程自编的合成示例手册《摄影曝光与景深计算手册》；公式页码为示例页码，不代表正式出版物，也不替代专业教材或器材说明书。
+
+------------------------------------------------------------------------------
+【EV100 计算】问题：使用 N=8、t=1/125 s，求 EV100。
+C:\Users\joshu\anaconda3\envs\sem\Lib\site-packages\semantica\context\context_graph.py:4457: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "recorded_at": datetime.utcnow().isoformat(),
+【结论】EV100 曝光值的计算结果为 12.9658 EV。
+【公式】EV100 = log2(N² / t)
+【变量】
+- N（光圈值）= 8 f-number
+- t（快门时间）= 0.008 s（用户输入 0.008 s）
+【代入】EV100 = log2(N² / t) → log2(((8)**2)/(0.008))
+【过程】
+- 代入：log2(((8)**2)/(0.008))
+- 计算：12.9658 EV
+- 范围与适用条件校验通过
+【结果】EV100 = 12.9658 EV
+【单位】EV
+【适用条件】
+- 以 ISO 100 为标定基准
+- 反射式测光或场景亮度已知
+- 未使用 ND 等减光滤镜
+- 未使用曝光补偿
+【出处】《摄影曝光与景深计算手册》第 3 页 · 2.1 EV100 曝光值（合成示例资料，示例页码）
+【警告】本回答依据课程自编的合成示例手册《摄影曝光与景深计算手册》；公式页码为示例页码，不代表正式出版物，也不替代专业教材或器材说明书。
+【提示】计算采用手册声明的薄透镜/薄透镜近似，实际镜头可能有差异。
+【提示】资料为合成示例，页码为示例页码。
+结构化字段：response_type=answer formula_id=ev100 value=12.965784284662087 unit=EV pages=[3]
+Agent 工具调用：search_formula(ok) -> calculate(ok)
+
+------------------------------------------------------------------------------
+【景深总深计算】问题：f=50 mm、N=8、c=0.03 mm、对焦距离 s=3000 mm，求景深总深。
+【结论】景深总深的计算结果为 1847.36 mm。
+【公式】DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))
+【变量】
+- f（焦距）= 50 mm（用户输入 50 mm）
+- s（对焦距离）= 3000 mm（用户输入 3000 mm）
+- N（光圈值）= 8 f-number
+- c（容许弥散圆）= 0.03 mm（用户输入 0.03 mm）
+- H = 10466.7 mm（由「超焦距」推导）
+【代入】DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f)) → (2*(3000)*((10466.667)-(50))*((3000)-(50)))/(((10466.667)-(3000))*((10466.667)+(3000)-2*(50)))
+【过程】
+- 先由「超焦距」推导 H：H = f² / (N × c) + f → ((50)**2)/((8)*(0.03)) + (50) = 10466.7 mm
+- 代入：(2*(3000)*((10466.667)-(50))*((3000)-(50)))/(((10466.667)-(3000))*((10466.667)+(3000)-2*(50)))
+- 计算：1847.36 mm
+- 范围与适用条件校验通过
+【结果】DOF = 1847.36 mm
+【单位】mm
+【适用条件】
+- 近轴薄透镜模型
+- 对焦距离 s 小于超焦距 H
+- 远界有限，因此总深为有限值
+- 显式给出 c 或 H
+【出处】《摄影曝光与景深计算手册》第 12 页 · 3.4 景深总深（合成示例资料，示例页码）
+【警告】本回答依据课程自编的合成示例手册《摄影曝光与景深计算手册》；公式页码为示例页码，不代表正式出版物，也不替代专业教材或器材说明书。
+【提示】计算采用手册声明的薄透镜/薄透镜近似，实际镜头可能有差异。
+【提示】资料为合成示例，页码为示例页码。
+结构化字段：response_type=answer formula_id=dof_total value=1847.3626202351265 unit=mm pages=[12]
+Agent 工具调用：search_formula(ok) -> calculate(ok)
+
+------------------------------------------------------------------------------
+【缺少参数追问】问题：f=50 mm、光圈 f/8，求超焦距 H。
+【结论】暂时不能计算：还缺少必要参数，请补充后再算。
+【公式】H = f² / (N × c) + f
+【缺少参数】
+- c（容许弥散圆），单位 mm
+【已有参数】f、N
+【为什么不猜】本助手不会为缺失参数填入默认值；例如 CoC 会随画幅和输出尺寸变化，必须由提问者明确给出。
+【出处】《摄影曝光与景深计算手册》第 9 页 · 3.1 超焦距（合成示例资料，示例页码）
+【警告】缺少参数时只追问，不计算，也不编造结果。
+结构化字段：response_type=needs_clarification formula_id=hyperfocal value=None unit=None pages=[9]
+Agent 工具调用：search_formula(ok) -> calculate(error)
+
+------------------------------------------------------------------------------
+【知识库外拒答】问题：如何用 Photoshop 给人像磨皮？
+【结论】无法回答：知识库未覆盖这个问题。
+【说明】知识库没有匹配的公式或概念。当前知识库只覆盖《摄影曝光与景深计算手册》中的 18 个公式、相关变量/单位/适用条件与示例页码；知识库外的内容一律不作推测。
+【可用范围】曝光值、ISO 扩展、等效曝光、阳光十六、闪光指数、超焦距、景深、放大倍率、视场角、ND、曝光补偿、艾里斑、有效光圈、裁切等效。
+【出处】无（不引用知识库外的内容）
+【警告】按照系统设计，知识库没有的内容必须拒答，不能编造公式、页码或数值。
+结构化字段：response_type=refusal formula_id=None value=None unit=None pages=[]
+Agent 工具调用：search_formula(ok)
+
+------------------------------------------------------------------------------
+【Semantica 图规模与中心性】
+实体 128；关系 238；分块 25
+实体类型：{"CONDITION": 48, "UNIT": 9, "FORMULA": 18, "VARIABLE": 36, "SOURCE": 17}
+关系类型：{"CITES": 18, "HAS_VARIABLE": 66, "IN_UNIT": 54, "APPLIES_WHEN": 67, "RELATED_TO": 33}
+GraphAnalyzer 指标：节点 128，边 224，密度 0.027559，平均度 3.500
+度中心性前 10：
+  - FORMULA:hyperfocal（FORMULA）：0.118110
+  - FORMULA:dof_near（FORMULA）：0.118110
+  - FORMULA:dof_total（FORMULA）：0.118110
+  - UNIT:mm（UNIT）：0.110236
+  - FORMULA:equiv_exposure（FORMULA）：0.110236
+  - FORMULA:dof_far（FORMULA）：0.110236
+  - FORMULA:ev100（FORMULA）：0.102362
+  - FORMULA:flash_guide（FORMULA）：0.094488
+  - FORMULA:gn_iso（FORMULA）：0.086614
+  - FORMULA:exposure_compensation（FORMULA）：0.086614
+
+【ContextGraph 公式一跳邻居：EV100】
+  - CONDITION（4）：以 ISO 100 为标定基准、反射式测光或场景亮度已知、未使用 ND 等减光滤镜、未使用曝光补偿
+  - FORMULA（2）：EV_ISO 与 ISO 扩展、等效曝光时间
+  - SOURCE（1）：手册第3页 · 2.1 EV100 曝光值
+  - UNIT（1）：曝光值（EV）
+  - VARIABLE（3）：N（光圈值）、t（快门时间）、EV100（ISO 100 曝光值）
+
+【ContextGraph 公式一跳邻居：超焦距】
+  - CONDITION（4）：近轴薄透镜近似、对焦在无穷远、CoC 由使用者显式给定、忽略衍射与镜头不对称
+  - FORMULA（3）：景深近界、景深远界、景深总深
+  - SOURCE（1）：手册第9页 · 3.1 超焦距
+  - UNIT（1）：毫米（mm）
+  - VARIABLE（4）：f（焦距）、N（光圈值）、c（容许弥散圆）、H（超焦距）
+
+【ProvenanceManager 血链：EV100 → 章节/页码/引文】
+【溯源】ev100
+- FORMULA:ev100 ← data/raw/library/摄影曝光与景深计算手册.md p3：EV100 = log2(N² / t)
+- 完整性校验：True
+
+【ProvenanceManager 血链：超焦距】
+【溯源】hyperfocal
+- FORMULA:hyperfocal ← data/raw/library/摄影曝光与景深计算手册.md p9：H = f² / (N × c) + f
+- 完整性校验：True
+
+【知识文件】
+  OK kg.json
+  OK kg.ttl
+  OK kg.graphml
+  OK context_graph.json
+  OK provenance.db
+  OK chunks.jsonl
+
+【Agent 轨迹】logs/agent_trace.jsonl；【本次演示输出】logs/demo_output.txt
+业务日志累计作答记录：4 条（仅业务状态，不是知识图谱）。

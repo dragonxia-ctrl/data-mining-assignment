@@ -1,0 +1,3 @@
+【溯源】ev100
+- FORMULA:ev100 ← data/raw/library/摄影光学与曝光计算资料汇编.md p3：EV = log₂(N² / t)
+- 完整性校验：True

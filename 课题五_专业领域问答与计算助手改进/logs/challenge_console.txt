@@ -1,0 +1,3 @@
+挑战集：24 题，均分 1.0000，严格 100.0%，P50 19.4 ms
+输出：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\challenge_results.json
+报告：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\challenge_report.md

@@ -1,0 +1,654 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>摄影光学与曝光计算资料汇编</title><style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Microsoft YaHei", "SimSun", serif; color: #111; }
+    .page { width: 210mm; height: 297mm; padding: 15mm 17mm 12mm 17mm; page-break-after: always;
+             position: relative; overflow: hidden; background: #fff; }
+    .page:last-child { page-break-after: auto; }
+    .page-body { font-size: 10pt; line-height: 1.55; }
+    h1 { font-size: 20pt; margin: 0 0 8pt; color: #123b5c; }
+    h2 { font-size: 15pt; margin: 10pt 0 6pt; color: #123b5c; border-bottom: 1px solid #9bb7cc; padding-bottom: 3pt; }
+    h3 { font-size: 12pt; margin: 8pt 0 4pt; color: #1e4f73; }
+    p { margin: 4pt 0; text-align: justify; }
+    blockquote { margin: 6pt 0; padding: 4pt 8pt; background: #eef4f8; border-left: 3px solid #4a7fa5; font-size: 9pt; }
+    table { border-collapse: collapse; width: 100%; margin: 5pt 0; font-size: 8pt; }
+    th, td { border: 1px solid #b9c9d6; padding: 2pt 3pt; vertical-align: top; }
+    th { background: #e6eff5; }
+    code { background: #f2f2f2; padding: 0 2pt; font-family: Consolas, monospace; }
+    ul { margin: 3pt 0 3pt 14pt; padding: 0; }
+    li { margin: 1pt 0; }
+    .page-footer { position: absolute; bottom: 6mm; left: 17mm; right: 17mm; font-size: 8pt;
+                    color: #666; border-top: 1px solid #ccc; padding-top: 2pt; text-align: right; }
+    </style></head>
+<body><section class="page" data-page="1"><div class="page-body"><h2>0.1 这份资料解决什么问题</h2>
+<p>摄影里有一类问题，答案不是“感觉”，而是可以算出来的：给定光圈、快门和 ISO，曝光值是多少；给定焦距、光圈、对焦距离和容许弥散圆，景深从哪里到哪里；ND8 到底是几档；1:1 微距下 f/8 的有效光圈是多少；50 mm 镜头在 1.5 倍裁切机身上等效焦距是多少。通用大模型常常能背出公式的名字，却容易把符号、单位、适用条件或页码弄混，甚至在资料没有时编一个“看起来很像”的公式。</p>
+<p>本汇编只覆盖一个窄领域：<strong>摄影光学与曝光计算</strong>。它把 31 张公式卡所需的定义、变量、单位、适用条件、典型例题和出处集中到 30 页里。助手的回答必须能回到本汇编的某一页；本汇编没有的内容，助手必须明确说“没有”，不能顺着问题编。</p>
+<h2>0.2 覆盖范围</h2>
+<table><thead><tr><th>主题</th><th>页码</th><th>典型问题</th></tr></thead><tbody>
+<tr><td>曝光值与 ISO</td><td>3–5</td><td>f/2.8、1/125 s、ISO100 的 EV 是多少</td></tr>
+<tr><td>等效曝光与曝光补偿</td><td>6–8</td><td>+1 EV 后快门变成多少</td></tr>
+<tr><td>ND 滤镜</td><td>9–11</td><td>ND8 是几档；ND8+ND4 共几档</td></tr>
+<tr><td>闪光与平方反比</td><td>12–14</td><td>GN=40、距离 5 m 时用多大光圈</td></tr>
+<tr><td>安全快门与星空</td><td>15</td><td>50 mm、1.5 裁切的安全快门</td></tr>
+<tr><td>超焦距与景深</td><td>16–20</td><td>50 mm f/8 对焦 3 m 的景深</td></tr>
+<tr><td>放大倍率、微距、皮腔</td><td>21–24</td><td>1:1 微距 f/8 的有效光圈</td></tr>
+<tr><td>视场角与画幅裁切</td><td>25–26</td><td>50 mm 在 APS-C 上的等效焦距</td></tr>
+<tr><td>衍射与艾里斑</td><td>27–28</td><td>f/16、550 nm 的艾里斑直径</td></tr>
+<tr><td>速查、条件与来源</td><td>29–30</td><td>公式在哪一页、适用条件是什么</td></tr>
+</tbody></table>
+<h2>0.3 使用约定</h2>
+<p>1. 所有公式都采用<strong>薄透镜/近轴近似</strong>；实际镜头存在像差、渐晕、浮动对焦和制造公差，结果应理解为工程估算。 2. 长度默认用毫米（mm），快门时间默认用秒（s），曝光值用 EV，感光度用 ISO 算术值，光圈值是无量纲的 f-number。 3. 页码指本汇编页码；每条公式卡还记录上游 Wikipedia 条目、修订号、短引文与许可。 4. 资料没有的内容一律拒答；缺参数时只追问，不填默认值（物理常数 K、2.44、500 等除外，且会在答案中注明）。</p>
+<h2>0.4 许可与免责声明</h2>
+<p>本汇编中文正文由项目组编写；上游短引文来自 Wikipedia，按 CC BY-SA 4.0 署名，修订号见第 30 页。公式本身属于数学与光学常识，不因汇编而改变。本汇编用于课程作业与教学演示，不替代相机/镜头厂商说明书、国家标准或专业摄影测量服务。</p></div><div class="page-footer">1 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="2"><div class="page-body"><h2>1.1 符号表</h2>
+<table><thead><tr><th>符号</th><th>含义</th><th>单位</th><th>说明</th></tr></thead><tbody>
+<tr><td>N</td><td>光圈值（f-number）</td><td>无量纲</td><td>N=f/D，D 为入瞳直径</td></tr>
+<tr><td>t</td><td>快门时间/曝光时间</td><td>s</td><td>不是快门速度的倒数写法</td></tr>
+<tr><td>ISO</td><td>感光度算术值</td><td>ISO</td><td>例如 ISO100、ISO400</td></tr>
+<tr><td>EV</td><td>曝光值</td><td>EV</td><td>以 2 为底的对数标度</td></tr>
+<tr><td>EV100</td><td>ISO100 下的曝光值</td><td>EV</td><td>最常用的参考曝光值</td></tr>
+<tr><td>f</td><td>焦距</td><td>mm</td><td>物理焦距</td></tr>
+<tr><td>s</td><td>对焦距离/物距</td><td>mm</td><td>从镜头主面量起</td></tr>
+<tr><td>H</td><td>超焦距</td><td>mm</td><td>从镜头主面量起</td></tr>
+<tr><td>c</td><td>容许弥散圆直径</td><td>mm</td><td>画幅与观看条件决定</td></tr>
+<tr><td>m</td><td>横向放大倍率</td><td>无量纲</td><td>像高/物高</td></tr>
+<tr><td>DOF</td><td>景深总深</td><td>mm</td><td>近界到远界的距离</td></tr>
+<tr><td>GN</td><td>闪光指数</td><td>m</td><td>通常指 ISO100、米制</td></tr>
+<tr><td>L</td><td>场景亮度</td><td>cd/m²</td><td>光度学亮度</td></tr>
+<tr><td>K</td><td>测光标定常数</td><td>cd/m²</td><td>常用 12.5，因厂商而异</td></tr>
+</tbody></table>
+<h2>1.2 单位约定</h2>
+<ul>
+<li>长度：1 m = 1000 mm，1 cm = 10 mm，1 µm = 0.001 mm，1 nm = 1e-6 mm。</li>
+<li>时间：1 s = 1000 ms，1 min = 60 s，1 h = 3600 s。</li>
+<li>角度：1° = π/180 rad；本汇编的视场角默认用度（°）。</li>
+<li>曝光：1 档 = 1 EV = 2 倍曝光量；ND 的“档位”也按 EV 计。</li>
+<li>光度：亮度用 cd/m²（尼特），照度用 lux（lx）。</li>
+<li>百分数：50% 在无量纲变量中按 0.5 参与计算。</li>
+</ul>
+<h2>1.3 有效数字与舍入</h2>
+<p>计算过程保留至少 6 位有效数字，最终结果按输入精度给出 3–6 位有效数字。不要在中途把 1/125 s 舍入成 0.008 s 后再反推，否则会引入额外误差；本汇编的公式卡在内部使用双精度浮点。</p>
+<h2>1.4 薄透镜近似</h2>
+<p>本汇编的景深、超焦距、放大倍率与视场角公式都假设薄透镜、近轴光线、无像差、无渐晕。微距与皮腔公式还假设镜头对称、主面位置不变。实际拍摄中，浮动对焦、内对焦、非对称镜头和衍射会让结果偏离；这些偏差应在工程估算的误差范围内理解。</p>
+<h2>1.5 本页依据</h2>
+<ul>
+<li>光圈值定义：Wikipedia, *F-number*, rev. 1373665070：“The f-number N is given by: N = f/D where f is the focal length, and D is the diameter of the entrance pupil (effective aperture).”</li>
+<li>亮度单位：Wikipedia, *Luminance*, rev. 1336553476：“The SI unit for luminance is candela per square metre (cd/m2).”</li>
+</ul></div><div class="page-footer">2 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="3"><div class="page-body"><h2>2.1 曝光值 EV 的定义</h2>
+<p>曝光值 EV 是把“光圈 + 快门”组合压缩成一个数以 2 为底的对数标度：</p>
+<p><strong>EV = log₂(N² / t)</strong></p>
+<p>其中 N 是光圈值（f-number，无量纲），t 是快门时间（秒）。N 越大（光圈越小）或 t 越短，EV 越大，表示到达传感器的光越少。EV 描述的是<strong>相机设置组合</strong>，不是场景亮度本身；同一个 EV 可以由多组光圈/快门实现。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>N：光圈值，无量纲，典型范围 f/0.7–f/64。</li>
+<li>t：快门时间，秒，必须大于 0。</li>
+<li>EV：曝光值，EV，无量纲对数标度。</li>
+</ul>
+<h3>适用条件</h3>
+<p>本页公式默认 ISO100。若 ISO 不是 100，应先用第 4 页的 EV_ISO 公式修正，或明确说明你问的是 EV100。t 必须大于 0；N 必须大于 0。</p>
+<h3>例题</h3>
+<p>N=8、t=1/125 s 时：</p>
+<p>EV = log₂(8² / 0.008) = log₂(8000) ≈ 12.9658 EV。</p>
+<p>也就是说，f/8、1/125 s 的组合大约等于 EV 13。</p>
+<h3>2.1.1 曝光值差</h3>
+<p>两个曝光值之差表示相差多少档：</p>
+<p><strong>ΔEV = EV₂ − EV₁</strong></p>
+<p>正数表示 EV₂ 比 EV₁ 更大（画面更暗）；负数表示 EV₂ 更小（画面更亮）。例如从 EV15 到 EV12，ΔEV=−3，表示减 3 档、少 8 倍曝光。</p>
+<h3>常见错误</h3>
+<ul>
+<li>把 t 写成“快门速度 125”而不是 1/125 秒；公式里必须用秒。</li>
+<li>把 f/8 的 8 当成入瞳直径；N 是无量纲光圈值。</li>
+<li>把 EV 和 EV100 混为一谈；ISO 改变时两者不同。</li>
+</ul>
+<h3>本页依据</h3>
+<p>Wikipedia, *Exposure value*, rev. 1352562239：“Exposure value is a base-2 logarithmic scale”以及“where N is the f-number; and t is the exposure time (&quot;shutter speed&quot;) in seconds.”</p></div><div class="page-footer">3 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="4"><div class="page-body"><h2>2.2 EV_ISO 与感光度扩展</h2>
+<p>ISO100 下的曝光值记作 EV100。当工作 ISO 为 S 时，曝光值要加上一个与 ISO 比值有关的对数项：</p>
+<p><strong>EV_ISO = EV100 + log₂(ISO / 100)</strong></p>
+<p>直觉：ISO 从 100 提高到 400，感光度提高 4 倍，相当于多给 2 档曝光，所以同一组光圈/快门下 EV_ISO 比 EV100 大 2 EV。反过来，若已知 EV_ISO 和工作 ISO，可以反解 EV100：</p>
+<p><strong>EV100 = EV_ISO − log₂(ISO / 100)</strong></p>
+<h3>变量与单位</h3>
+<ul>
+<li>EV100：ISO100 参考曝光值，EV。</li>
+<li>ISO：工作感光度算术值，ISO，必须大于 0。</li>
+<li>EV_ISO：工作 ISO 下的曝光值，EV。</li>
+</ul>
+<h3>适用条件</h3>
+<p>本公式假设感光度按算术值缩放（ISO100、200、400……），不涉及高 ISO 噪声、双增益传感器或厂商的“扩展 ISO”标注差异。ISO 必须大于 0。</p>
+<h3>例题</h3>
+<p>EV100=12、ISO=400：</p>
+<p>EV_ISO = 12 + log₂(400/100) = 12 + 2 = 14 EV。</p>
+<p>若已知 EV_ISO=14、ISO=400，则 EV100=14−2=12 EV。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Exposure value*, rev. 1352562239：“For a different ISO speed S, increase the exposure values (decrease the exposures) by the number of exposure steps by which that speed is greater than ISO 100; formally, EV_S = EV_100 + log2(S/100).”</p></div><div class="page-footer">4 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="5"><div class="page-body"><h2>2.3 EV 与场景亮度</h2>
+<p>在测光表校准的意义上，EV100 与场景亮度 L 的关系可以写成：</p>
+<p><strong>L = 2^EV100 × K / 100</strong></p>
+<p>其中 L 是场景亮度（cd/m²），K 是测光标定常数（cd/m²，常用 12.5）。反过来：</p>
+<p><strong>EV100 = log₂(L × 100 / K)</strong></p>
+<p>这里的 100 是参考 ISO。若用工作 ISO S，则把 100 换成 S：EV_S = log₂(L × S / K)。本汇编只把 K 作为可覆盖的物理常数，默认 12.5；不同厂商的 K 可能略有不同（常见 12.5 左右），所以结果应理解为估算。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>EV100：ISO100 曝光值，EV。</li>
+<li>K：测光标定常数，cd/m²，默认 12.5。</li>
+<li>L：场景亮度，cd/m²。</li>
+<li>ISO：工作感光度，ISO（仅在第 4 页公式中使用）。</li>
+</ul>
+<h3>适用条件</h3>
+<p>本公式假设场景是漫反射、测光表按标准校准、镜头透射率已包含在 K 中。它不适用于点光源、镜面高光、逆光或大幅改变测光模式的情况。</p>
+<h3>例题</h3>
+<p>EV100=15、K=12.5：</p>
+<p>L = 2^15 × 12.5 / 100 = 32768 × 0.125 = 4096 cd/m²。</p>
+<p>这大约是晴天顺光的中灰场景亮度；实际场景会因反射率、云层和太阳角度而变化。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Exposure value*, rev. 1352562239 的测光关系；Wikipedia, *Luminance*, rev. 1336553476：“The SI unit for luminance is candela per square metre (cd/m2).”</p></div><div class="page-footer">5 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="6"><div class="page-body"><h2>2.4 等效曝光</h2>
+<p>在不改变曝光量的前提下，光圈、快门和 ISO 可以互相交换。若从 (N₁, t₁, ISO₁) 换到 (N₂, t₂, ISO₂)，要保持同样的曝光：</p>
+<p><strong>t₂ = t₁ × (N₂ / N₁)² × (ISO₁ / ISO₂)</strong></p>
+<h3>变量与单位</h3>
+<ul>
+<li>t₁、t₂：原/新快门时间，s。</li>
+<li>N₁、N₂：原/新光圈值，无量纲。</li>
+<li>ISO₁、ISO₂：原/新感光度，ISO。</li>
+</ul>
+<h3>适用条件</h3>
+<p>所有参数必须大于 0。公式只保证曝光量相同，不保证景深、运动模糊、噪点或动态范围相同；这些是“等效曝光”不等于“等效画面”的原因。</p>
+<h3>例题</h3>
+<p>N₁=8、t₁=1/125 s、ISO₁=100，改为 N₂=4、ISO₂=200：</p>
+<p>t₂ = 0.008 × (4/8)² × (100/200) = 0.008 × 0.25 × 0.5 = 0.001 s。</p>
+<p>也就是 1/1000 s。光圈开大 2 档、ISO 提高 1 档，共多 3 档曝光，所以快门要快 3 档（从 1/125 到 1/1000）。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Shutter speed*, rev. 1382495283：“A shutter speed of 1⁄50 s with an f/4 aperture gives the same exposure value as a 1⁄100 s shutter speed with an f/2.8 aperture, and also the same exposure value as a 1⁄200 s shutter speed with an f/2 aperture, or 1⁄25 s at f/5.6.”</p></div><div class="page-footer">6 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="7"><div class="page-body"><h2>2.5 阳光十六法则</h2>
+<p>在晴天顺光、f/16 的条件下，可以用一条经验法则快速估算快门：</p>
+<p><strong>t = 1 / ISO</strong></p>
+<p>其中 t 的单位是秒，ISO 是算术感光度。例如 ISO100 时用 1/100 s（实际相机档位常取 1/125 s），ISO200 时用 1/200 s（常取 1/250 s）。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>ISO：感光度，ISO，必须大于 0。</li>
+<li>t：快门时间，s。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>晴天、顺光、太阳不在画面内、场景接近中灰。</li>
+<li>光圈固定 f/16；若改光圈，按等效曝光换算。</li>
+<li>这是经验法则，不是精确测光；雪地、沙滩、逆光、阴影需要曝光补偿。</li>
+<li>实际相机档位是 1/3 或 1/2 档序列，1/ISO 往往要就近取档。</li>
+</ul>
+<h3>例题</h3>
+<p>ISO=200：t=1/200=0.005 s。相机上可选 1/250 s（约差 0.32 档），在负片宽容度内通常可接受。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Sunny 16 rule*, rev. 1382475636：“The basic rule is, &quot;On a sunny day set aperture to f/16 and shutter speed to the [reciprocal of the] ISO film speed [or ISO setting] for a subject in direct sunlight.&quot;”</p></div><div class="page-footer">7 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="8"><div class="page-body"><h2>2.6 曝光补偿</h2>
+<p>曝光补偿 EC 以 EV（档）为单位。正补偿表示“让画面更亮”，需要更长快门或更大光圈；负补偿表示“让画面更暗”。在光圈和 ISO 不变时：</p>
+<p><strong>t_new = t_base × 2^EC</strong></p>
+<h3>变量与单位</h3>
+<ul>
+<li>t_base：补偿前快门，s。</li>
+<li>EC：曝光补偿，EV，典型范围 −5…+5。</li>
+<li>t_new：补偿后快门，s。</li>
+</ul>
+<h3>适用条件</h3>
+<p>光圈与 ISO 保持不变；EC 的符号约定为“正数增加曝光”。不同相机的曝光补偿拨盘可能以 1/3 档为步进，但公式接受连续值。t_base 必须大于 0。</p>
+<h3>例题</h3>
+<p>t_base=1/125 s、EC=+1：</p>
+<p>t_new = 0.008 × 2¹ = 0.016 s。</p>
+<p>也就是约 1/62.5 s；相机上就近选 1/60 s。若 EC=−1，则 t_new=0.004 s，约 1/250 s。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Exposure compensation*, rev. 1353451349 对曝光补偿的定义；本页公式按“正补偿增加曝光”的通行约定写成。</p></div><div class="page-footer">8 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="9"><div class="page-body"><h2>3.1 ND 滤镜：倍率与档位</h2>
+<p>ND（中性密度）滤镜均匀衰减所有可见波长。若滤镜的衰减倍率是 factor（例如 ND8 的 factor=8），它对应的档位数是：</p>
+<p><strong>stops = log₂(factor)</strong></p>
+<p>反过来：<strong>factor = 2^stops</strong>。ND2 是 1 档，ND4 是 2 档，ND8 是 3 档，ND16 是 4 档，ND1000 约 10 档（log₂1000≈9.97）。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>factor：衰减倍率，无量纲，必须不小于 1；1 表示无减光。</li>
+<li>stops：档位，EV。</li>
+</ul>
+<h3>适用条件</h3>
+<p>“ND8”在不同厂商那里可能指 8 倍、0.9 光学密度或 3 档；购买和计算时要看清标注。本公式按“倍率”解释 ND 数字；若标注是光学密度（如 ND0.9），请用第 10 页公式。</p>
+<h3>例题</h3>
+<p>ND8：stops=log₂8=3 EV。ND1000：stops=log₂1000≈9.966 EV，实际拍摄常按 10 档处理。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Neutral-density filter*, rev. 1375258421：“The term &quot;neutral-density filter&quot; refers to any filter that blocks a range of wavelengths evenly, so mechanisms and constructions vary.”</p></div><div class="page-footer">9 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="10"><div class="page-body"><h2>3.2 ND 滤镜：光学密度与档位</h2>
+<p>光学密度 OD 定义为 OD = −log₁₀(T)，其中 T 是透过率（0–1）。若已知 OD，对应档位是：</p>
+<p><strong>stops = OD / log₁₀(2)</strong></p>
+<p>因为 1 档 = 2 倍，OD=0.301 对应 1 档，OD=0.602 对应 2 档，OD=0.903 对应 3 档。常见标注“ND0.9”就是 3 档，“ND0.6”是 2 档，“ND0.3”是 1 档。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>OD：光学密度，无量纲，必须不小于 0。</li>
+<li>stops：档位，EV。</li>
+</ul>
+<h3>适用条件</h3>
+<p>OD 与倍率的关系是 factor = 10^OD，stops = log₂(10^OD) = OD/log₁₀2。若厂商把“ND8”当倍率、把“ND0.9”当密度，两者恰好都约等于 3 档，但含义不同；不要混用。</p>
+<h3>例题</h3>
+<p>OD=0.9：stops=0.9/0.30103≈2.990，约 3 档。OD=1.8：约 5.98 档，约 6 档。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Neutral-density filter*, rev. 1375258421 对光学密度与透过率的定义；本页把密度换算成档位。</p></div><div class="page-footer">10 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="11"><div class="page-body"><h2>3.3 ND 后的快门与多片叠加</h2>
+<p>装上 ND 滤镜后，若要保持曝光不变，快门时间要乘以衰减倍率：</p>
+<p><strong>t_new = t_base × factor</strong></p>
+<p>多片 ND 叠加时，倍率相乘、档位相加：</p>
+<p><strong>factor_total = factor₁ × factor₂</strong></p>
+<p><strong>stops_total = log₂(factor₁ × factor₂) = stops₁ + stops₂</strong></p>
+<h3>变量与单位</h3>
+<ul>
+<li>t_base、t_new：原/新快门，s。</li>
+<li>factor、factor₁、factor₂：ND 倍率，无量纲，≥1。</li>
+<li>stops₁、stops₂、stops_total：档位，EV。</li>
+</ul>
+<h3>适用条件</h3>
+<p>多片叠加假设各片的光谱中性、无额外偏色、无显著反射损失；实际叠加可能产生轻微色偏和暗角。t_base 必须大于 0。</p>
+<h3>例题</h3>
+<p>t_base=1/125 s、ND8（factor=8）：t_new=0.008×8=0.064 s，约 1/15.6 s，相机上就近 1/15 s。</p>
+<p>ND8 + ND4：factor_total=32，stops_total=log₂32=5 档；若原快门 1/125 s，则新快门 0.008×32=0.256 s，约 1/4 s。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Neutral-density filter*, rev. 1375258421；曝光时间与档位关系见 Wikipedia, *Exposure (photography)*, rev. 1361908989。</p></div><div class="page-footer">11 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="12"><div class="page-body"><h2>4.1 闪光指数与光圈</h2>
+<p>闪光指数 GN 把闪光灯的输出、距离和光圈联系起来。在 ISO100、米制、闪光灯全功率、直闪、无柔光附件、环境光可忽略的条件下：</p>
+<p><strong>N = GN / d</strong></p>
+<p>其中 N 是光圈值（f-number），d 是闪光灯到主体的距离（米），GN 的单位是米。反过来：<strong>d = GN / N</strong>。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>GN：闪光指数，m（ISO100、米制）。</li>
+<li>d：闪光距离，m，必须大于 0。</li>
+<li>N：光圈值，无量纲。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>GN 随 ISO、闪光功率、变焦灯头位置、柔光箱/反光伞和房间反射而变化；本公式只用厂商给出的 ISO100 米制 GN。</li>
+<li>只适用于闪光灯直闪、主体在光轴上、环境光可忽略的近似。</li>
+<li>高速同步（HSS）会显著降低有效 GN，本汇编不覆盖 HSS 的衰减曲线。</li>
+</ul>
+<h3>例题</h3>
+<p>GN=40 m、d=5 m：N=40/5=8，即 f/8。若想用 f/4，则 d=40/4=10 m。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Guide number*, rev. 1329809850：“For example, with a guide number GN = 48 m at 6 m, one needs an aperture of f/8: GN 48 m / 6 m = f/8.”</p></div><div class="page-footer">12 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="13"><div class="page-body"><h2>4.2 闪光指数的 ISO 与功率换算</h2>
+<p>闪光指数随 ISO 的平方根缩放。若 GN₁ 是在 ISO₁ 下的指数，则 ISO₂ 下的指数为：</p>
+<p><strong>GN₂ = GN₁ × √(ISO₂ / ISO₁)</strong></p>
+<p>同理，若闪光功率从 P₁ 变到 P₂（P 为相对功率，如 1/1、1/2、1/4），则：</p>
+<p><strong>GN₂ = GN₁ × √(P₂ / P₁)</strong></p>
+<h3>变量与单位</h3>
+<ul>
+<li>GN₁、GN₂：原/新闪光指数，m。</li>
+<li>ISO₁、ISO₂：原/新感光度，ISO，&gt;0。</li>
+<li>P₁、P₂：原/新相对功率，无量纲，&gt;0。</li>
+</ul>
+<h3>适用条件</h3>
+<p>平方根关系假设闪光灯输出与功率成正比、灯头变焦和柔光附件不变。实际闪光灯的“1/2 功率”可能有 ±0.1–0.3 档误差；TTL 预闪和 HSS 不适用。</p>
+<h3>例题</h3>
+<p>GN₁=40 m（ISO100），改到 ISO400：GN₂=40×√4=80 m。若功率从 1/1 降到 1/4：GN₂=40×√(0.25)=20 m。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Guide number*, rev. 1329809850 对 GN 与 ISO/功率关系的说明；本页给出平方根形式的计算式。</p></div><div class="page-footer">13 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="14"><div class="page-body"><h2>4.3 平方反比与闪光衰减</h2>
+<p>点光源在自由空间中，照度与距离的平方成反比。若距离从 d₁ 变到 d₂，照度从 E₁ 变到 E₂：</p>
+<p><strong>E₂ = E₁ × (d₁ / d₂)²</strong></p>
+<p>等价地，距离翻倍，照度降到 1/4；距离变为 1.4 倍，照度减半。闪光灯在直闪、无反射、无柔光箱的近场近似下也遵循这个关系。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>E₁、E₂：原/新照度，lux。</li>
+<li>d₁、d₂：原/新距离，m，必须大于 0。</li>
+</ul>
+<h3>适用条件</h3>
+<p>只适用于点光源、自由空间、无反射面、无光束整形。室内白墙、柔光箱、反光伞和聚光附件会改变光场；近距离大光源（柔光箱）不能当点光源。</p>
+<h3>例题</h3>
+<p>E₁=1000 lux、d₁=2 m、d₂=4 m：E₂=1000×(2/4)²=250 lux。若要保持曝光，需增加 2 档（快门放慢 4 倍或光圈开大 2 档）。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Inverse-square law*, rev. 1378810909：“The intensity (or illuminance or irradiance) of light or other linear waves radiating from a point source ... is inversely proportional to the square of the distance from the source, so an object (of the same size) twice as far away receives only one-quarter the energy (in the same time period).”</p></div><div class="page-footer">14 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="15"><div class="page-body"><h2>5.1 安全快门与 500 法则</h2>
+<p><strong>安全快门</strong>是手持拍摄时减少明显抖动的一张经验下限。常用形式：</p>
+<p><strong>t_min = 1 / (f × crop)</strong></p>
+<p>其中 f 是物理焦距（mm），crop 是裁切系数（全画幅=1，APS-C 常见 1.5/1.6，M4/3=2）。例如 50 mm 镜头在 1.5 裁切机身上，t_min=1/(50×1.5)=1/75 s，实际可就近选 1/80 或 1/100 s。</p>
+<p><strong>500 法则</strong>用于星空摄影，估算星星不拖线的最长曝光：</p>
+<p><strong>t_max = 500 / (f × crop)</strong></p>
+<p>例如 24 mm 全画幅：t_max=500/24≈20.8 s；在 1.5 裁切上：500/(24×1.5)≈13.9 s。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>f：焦距，mm，&gt;0。</li>
+<li>crop：裁切系数，无量纲，&gt;0。</li>
+<li>t_min、t_max：快门时间，s。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>安全快门是经验值，取决于像素密度、防抖、拍摄姿势、风力和输出尺寸；高像素机身应更保守。</li>
+<li>500 法则假设全画幅等效焦距、星点可接受拖线、无赤道仪；现代高像素相机常用 300 法则或 NPF 法则。</li>
+<li>两者都不是“保证清晰”的物理定律，而是工程经验。</li>
+</ul>
+<h3>本页依据</h3>
+<p>Wikipedia, *Shutter speed*, rev. 1382495283 对快门与焦距关系的讨论；Wikipedia, *Astrophotography*, rev. 1382400159 对 500 法则的说明。</p></div><div class="page-footer">15 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="16"><div class="page-body"><h2>6.1 超焦距</h2>
+<p>超焦距 H 是这样一个对焦距离：当镜头对焦在 H 时，从 H/2 到无穷远都落在可接受的清晰范围内。薄透镜近似下：</p>
+<p><strong>H = f² / (N × c) + f</strong></p>
+<p>其中 f 是焦距（mm），N 是光圈值，c 是容许弥散圆直径（mm）。H 的单位是 mm。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>f：焦距，mm，&gt;0。</li>
+<li>N：光圈值，无量纲，&gt;0。</li>
+<li>c：容许弥散圆直径，mm，&gt;0。</li>
+<li>H：超焦距，mm。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>薄透镜、近轴近似；实际镜头的主面位置、浮动对焦和像差会带来偏差。</li>
+<li>c 必须按画幅和观看条件选取；本汇编不默认 c，缺 c 时只追问。</li>
+<li>公式给出的是“从镜头主面量起”的距离；哈苏/大画幅的镜头标尺可能有偏移。</li>
+</ul>
+<h3>例题</h3>
+<p>f=50 mm、N=8、c=0.03 mm：</p>
+<p>H = 50²/(8×0.03)+50 = 2500/0.24+50 ≈ 10416.7+50 = 10466.7 mm ≈ 10.47 m。</p>
+<p>对焦在 10.47 m 时，从约 5.23 m 到无穷远都清晰。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Hyperfocal distance*, rev. 1382493010：“For the first definition, H = f^2/(Nc) + f where H is the hyperfocal distance; f is the focal length of the lens; N is f-number (f/D for aperture diameter D); and c is the circle of confusion limit.”</p></div><div class="page-footer">16 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="17"><div class="page-body"><h2>6.2 景深近界</h2>
+<p>景深近界 Dn 是清晰范围的近端。用超焦距 H 表示：</p>
+<p><strong>Dn = s × (H − f) / (H + s − 2f)</strong></p>
+<p>其中 s 是对焦距离（mm），H 是超焦距（mm），f 是焦距（mm）。Dn 的单位是 mm。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>s：对焦距离，mm，&gt;f。</li>
+<li>H：超焦距，mm，&gt;s。</li>
+<li>f：焦距，mm，&gt;0。</li>
+<li>Dn：景深近界，mm。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>s &lt; H；若 s ≥ H，远界趋于无穷，近界公式仍可算，但“有限景深”的表述不成立。</li>
+<li>s &gt; f；对焦距离必须大于焦距。</li>
+<li>薄透镜近似；微距下应改用第 22 页的微距景深公式。</li>
+</ul>
+<h3>例题</h3>
+<p>f=50 mm、N=8、c=0.03 mm、s=3000 mm：</p>
+<p>H≈10466.7 mm。</p>
+<p>Dn = 3000×(10466.7−50)/(10466.7+3000−100) = 3000×10416.7/13366.7 ≈ 2338.3 mm ≈ 2.34 m。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Depth of field*, rev. 1380387295：“For cameras that can only focus on one object distance at a time, depth of field is the distance between the nearest and the farthest objects that are in acceptably sharp focus in the image.”；超焦距定义见 *Hyperfocal distance*, rev. 1382493010。</p></div><div class="page-footer">17 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="18"><div class="page-body"><h2>6.3 景深远界</h2>
+<p>景深远界 Df 是清晰范围的远端：</p>
+<p><strong>Df = s × (H − f) / (H − s)</strong></p>
+<p>当 s 接近 H 时，分母趋近 0，Df 趋于无穷；当 s ≥ H 时，公式不再给出有限远界。Df 的单位是 mm。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>s：对焦距离，mm。</li>
+<li>H：超焦距，mm。</li>
+<li>f：焦距，mm。</li>
+<li>Df：景深远界，mm。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>必须 s &lt; H，否则远界为无穷远（或公式失效），不能给出有限数值。</li>
+<li>s &gt; f。</li>
+<li>薄透镜近似；微距下改用微距景深公式。</li>
+</ul>
+<h3>例题</h3>
+<p>沿用上例：f=50 mm、N=8、c=0.03 mm、s=3000 mm、H≈10466.7 mm：</p>
+<p>Df = 3000×(10466.7−50)/(10466.7−3000) = 3000×10416.7/7466.7 ≈ 4185.8 mm ≈ 4.19 m。</p>
+<p>所以景深约从 2.34 m 到 4.19 m。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Depth of field*, rev. 1380387295 的景深公式；超焦距定义见 *Hyperfocal distance*, rev. 1382493010。</p></div><div class="page-footer">18 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="19"><div class="page-body"><h2>6.4 景深总深</h2>
+<p>景深总深 DOF 是远界与近界之差。把 Dn、Df 相减，得到：</p>
+<p><strong>DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))</strong></p>
+<h3>变量与单位</h3>
+<ul>
+<li>s：对焦距离，mm。</li>
+<li>H：超焦距，mm。</li>
+<li>f：焦距，mm。</li>
+<li>DOF：景深总深，mm。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>s &lt; H；s &gt; f；H 由第 16 页公式给出，或直接提供。</li>
+<li>薄透镜近似；微距下改用第 22 页公式。</li>
+<li>这里的“清晰”由容许弥散圆 c 定义；c 变了，景深也变。</li>
+</ul>
+<h3>例题</h3>
+<p>f=50 mm、N=8、c=0.03 mm、s=3000 mm：</p>
+<p>H≈10466.7 mm，Dn≈2338.3 mm，Df≈4185.8 mm，DOF≈1847.5 mm≈1.85 m。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Depth of field*, rev. 1380387295 的 DOF 公式与近/远界关系；超焦距定义见 *Hyperfocal distance*, rev. 1382493010。</p></div><div class="page-footer">19 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="20"><div class="page-body"><h2>6.5 容许弥散圆与画幅</h2>
+<p>容许弥散圆直径 c 是“看起来仍然像一个点”的最大模糊斑直径。工程上常用画幅对角线 d 的 1/1500：</p>
+<p><strong>c = d / 1500</strong></p>
+<p>全画幅 36×24 mm 的对角线约 43.27 mm，因此 c≈0.0288 mm，常取 0.029 或 0.03 mm。APS-C（1.5 裁切）对角线约 28.8 mm，c≈0.0192 mm；M4/3 对角线约 21.6 mm，c≈0.0144 mm。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>d_sensor：传感器/画幅对角线，mm，&gt;0。</li>
+<li>c：容许弥散圆直径，mm。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>d/1500 是工程约定，不是唯一标准；Kodak 曾推荐 1/1720 焦距或 2 角分，临界观看条件会更小。</li>
+<li>观看距离、输出尺寸、放大倍率和像素密度都会影响 c；本汇编不默认 c，缺 c 时只追问。</li>
+<li>大画幅接触印相可用更宽松的 c；手机小传感器需要更小的 c。</li>
+</ul>
+<h3>例题</h3>
+<p>全画幅对角线 43.27 mm：c=43.27/1500≈0.02885 mm。APS-C 对角线 28.8 mm：c≈0.0192 mm。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Circle of confusion*, rev. 1335590423：“For full-frame 35 mm format (24 mm × 36 mm, 43 mm diagonal), a widely used CoC limit is d/1500, or 0.029 mm for full-frame 35 mm format, which corresponds to resolving 5 lines per millimeter on a print of 30 cm diagonal.”</p></div><div class="page-footer">20 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="21"><div class="page-body"><h2>7.1 横向放大倍率</h2>
+<p>薄透镜近似下，横向放大倍率 m 为：</p>
+<p><strong>m = f / (s − f)</strong></p>
+<p>其中 f 是焦距（mm），s 是对焦距离（mm，从镜头主面量起）。m 是无量纲比值，1:1 即 m=1，0.5× 即 m=0.5。反过来，若已知 m 和 f，可以求对焦距离：</p>
+<p><strong>s = f × (1 + 1/m) = f × (1 + m) / m</strong></p>
+<h3>变量与单位</h3>
+<ul>
+<li>f：焦距，mm，&gt;0。</li>
+<li>s：对焦距离，mm，&gt;f。</li>
+<li>m：放大倍率，无量纲，&gt;0。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>s &gt; f；s=f 时 m 无穷大（对焦到无穷远/超焦距附近不适用）。</li>
+<li>薄透镜、对称镜头；内对焦/浮动对焦会改变有效焦距，实际 m 可能偏离。</li>
+<li>微距镜头的“1:1”通常指 m=1；不同厂商的标称可能有 ±5% 误差。</li>
+</ul>
+<h3>例题</h3>
+<p>f=50 mm、s=300 mm：m=50/(300−50)=0.2，即 1:5。若 m=1、f=50 mm，则 s=50×(1+1)=100 mm。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Magnification*, rev. 1378623210 对横向放大倍率的定义；景深与放大倍率关系见 *Depth of field*, rev. 1380387295。</p></div><div class="page-footer">21 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="22"><div class="page-body"><h2>7.2 微距景深</h2>
+<p>当放大倍率 m 不可忽略时，普通景深公式误差变大。微距近似下：</p>
+<p><strong>DOF_macro ≈ 2 × N × c × (1 + m) / m²</strong></p>
+<p>其中 N 是光圈值，c 是容许弥散圆直径（mm），m 是放大倍率。m=1、N=8、c=0.03 mm 时，DOF≈2×8×0.03×2/1=0.96 mm——这就是 1:1 微距景深很浅的原因。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>N：光圈值，无量纲，&gt;0。</li>
+<li>c：容许弥散圆直径，mm，&gt;0。</li>
+<li>m：放大倍率，无量纲，&gt;0。</li>
+<li>DOF_macro：微距景深，mm。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>m&gt;0；m→0 时公式退化为普通景深，应改用第 19 页公式。</li>
+<li>薄透镜、对称镜头、近轴近似；实际微距镜头的有效光圈和像差会改变结果。</li>
+<li>这里的景深仍是“可接受清晰”的工程定义，不是绝对清晰。</li>
+</ul>
+<h3>例题</h3>
+<p>N=8、c=0.03 mm、m=1：DOF≈0.96 mm。m=0.5：DOF≈2×8×0.03×1.5/0.25=2.88 mm。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Depth of field*, rev. 1380387295 的微距/近摄景深近似；本页写成 m 的显式形式。</p></div><div class="page-footer">22 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="23"><div class="page-body"><h2>7.3 微距有效光圈</h2>
+<p>镜头伸出或内对焦到近距时，有效光圈会变大（数值变大，进光减少）。薄透镜近似：</p>
+<p><strong>N_eff = N × (1 + m)</strong></p>
+<p>其中 N 是镜头标称光圈值，m 是放大倍率。1:1 微距下 f/8 的有效光圈是 f/16，进光减少 2 档；这也是微距拍摄常需要更长曝光或更高 ISO 的原因。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>N：标称光圈值，无量纲，&gt;0。</li>
+<li>m：放大倍率，无量纲，≥0。</li>
+<li>N_eff：有效光圈值，无量纲。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>薄透镜、对称镜头；内对焦镜头在近距时有效焦距下降，实际 N_eff 可能小于此式。</li>
+<li>m=0 时 N_eff=N；m 很大时衍射会显著。</li>
+<li>这里的“有效光圈”指曝光意义上的有效 f-number，不是景深等效光圈。</li>
+</ul>
+<h3>例题</h3>
+<p>N=8、m=1：N_eff=8×2=16，即 f/16。N=8、m=0.5：N_eff=12，即 f/12。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *F-number*, rev. 1373665070 对 f-number 与入瞳直径的定义；微距有效光圈关系见 *Depth of field*, rev. 1380387295 的近距离讨论。</p></div><div class="page-footer">23 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="24"><div class="page-body"><h2>7.4 皮腔伸出与曝光补偿</h2>
+<p>大画幅/技术相机用皮腔对焦。当镜头从无穷远位置伸出，放大倍率为 m 时，像面照度下降，曝光需要乘以：</p>
+<p><strong>factor = (1 + m)²</strong></p>
+<p>对应的曝光补偿档位是：</p>
+<p><strong>stops = 2 × log₂(1 + m)</strong></p>
+<p>例如 m=1（1:1）时 factor=4，需要 +2 档；m=0.5 时 factor=2.25，约 +1.17 档。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>m：放大倍率，无量纲，≥0。</li>
+<li>factor：曝光倍率，无量纲，≥1。</li>
+<li>stops：补偿档位，EV。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>薄透镜、对称镜头；远摄/反远摄镜头的出瞳位置会改变实际照度。</li>
+<li>皮腔伸出量 Δ 与 m 的关系近似为 m=Δ/f；若已知伸出量，可先算 m。</li>
+<li>大画幅快门速度通常较慢，倒易律失效可能需要额外补偿；本汇编不覆盖倒易律曲线。</li>
+</ul>
+<h3>例题</h3>
+<p>m=1：factor=4，stops=2，即 +2 档。若原曝光 1/125 s，则新快门 1/31.25 s，约 1/30 s。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Bellows (photography)*, rev. 1352849199：“Bellows allow movements that can be used to correct distortion in a photograph and to avoid converging or diverging verticals.”；大画幅与皮腔背景见 *Large format*, rev. 1381315728。</p></div><div class="page-footer">24 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="25"><div class="page-body"><h2>8.1 水平视场角</h2>
+<p>对无畸变的直线投影镜头，水平视场角为：</p>
+<p><strong>FOV = 2 × atan(W / (2f))</strong></p>
+<p>其中 W 是传感器/画幅宽度（mm），f 是焦距（mm），FOV 用度（°）表示。若用对角线宽度，则得到对角线视场角；用高度则得到垂直视场角。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>W：传感器宽度（或高度/对角线），mm，&gt;0。</li>
+<li>f：焦距，mm，&gt;0。</li>
+<li>FOV：视场角，deg。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>直线投影（rectilinear）镜头；鱼眼、全景、移轴拼接镜头不适用。</li>
+<li>对焦距离有限时，有效焦距会变化（见第 21 页放大倍率）；本公式默认对焦无穷远。</li>
+<li>画幅比例不同，水平/垂直/对角线视场角不同。</li>
+</ul>
+<h3>例题</h3>
+<p>全画幅 W=36 mm、f=50 mm：FOV=2×atan(36/100)=2×19.8°≈39.6°。W=36 mm、f=24 mm：FOV≈73.7°。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Angle of view*, rev. 1378348648：“For lenses projecting rectilinear (non-spatially distorted) images of distant objects, the effective focal length and the image format dimensions completely define the angle of view.”</p></div><div class="page-footer">25 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="26"><div class="page-body"><h2>8.2 裁切画幅下的等效焦距与等效光圈</h2>
+<p>裁切系数 crop 是全画幅对角线（43.27 mm）与传感器对角线之比。等效焦距：</p>
+<p><strong>f_eq = f × crop</strong></p>
+<p>等效光圈（按景深/视角等效，不按曝光等效）：</p>
+<p><strong>N_eq = N × crop</strong></p>
+<p>例如 50 mm f/1.8 镜头在 1.5 裁切机身上，视角相当于 75 mm，景深相当于全画幅 f/2.7；但曝光仍然是 f/1.8（单位面积照度不变）。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>f：物理焦距，mm，&gt;0。</li>
+<li>N：物理光圈值，无量纲，&gt;0。</li>
+<li>crop：裁切系数，无量纲，&gt;0。</li>
+<li>f_eq：等效焦距，mm。</li>
+<li>N_eq：等效光圈，无量纲。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>等效焦距按对角线视角定义；不同画幅比例（3:2、4:3、16:9）会有细微差异。</li>
+<li>等效光圈只用于比较景深和衍射，不改变实际曝光；不要把它当成“进光量变小”。</li>
+<li>裁切系数不是“放大倍率”；它不增加分辨率或细节。</li>
+</ul>
+<h3>例题</h3>
+<p>f=50 mm、crop=1.5：f_eq=75 mm。N=1.8、crop=1.5：N_eq=2.7。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Crop factor*, rev. 1353669730：“The most commonly used definition of crop factor is the ratio of a 35 mm frame&#x27;s diagonal (43.3 mm) to the diagonal of the image sensor in question”；视角关系见 *Angle of view*, rev. 1378348648。</p></div><div class="page-footer">26 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="27"><div class="page-body"><h2>9.1 艾里斑直径</h2>
+<p>圆形光阑的衍射在焦平面上形成艾里斑。第一暗环直径的常用近似为：</p>
+<p><strong>d_Airy = 2.44 × λ × N</strong></p>
+<p>其中 λ 是波长（µm），N 是光圈值，d_Airy 用 µm 表示。λ=0.55 µm（绿光）、N=8 时，d_Airy≈10.7 µm；N=16 时≈21.5 µm。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>λ：波长，µm，&gt;0。</li>
+<li>N：光圈值，无量纲，&gt;0。</li>
+<li>d_Airy：艾里斑直径（第一暗环），µm。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>圆孔、均匀照明、远场/焦平面近似；实际镜头有像差、渐晕和像素采样。</li>
+<li>2.44 来自第一暗环的 1.22λN 半径；不同定义（FWHM、RMS）会给出不同系数。</li>
+<li>波长 0.55 µm 是 photopic 绿光常用值；红光/蓝光结果不同。</li>
+</ul>
+<h3>例题</h3>
+<p>λ=0.55 µm、N=8：d_Airy=2.44×0.55×8=10.736 µm。N=16：21.472 µm。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Airy disk*, rev. 1369075623：“If two objects imaged by a camera are separated by an angle small enough that their Airy disks on the camera detector start overlapping, the objects cannot be clearly separated any more in the image, and they start blurring together.”；衍射极限见 *Diffraction-limited system*, rev. 1381257458。</p></div><div class="page-footer">27 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="28"><div class="page-body"><h2>9.2 衍射极限光圈</h2>
+<p>当艾里斑直径等于容许弥散圆时，衍射开始成为清晰度的主要限制。令 d_Airy=c：</p>
+<p><strong>N_limit = c / (2.44 × λ)</strong></p>
+<p>其中 c 是容许弥散圆直径（mm），λ 是波长（µm）。注意单位：先把 λ 换成 mm（λ_µm×0.001），或者把 c 换成 µm。全画幅 c=0.03 mm、λ=0.55 µm 时：</p>
+<p>N_limit=0.03/(2.44×0.00055)≈22.4。</p>
+<p>也就是说，全画幅在 f/22 附近开始明显受衍射限制；高像素小画幅的极限光圈更小。</p>
+<h3>变量与单位</h3>
+<ul>
+<li>c：容许弥散圆直径，mm，&gt;0。</li>
+<li>λ：波长，µm，&gt;0。</li>
+<li>N_limit：衍射极限光圈，无量纲。</li>
+</ul>
+<h3>适用条件</h3>
+<ul>
+<li>用“艾里斑直径=CoC”作为判据，是工程近似；实际可接受清晰度还取决于输出尺寸、像素密度、镜头像差和后期锐化。</li>
+<li>本公式给出的是“开始明显受限”的光圈，不是“超过就完全不能拍”。</li>
+<li>不同波长和 CoC 标准会改变结果。</li>
+</ul>
+<h3>例题</h3>
+<p>c=0.03 mm、λ=0.55 µm：N_limit≈22.4。c=0.0192 mm（APS-C）、λ=0.55 µm：N_limit≈14.3。</p>
+<h3>本页依据</h3>
+<p>Wikipedia, *Diffraction-limited system*, rev. 1381257458：“At small apertures, such as f/22, most modern lenses are limited only by diffraction and not by aberrations or other imperfections in the construction.”；CoC 定义见 *Circle of confusion*, rev. 1335590423。</p></div><div class="page-footer">28 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="29"><div class="page-body"><h2>10.1 公式速查表</h2>
+<table><thead><tr><th>#</th><th>公式 id</th><th>表达式</th><th>输出</th><th>页码</th></tr></thead><tbody>
+<tr><td>1</td><td>ev100</td><td>EV100=log₂(N²/t)</td><td>EV100</td><td>3</td></tr>
+<tr><td>2</td><td>ev_iso</td><td>EV_ISO=EV100+log₂(ISO/100)</td><td>EV_ISO</td><td>4</td></tr>
+<tr><td>3</td><td>ev_luminance</td><td>L=2^EV100×K/100</td><td>L</td><td>5</td></tr>
+<tr><td>4</td><td>equiv_exposure</td><td>t₂=t₁×(N₂/N₁)²×(ISO₁/ISO₂)</td><td>t₂</td><td>6</td></tr>
+<tr><td>5</td><td>sunny16</td><td>t=1/ISO</td><td>t</td><td>7</td></tr>
+<tr><td>6</td><td>exposure_compensation</td><td>t_new=t_base×2^EC</td><td>t_new</td><td>8</td></tr>
+<tr><td>7</td><td>nd_filter</td><td>stops=log₂(factor)</td><td>stops</td><td>9</td></tr>
+<tr><td>8</td><td>nd_density</td><td>stops=OD/log₁₀2</td><td>stops</td><td>10</td></tr>
+<tr><td>9</td><td>nd_time</td><td>t_new=t_base×factor</td><td>t_new</td><td>11</td></tr>
+<tr><td>10</td><td>nd_stacked</td><td>stops_total=stops₁+stops₂</td><td>stops_total</td><td>11</td></tr>
+<tr><td>11</td><td>nd_stacked_factor</td><td>stops_total=log₂(factor₁×factor₂)</td><td>stops_total</td><td>11</td></tr>
+<tr><td>12</td><td>flash_guide</td><td>N=GN/d</td><td>N</td><td>12</td></tr>
+<tr><td>13</td><td>gn_iso</td><td>GN₂=GN₁×√(ISO₂/ISO₁)</td><td>GN₂</td><td>13</td></tr>
+<tr><td>14</td><td>flash_power</td><td>GN₂=GN₁×√(P₂/P₁)</td><td>GN₂</td><td>13</td></tr>
+<tr><td>15</td><td>inverse_square</td><td>E₂=E₁×(d₁/d₂)²</td><td>E₂</td><td>14</td></tr>
+<tr><td>16</td><td>camera_shake</td><td>t_min=1/(f×crop)</td><td>t_min</td><td>15</td></tr>
+<tr><td>17</td><td>astro_500</td><td>t_max=500/(f×crop)</td><td>t_max</td><td>15</td></tr>
+<tr><td>18</td><td>hyperfocal</td><td>H=f²/(N×c)+f</td><td>H</td><td>16</td></tr>
+<tr><td>19</td><td>dof_near</td><td>Dn=s(H−f)/(H+s−2f)</td><td>Dn</td><td>17</td></tr>
+<tr><td>20</td><td>dof_far</td><td>Df=s(H−f)/(H−s)</td><td>Df</td><td>18</td></tr>
+<tr><td>21</td><td>dof_total</td><td>DOF=Df−Dn</td><td>DOF</td><td>19</td></tr>
+<tr><td>22</td><td>coc_diagonal</td><td>c=d_sensor/1500</td><td>c</td><td>20</td></tr>
+<tr><td>23</td><td>magnification</td><td>m=f/(s−f)</td><td>m</td><td>21</td></tr>
+<tr><td>24</td><td>macro_dof</td><td>DOF≈2Nc(1+m)/m²</td><td>DOF_macro</td><td>22</td></tr>
+<tr><td>25</td><td>macro_aperture</td><td>N_eff=N(1+m)</td><td>N_eff</td><td>23</td></tr>
+<tr><td>26</td><td>bellows_factor</td><td>factor=(1+m)²</td><td>factor</td><td>24</td></tr>
+<tr><td>27</td><td>fov</td><td>FOV=2atan(W/(2f))</td><td>FOV</td><td>25</td></tr>
+<tr><td>28</td><td>crop_focal</td><td>f_eq=f×crop</td><td>f_eq</td><td>26</td></tr>
+<tr><td>29</td><td>crop_aperture</td><td>N_eq=N×crop</td><td>N_eq</td><td>26</td></tr>
+<tr><td>30</td><td>airy_disk</td><td>d_Airy=2.44λN</td><td>d_Airy</td><td>27</td></tr>
+<tr><td>31</td><td>diffraction_limit</td><td>N_limit=c/(2.44λ)</td><td>N_limit</td><td>28</td></tr>
+<tr><td>32</td><td>ev_difference</td><td>ΔEV=EV₂−EV₁</td><td>delta_EV</td><td>3</td></tr>
+</tbody></table>
+<h2>10.2 条件索引</h2>
+<ul>
+<li>曝光类：t&gt;0、N&gt;0、ISO&gt;0；EV100 默认 ISO100。</li>
+<li>ND 类：factor≥1、OD≥0；多片叠加按倍率相乘。</li>
+<li>闪光类：d&gt;0、GN&gt;0、ISO/功率&gt;0；HSS 不适用。</li>
+<li>景深类：s&lt;H、s&gt;f、c&gt;0；微距改用 m&gt;0 的公式。</li>
+<li>画幅类：crop&gt;0；等效光圈只用于景深/衍射比较。</li>
+<li>衍射类：λ&gt;0、N&gt;0、c&gt;0；2.44 是艾里斑第一暗环系数。</li>
+</ul></div><div class="page-footer">29 / 30 · 摄影光学与曝光计算资料汇编</div></section><section class="page" data-page="30"><div class="page-body"><h2>11.1 上游来源与许可</h2>
+<p>本汇编的公式与解释由项目组重写；短引文来自下列 Wikipedia 条目（英文版），按 CC BY-SA 4.0 署名。每条记录包含标题、修订号、访问日期与链接，完整机器可读版本见 <code>data/raw/sources.json</code>。</p>
+<table><thead><tr><th>编号</th><th>条目</th><th>修订号</th><th>用途</th></tr></thead><tbody>
+<tr><td>wiki-ev</td><td>Exposure value</td><td>1352562239</td><td>EV 定义、ISO 扩展、亮度关系</td></tr>
+<tr><td>wiki-film-speed</td><td>Film speed</td><td>1380396877</td><td>ISO 感光度背景</td></tr>
+<tr><td>wiki-exposure-comp</td><td>Exposure compensation</td><td>1353451349</td><td>曝光补偿</td></tr>
+<tr><td>wiki-nd</td><td>Neutral-density filter</td><td>1375258421</td><td>ND 倍率、光学密度</td></tr>
+<tr><td>wiki-guide-number</td><td>Guide number</td><td>1329809850</td><td>闪光指数</td></tr>
+<tr><td>wiki-sunny16</td><td>Sunny 16 rule</td><td>1382475636</td><td>阳光十六</td></tr>
+<tr><td>wiki-hyperfocal</td><td>Hyperfocal distance</td><td>1382493010</td><td>超焦距</td></tr>
+<tr><td>wiki-dof</td><td>Depth of field</td><td>1380387295</td><td>景深、微距景深</td></tr>
+<tr><td>wiki-coc</td><td>Circle of confusion</td><td>1335590423</td><td>弥散圆</td></tr>
+<tr><td>wiki-magnification</td><td>Magnification</td><td>1378623210</td><td>放大倍率</td></tr>
+<tr><td>wiki-aov</td><td>Angle of view</td><td>1378348648</td><td>视场角</td></tr>
+<tr><td>wiki-crop</td><td>Crop factor</td><td>1353669730</td><td>裁切系数</td></tr>
+<tr><td>wiki-airy</td><td>Airy disk</td><td>1369075623</td><td>艾里斑</td></tr>
+<tr><td>wiki-diffraction</td><td>Diffraction-limited system</td><td>1381257458</td><td>衍射极限</td></tr>
+<tr><td>wiki-bellows</td><td>Bellows (photography)</td><td>1352849199</td><td>皮腔</td></tr>
+<tr><td>wiki-astro</td><td>Astrophotography</td><td>1382400159</td><td>500 法则</td></tr>
+<tr><td>wiki-reciprocity</td><td>Reciprocity (photography)</td><td>1371030548</td><td>倒易律背景（未展开）</td></tr>
+<tr><td>wiki-shutter</td><td>Shutter speed</td><td>1382495283</td><td>等效曝光、安全快门</td></tr>
+<tr><td>wiki-inverse-square</td><td>Inverse-square law</td><td>1378810909</td><td>平方反比</td></tr>
+<tr><td>wiki-luminance</td><td>Luminance</td><td>1336553476</td><td>亮度单位</td></tr>
+<tr><td>wiki-exposure</td><td>Exposure (photography)</td><td>1361908989</td><td>曝光量</td></tr>
+<tr><td>wiki-fnumber</td><td>F-number</td><td>1373665070</td><td>光圈值</td></tr>
+<tr><td>wiki-largeformat</td><td>Large format</td><td>1381315728</td><td>大画幅/皮腔</td></tr>
+<tr><td>wiki-viewcamera</td><td>View camera</td><td>1377503754</td><td>技术相机背景</td></tr>
+</tbody></table>
+<p>国家标准背景（未直接复制原文）：ISO 2720:1974（测光表）、ISO 12232:2019（数码相机 ISO 感光度）、ISO 517:2008（光圈标记）。</p>
+<h2>11.2 数据质量声明</h2>
+<ul>
+<li>每张公式卡的 <code>source.quote</code> 必须在本汇编对应页逐字出现；构建时由 <code>tools/validate_data.py</code> 校验。</li>
+<li>每条上游短引文必须能在对应修订版本的 Wikipedia 纯文本中找到；<code>eval/verify_upstream_quotes.py</code> 做规范化空白后的子串校验。</li>
+<li>页码指本汇编页码；PDF 由 <code>tools/build_corpus_pdf.py</code> 生成，页数与 Markdown 页标记一致。</li>
+<li>本汇编不包含真实用户数据、个人信息或受版权保护的长篇转载。</li>
+</ul>
+<h2>11.3 维护方式</h2>
+<p>新增公式时，按“定义 → 变量/单位 → 适用条件 → 例题 → 本页依据”的顺序补一页，并在 <code>formulas.json</code> 中登记 <code>source.page</code>、<code>source.quote</code>、<code>source.url</code>、<code>source.revision</code>。然后运行 <code>python tools/validate_data.py</code> 与 <code>python main.py build</code>；校验失败时不要绕过，先修正资料或公式卡。</p></div><div class="page-footer">30 / 30 · 摄影光学与曝光计算资料汇编</div></section></body></html>

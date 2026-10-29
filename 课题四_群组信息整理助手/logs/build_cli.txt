@@ -1,0 +1,544 @@
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'sender_alias' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'sender_alias': '<iri>'} to export it now.
+Metadata key 'status_intent' has no term and was not exported. Which namespace a caller-supplied key belongs in is issue #1146; pass metadata_terms={'status_intent': '<iri>'} to export it now.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'prices' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'message_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'aliases' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'source_listing_ids' holds a list, which has no modelled RDF shape yet, and was not exported.
+Metadata key 'lineage' holds a list, which has no modelled RDF shape yet, and was not exported.
+构建完成
+  消息：161 条；发送者：21 人；条目：35 个
+  知识图谱：230 个实体，343 条关系；Semantica 文本块：12
+  状态更新：识别 18 条，成功 16 条，待确认 2 条
+  Semantica 去重：55 条 listing → 35 个条目；合并 15 组，消除 20 条重复
+  [OK] data/knowledge/kg.json (269955 bytes)
+  [OK] data/knowledge/context_graph.json (305140 bytes)
+  [OK] data/knowledge/provenance.db (192512 bytes)
+  [OK] data/knowledge/chunks.jsonl (15320 bytes)
+  [OK] data/knowledge/build_report.json (4802 bytes)
+  汇总：data/processed/build_summary.json
+  CSV：C:\Users\joshu\workspace\数据挖掘大作业\课题四_群组信息整理助手\data\processed\exports\items.csv

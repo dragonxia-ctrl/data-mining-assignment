@@ -1,0 +1,23 @@
+{
+  "updated_at": "2026-10-28T00:48:54+00:00",
+  "answers_total": 4,
+  "answers_by_type": {
+    "answer": 2,
+    "needs_clarification": 1,
+    "refusal": 1
+  },
+  "answers_by_formula": {
+    "ev100": 1,
+    "dof_total": 1,
+    "hyperfocal": 1
+  },
+  "batches_total": 0,
+  "agent_trace_steps": 14,
+  "latest_questions": [
+    "使用 N=8、t=1/125 s，求 EV100。",
+    "f=50 mm、N=8、c=0.03 mm、对焦距离 s=3000 mm，求景深总深。",
+    "f=50 mm、光圈 f/8，求超焦距 H。",
+    "如何用 Photoshop 给人像磨皮？"
+  ],
+  "note": "仅业务状态；知识图谱以 data/knowledge/ 下 Semantica 导出为准。"
+}

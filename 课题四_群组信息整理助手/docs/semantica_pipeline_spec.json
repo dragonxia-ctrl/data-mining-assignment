@@ -1,0 +1,23 @@
+{
+  "layout": "pipeline",
+  "title": "Semantica 四阶段流水线",
+  "steps": [
+    {
+      "title": "① 摄入切块\nFileIngestor\n+ TextSplitter",
+      "desc": "只读取脱敏语料；\n生成 chunks.jsonl"
+    },
+    {
+      "title": "② 同卖家去重\nDuplicateDetector\n+ EntityMerger",
+      "desc": "按卖家分桶；\n规范名/版次校验后合并"
+    },
+    {
+      "title": "③ 建图分析\nGraphBuilder\n+ CentralityCalculator",
+      "desc": "实体/关系建图；\n度中心性与图指标"
+    },
+    {
+      "title": "④ 查询溯源\nContextGraph\n+ ProvenanceManager",
+      "desc": "邻居扩展、状态节点；\n来源链与决策审计"
+    }
+  ],
+  "output": "docs/semantica_pipeline.png"
+}

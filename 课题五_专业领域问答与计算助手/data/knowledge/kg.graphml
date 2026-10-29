@@ -1,0 +1,1607 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns
+         http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+
+  <key id="label" for="all" attr.name="label" attr.type="string"/>
+  <key id="type" for="node" attr.name="type" attr.type="string"/>
+  <key id="confidence" for="all" attr.name="confidence" attr.type="double"/>
+
+  <graph id="G" edgedefault="directed">
+
+    <node id="COND:focus_infinity">
+      <data key="label">对焦在无穷远</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">1.0</data>
+    </node>
+    <node id="UNIT:f-number">
+      <data key="label">光圈 f-number（无量纲）</data>
+      <data key="type">UNIT</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="UNIT:s">
+      <data key="label">秒（s）</data>
+      <data key="type">UNIT</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="UNIT:EV">
+      <data key="label">曝光值（EV）</data>
+      <data key="type">UNIT</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="UNIT:ISO">
+      <data key="label">感光度（ISO）</data>
+      <data key="type">UNIT</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="UNIT:m">
+      <data key="label">米（m）</data>
+      <data key="type">UNIT</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="UNIT:mm">
+      <data key="label">毫米（mm）</data>
+      <data key="type">UNIT</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="UNIT:dimensionless">
+      <data key="label">无量纲</data>
+      <data key="type">UNIT</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="UNIT:rad">
+      <data key="label">弧度（rad）</data>
+      <data key="type">UNIT</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="UNIT:um">
+      <data key="label">微米（μm）</data>
+      <data key="type">UNIT</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="FORMULA:ev100">
+      <data key="label">EV100 曝光值</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:ev_iso">
+      <data key="label">EV_ISO 与 ISO 扩展</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:equiv_exposure">
+      <data key="label">等效曝光时间</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:sunny16">
+      <data key="label">阳光十六法则</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:flash_guide">
+      <data key="label">闪光指数与光圈</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:gn_iso">
+      <data key="label">闪光指数的 ISO 换算</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:hyperfocal">
+      <data key="label">超焦距</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:dof_near">
+      <data key="label">景深近界</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:dof_far">
+      <data key="label">景深远界</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:dof_total">
+      <data key="label">景深总深</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:magnification">
+      <data key="label">横向放大倍率</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:fov">
+      <data key="label">水平视场角</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:nd_filter">
+      <data key="label">ND 滤镜档位</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:exposure_compensation">
+      <data key="label">曝光补偿后的快门</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:airy_disk">
+      <data key="label">艾里斑直径</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:macro_aperture">
+      <data key="label">微距有效光圈</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:crop_focal">
+      <data key="label">裁切等效焦距</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="FORMULA:crop_aperture">
+      <data key="label">裁切等效光圈</data>
+      <data key="type">FORMULA</data>
+      <data key="confidence">0.98</data>
+    </node>
+    <node id="VAR:N:f-number">
+      <data key="label">N（光圈值）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:t:s">
+      <data key="label">t（快门时间）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:EV100:EV">
+      <data key="label">EV100（ISO 100 曝光值）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:ISO:ISO">
+      <data key="label">ISO（感光度）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:EV_ISO:EV">
+      <data key="label">EV_ISO（指定 ISO 曝光值）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:t1:s">
+      <data key="label">t1（原快门时间）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:N1:f-number">
+      <data key="label">N1（原光圈值）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:ISO1:ISO">
+      <data key="label">ISO1（原感光度）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:N2:f-number">
+      <data key="label">N2（新光圈值）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:ISO2:ISO">
+      <data key="label">ISO2（新感光度）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:t2:s">
+      <data key="label">t2（新快门时间）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:GN:m">
+      <data key="label">GN（闪光指数）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:d:m">
+      <data key="label">d（闪光距离）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:GN1:m">
+      <data key="label">GN1（原始闪光指数）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:GN2:m">
+      <data key="label">GN2（目标闪光指数）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:f:mm">
+      <data key="label">f（焦距）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:c:mm">
+      <data key="label">c（容许弥散圆）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:H:mm">
+      <data key="label">H（超焦距）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:s:mm">
+      <data key="label">s（对焦距离）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:Dn:mm">
+      <data key="label">Dn（景深近界）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:Df:mm">
+      <data key="label">Df（景深远界）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:DOF:mm">
+      <data key="label">DOF（景深总深）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:m:dimensionless">
+      <data key="label">m（放大倍率）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:W:mm">
+      <data key="label">W（传感器宽度）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:FOV:rad">
+      <data key="label">FOV（水平视场角）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:factor:dimensionless">
+      <data key="label">factor（透光衰减倍率）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:stops:EV">
+      <data key="label">stops（曝光档位）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:t_base:s">
+      <data key="label">t_base（原快门时间）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:EC:EV">
+      <data key="label">EC（曝光补偿）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:t_new:s">
+      <data key="label">t_new（新快门时间）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:lambda_um:um">
+      <data key="label">lambda_um（波长）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:d_Airy:um">
+      <data key="label">d_Airy（艾里斑直径）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:N_eff:f-number">
+      <data key="label">N_eff（有效光圈）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:crop:dimensionless">
+      <data key="label">crop（裁切系数）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:f_eq:mm">
+      <data key="label">f_eq（等效焦距）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="VAR:N_eq:f-number">
+      <data key="label">N_eq（等效光圈）</data>
+      <data key="type">VARIABLE</data>
+      <data key="confidence">0.97</data>
+    </node>
+    <node id="COND:std_iso100">
+      <data key="label">以 ISO 100 为标定基准</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:reflective_metering">
+      <data key="label">反射式测光或场景亮度已知</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:no_nd">
+      <data key="label">未使用 ND 等减光滤镜</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:no_comp">
+      <data key="label">未使用曝光补偿</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:iso_arithmetic">
+      <data key="label">ISO 使用算术标度而不是对数标度</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:iso_base100">
+      <data key="label">以 ISO 100 为基准</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:same_light">
+      <data key="label">同一场景亮度</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:same_lens">
+      <data key="label">相同镜头与透光率</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:no_reciprocity">
+      <data key="label">忽略倒易律失效</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:no_filter">
+      <data key="label">无滤镜且闪光比例不变</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:sunny_frontlit">
+      <data key="label">中纬度晴天且主体正面受光</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:sunny_f16">
+      <data key="label">光圈设定为 f/16</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:no_special_reflection">
+      <data key="label">无雪地、沙滩等异常高反射环境</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:sunny_time_window">
+      <data key="label">日出后约两小时至日落前约两小时</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:direct_flash">
+      <data key="label">闪光灯直打且无跳闪</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:flash_full_power">
+      <data key="label">闪光灯全功率输出</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:fixed_zoom">
+      <data key="label">变焦与覆盖角同 GN 标定一致</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:no_modifier">
+      <data key="label">无柔光罩、滤色片等附件</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:flash_iso_ref">
+      <data key="label">GN 与拍摄 ISO 匹配</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:ambient_ignored">
+      <data key="label">环境光可忽略</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:same_flash">
+      <data key="label">同一闪光灯与同一输出功率</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:flash_iso_range">
+      <data key="label">两个 ISO 均在闪光灯支持范围内</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:thin_lens">
+      <data key="label">近轴薄透镜近似</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:coc_given">
+      <data key="label">CoC 由使用者显式给定</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:no_diffraction">
+      <data key="label">忽略衍射与镜头不对称</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:s_less_H">
+      <data key="label">对焦距离 s 小于超焦距 H</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:s_greater_f">
+      <data key="label">对焦距离 s 大于焦距 f</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:finite_far">
+      <data key="label">远界为有限值；s=H 时远界趋于无穷</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:no_breathing">
+      <data key="label">忽略镜头呼吸与主平面间距</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:rectilinear">
+      <data key="label">直线投影镜头，非鱼眼</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:same_units">
+      <data key="label">W 与 f 使用相同长度单位</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:no_distortion">
+      <data key="label">忽略畸变</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:nd_uniform">
+      <data key="label">ND 滤镜均匀且垂直入射</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:factor_ge_2">
+      <data key="label">倍率 factor 不小于 2</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:factor_is_ratio">
+      <data key="label">factor 是透光率倒数，不是密度值</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:aperture_iso_fixed">
+      <data key="label">光圈与 ISO 保持不变</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:no_flash_mix">
+      <data key="label">没有闪光比例变化</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:circular_aperture">
+      <data key="label">圆形光孔</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:aberration_free">
+      <data key="label">无显著像差</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:far_field">
+      <data key="label">远场衍射近似</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:lambda_unit">
+      <data key="label">波长使用 μm，结果同为 μm</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:m_nonnegative">
+      <data key="label">放大倍率 m 不小于 0</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:ignore_pupil">
+      <data key="label">忽略瞳孔放大率差异与镜头不对称</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:crop_diagonal">
+      <data key="label">裁切系数按传感器对角线计算</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:same_diagonal_fov">
+      <data key="label">保持相同对角线视场角</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:same_framing_coc">
+      <data key="label">相同取景范围、输出尺寸与 CoC 判据</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="COND:equivalent_not_actual">
+      <data key="label">等效光圈不表示物理光圈或单位面积曝光改变</data>
+      <data key="type">CONDITION</data>
+      <data key="confidence">0.95</data>
+    </node>
+    <node id="SOURCE:P03">
+      <data key="label">手册第3页 · 2.1 EV100 曝光值</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P04">
+      <data key="label">手册第4页 · 2.2 EV_ISO 与感光度扩展</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P05">
+      <data key="label">手册第5页 · 2.3 等效曝光时间</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P06">
+      <data key="label">手册第6页 · 2.4 阳光十六法则</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P07">
+      <data key="label">手册第7页 · 2.5 闪光指数与光圈</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P08">
+      <data key="label">手册第8页 · 2.6 闪光指数的 ISO 换算</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P09">
+      <data key="label">手册第9页 · 3.1 超焦距</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P10">
+      <data key="label">手册第10页 · 3.2 景深近界</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P11">
+      <data key="label">手册第11页 · 3.3 景深远界</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P12">
+      <data key="label">手册第12页 · 3.4 景深总深</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P13">
+      <data key="label">手册第13页 · 3.5 横向放大倍率</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P14">
+      <data key="label">手册第14页 · 3.6 水平视场角</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P15">
+      <data key="label">手册第15页 · 4.1 ND 滤镜档位</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P16">
+      <data key="label">手册第16页 · 4.2 曝光补偿后的快门</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P17">
+      <data key="label">手册第17页 · 5.1 艾里斑直径</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P18">
+      <data key="label">手册第18页 · 5.2 微距有效光圈</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+    <node id="SOURCE:P19">
+      <data key="label">手册第19页 · 6.1 裁切画幅下的等效焦距与等效光圈</data>
+      <data key="type">SOURCE</data>
+      <data key="confidence">0.99</data>
+    </node>
+
+    <edge source="FORMULA:ev100" target="SOURCE:P03">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:ev100" target="VAR:N:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:N:f-number" target="UNIT:f-number">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:ev100" target="VAR:t:s">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:t:s" target="UNIT:s">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:ev100" target="VAR:EV100:EV">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:EV100:EV" target="UNIT:EV">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:ev100" target="UNIT:EV">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:ev100" target="COND:std_iso100">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:ev100" target="COND:reflective_metering">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:ev100" target="COND:no_nd">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:ev100" target="COND:no_comp">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:ev_iso" target="SOURCE:P04">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:ev_iso" target="VAR:EV100:EV">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:ev_iso" target="VAR:ISO:ISO">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:ISO:ISO" target="UNIT:ISO">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:ev_iso" target="VAR:EV_ISO:EV">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:EV_ISO:EV" target="UNIT:EV">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:ev_iso" target="UNIT:EV">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:ev_iso" target="COND:iso_arithmetic">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:ev_iso" target="COND:iso_base100">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:ev_iso" target="COND:no_comp">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="SOURCE:P05">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="VAR:t1:s">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:t1:s" target="UNIT:s">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="VAR:N1:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:N1:f-number" target="UNIT:f-number">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="VAR:ISO1:ISO">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:ISO1:ISO" target="UNIT:ISO">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="VAR:N2:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:N2:f-number" target="UNIT:f-number">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="VAR:ISO2:ISO">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:ISO2:ISO" target="UNIT:ISO">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="VAR:t2:s">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:t2:s" target="UNIT:s">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="UNIT:s">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="COND:same_light">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="COND:same_lens">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="COND:no_reciprocity">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="COND:no_filter">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:sunny16" target="SOURCE:P06">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:sunny16" target="VAR:ISO:ISO">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:sunny16" target="VAR:t:s">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:sunny16" target="UNIT:s">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:sunny16" target="COND:sunny_frontlit">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:sunny16" target="COND:sunny_f16">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:sunny16" target="COND:no_special_reflection">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:sunny16" target="COND:sunny_time_window">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="SOURCE:P07">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="VAR:GN:m">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:GN:m" target="UNIT:m">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="VAR:d:m">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:d:m" target="UNIT:m">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="VAR:N:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="UNIT:f-number">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="COND:direct_flash">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="COND:flash_full_power">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="COND:fixed_zoom">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="COND:no_modifier">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="COND:flash_iso_ref">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="COND:ambient_ignored">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="SOURCE:P08">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="VAR:GN1:m">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:GN1:m" target="UNIT:m">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="VAR:ISO1:ISO">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="VAR:ISO2:ISO">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="VAR:GN2:m">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:GN2:m" target="UNIT:m">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="UNIT:m">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="COND:same_flash">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="COND:fixed_zoom">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="COND:direct_flash">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="COND:flash_iso_range">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="SOURCE:P09">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="VAR:f:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:f:mm" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="VAR:N:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="VAR:c:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:c:mm" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="VAR:H:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:H:mm" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="COND:thin_lens">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="COND:focus_infinity">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="COND:coc_given">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="COND:no_diffraction">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="SOURCE:P10">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="VAR:f:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="VAR:s:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:s:mm" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="VAR:H:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="VAR:N:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="VAR:c:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="VAR:Dn:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:Dn:mm" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="COND:thin_lens">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="COND:s_less_H">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="COND:s_greater_f">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="COND:coc_given">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="SOURCE:P11">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="VAR:f:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="VAR:s:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="VAR:H:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="VAR:N:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="VAR:c:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="VAR:Df:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:Df:mm" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="COND:thin_lens">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="COND:s_less_H">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="COND:finite_far">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="SOURCE:P12">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="VAR:f:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="VAR:s:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="VAR:H:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="VAR:N:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="VAR:c:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="VAR:DOF:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:DOF:mm" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="COND:thin_lens">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="COND:s_less_H">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="COND:finite_far">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="COND:coc_given">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:magnification" target="SOURCE:P13">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:magnification" target="VAR:f:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:magnification" target="VAR:s:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:magnification" target="VAR:m:dimensionless">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:m:dimensionless" target="UNIT:dimensionless">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:magnification" target="UNIT:dimensionless">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:magnification" target="COND:thin_lens">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:magnification" target="COND:s_greater_f">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:magnification" target="COND:no_breathing">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:fov" target="SOURCE:P14">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:fov" target="VAR:W:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:W:mm" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:fov" target="VAR:f:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:fov" target="VAR:FOV:rad">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:FOV:rad" target="UNIT:rad">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:fov" target="UNIT:rad">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:fov" target="COND:rectilinear">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:fov" target="COND:focus_infinity">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:fov" target="COND:same_units">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:fov" target="COND:no_distortion">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:nd_filter" target="SOURCE:P15">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:nd_filter" target="VAR:factor:dimensionless">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:factor:dimensionless" target="UNIT:dimensionless">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:nd_filter" target="VAR:stops:EV">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:stops:EV" target="UNIT:EV">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:nd_filter" target="UNIT:EV">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:nd_filter" target="COND:nd_uniform">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:nd_filter" target="COND:factor_ge_2">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:nd_filter" target="COND:factor_is_ratio">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="SOURCE:P16">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="VAR:t_base:s">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:t_base:s" target="UNIT:s">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="VAR:EC:EV">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:EC:EV" target="UNIT:EV">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="VAR:t_new:s">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:t_new:s" target="UNIT:s">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="UNIT:s">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="COND:aperture_iso_fixed">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="COND:same_light">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="COND:no_flash_mix">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="COND:no_reciprocity">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:airy_disk" target="SOURCE:P17">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:airy_disk" target="VAR:lambda_um:um">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:lambda_um:um" target="UNIT:um">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:airy_disk" target="VAR:N:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:airy_disk" target="VAR:d_Airy:um">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:d_Airy:um" target="UNIT:um">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:airy_disk" target="UNIT:um">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:airy_disk" target="COND:circular_aperture">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:airy_disk" target="COND:aberration_free">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:airy_disk" target="COND:far_field">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:airy_disk" target="COND:lambda_unit">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:macro_aperture" target="SOURCE:P18">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:macro_aperture" target="VAR:N:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:macro_aperture" target="VAR:m:dimensionless">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:macro_aperture" target="VAR:N_eff:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:N_eff:f-number" target="UNIT:f-number">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:macro_aperture" target="UNIT:f-number">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:macro_aperture" target="COND:thin_lens">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:macro_aperture" target="COND:m_nonnegative">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:macro_aperture" target="COND:ignore_pupil">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:crop_focal" target="SOURCE:P19">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:crop_focal" target="VAR:f:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:crop_focal" target="VAR:crop:dimensionless">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:crop:dimensionless" target="UNIT:dimensionless">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:crop_focal" target="VAR:f_eq:mm">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:f_eq:mm" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:crop_focal" target="UNIT:mm">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:crop_focal" target="COND:crop_diagonal">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:crop_focal" target="COND:same_diagonal_fov">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:crop_focal" target="COND:rectilinear">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:crop_aperture" target="SOURCE:P19">
+      <data key="label">CITES</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:crop_aperture" target="VAR:N:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:crop_aperture" target="VAR:crop:dimensionless">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="FORMULA:crop_aperture" target="VAR:N_eq:f-number">
+      <data key="label">HAS_VARIABLE</data>
+      <data key="confidence">0.98</data>
+    </edge>
+    <edge source="VAR:N_eq:f-number" target="UNIT:f-number">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:crop_aperture" target="UNIT:f-number">
+      <data key="label">IN_UNIT</data>
+      <data key="confidence">0.99</data>
+    </edge>
+    <edge source="FORMULA:crop_aperture" target="COND:same_framing_coc">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:crop_aperture" target="COND:crop_diagonal">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:crop_aperture" target="COND:equivalent_not_actual">
+      <data key="label">APPLIES_WHEN</data>
+      <data key="confidence">0.96</data>
+    </edge>
+    <edge source="FORMULA:ev100" target="FORMULA:ev_iso">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:ev100" target="FORMULA:equiv_exposure">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:ev_iso" target="FORMULA:ev100">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="FORMULA:ev100">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:equiv_exposure" target="FORMULA:ev_iso">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:sunny16" target="FORMULA:ev100">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:flash_guide" target="FORMULA:gn_iso">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:gn_iso" target="FORMULA:flash_guide">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="FORMULA:dof_near">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="FORMULA:dof_far">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:hyperfocal" target="FORMULA:dof_total">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="FORMULA:hyperfocal">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="FORMULA:dof_far">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:dof_near" target="FORMULA:dof_total">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="FORMULA:hyperfocal">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="FORMULA:dof_near">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:dof_far" target="FORMULA:dof_total">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="FORMULA:hyperfocal">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="FORMULA:dof_near">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:dof_total" target="FORMULA:dof_far">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:magnification" target="FORMULA:macro_aperture">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:magnification" target="FORMULA:hyperfocal">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:fov" target="FORMULA:crop_focal">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:nd_filter" target="FORMULA:exposure_compensation">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="FORMULA:nd_filter">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:exposure_compensation" target="FORMULA:ev100">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:airy_disk" target="FORMULA:macro_aperture">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:macro_aperture" target="FORMULA:magnification">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:macro_aperture" target="FORMULA:airy_disk">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:crop_focal" target="FORMULA:crop_aperture">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:crop_focal" target="FORMULA:fov">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:crop_aperture" target="FORMULA:crop_focal">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+    <edge source="FORMULA:crop_aperture" target="FORMULA:hyperfocal">
+      <data key="label">RELATED_TO</data>
+      <data key="confidence">0.82</data>
+    </edge>
+  </graph>
+</graphml>

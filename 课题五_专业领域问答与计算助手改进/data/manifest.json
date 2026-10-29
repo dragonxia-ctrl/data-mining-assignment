@@ -1,0 +1,258 @@
+{
+  "generated_at": "2026-10-29T05:59:14+00:00",
+  "python": "3.12.15",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "manual": "data/raw/library/摄影光学与曝光计算资料汇编.md",
+  "files": [
+    {
+      "path": "data/raw/formulas.json",
+      "bytes": 100296,
+      "sha256": "5ab5195e280ea90b637dbaf83c58fae45d257c4f9740af5cb6f60d102e28ccbf"
+    },
+    {
+      "path": "data/raw/library/摄影光学与曝光计算资料汇编.html",
+      "bytes": 53905,
+      "sha256": "9c062485352531e3fc33386accdec37414ca655516a42b32718cb6c2022d2b7d"
+    },
+    {
+      "path": "data/raw/library/摄影光学与曝光计算资料汇编.md",
+      "bytes": 42199,
+      "sha256": "33ef16c1fab3c4bf53f24c1fd46cda1be60df54508e458012cbf09ab3c4a6b72"
+    },
+    {
+      "path": "data/raw/library/摄影光学与曝光计算资料汇编.pdf",
+      "bytes": 801190,
+      "sha256": "28197278192ff6fad1683c2ed6a72350ad54c6cf5e7239c3b496fea500e10f27"
+    },
+    {
+      "path": "data/raw/sources.json",
+      "bytes": 11261,
+      "sha256": "314d20dfe48f7885f5c31b01fb401bc4459ada3939087788547dbeccd2b881e4"
+    },
+    {
+      "path": "eval/ablation_report.md",
+      "bytes": 1931,
+      "sha256": "e0c919867f21cdcc9e1b92756026ece948cc6005cf509a43113a4e6c7d178559"
+    },
+    {
+      "path": "eval/ablation_results.json",
+      "bytes": 20982,
+      "sha256": "574a3cf666aa5172aab73da6861b79f14b728ab605ebf6fc945abccd73cff243"
+    },
+    {
+      "path": "eval/build_challenge_set.py",
+      "bytes": 4557,
+      "sha256": "5494d191eef381bc626b57ae352974cc007b0788beda28bf7bc72e36a5a45693"
+    },
+    {
+      "path": "eval/build_eval_set.py",
+      "bytes": 17304,
+      "sha256": "9d2370c85c18d380ab3c9123efd59f0e31817cda9006ccd993c6e1fe76ad2da7"
+    },
+    {
+      "path": "eval/challenge_questions.jsonl",
+      "bytes": 8555,
+      "sha256": "9bce84529d6d6647d88e6eaced347047d1a0e1290285ec98326b4efafbc2172b"
+    },
+    {
+      "path": "eval/challenge_report.md",
+      "bytes": 3711,
+      "sha256": "1972b316b10a4d6732339e2c697d036b3a8f8b6eb7850c29163a58a90da82875"
+    },
+    {
+      "path": "eval/challenge_results.json",
+      "bytes": 50993,
+      "sha256": "7e678a48359126ffff1640321d7108be27b9de8278079652b3d370f8046292f1"
+    },
+    {
+      "path": "eval/expected.py",
+      "bytes": 4869,
+      "sha256": "b31692b4f3f1f721d29643ecec5d1a2fb714684daa84770692d429b9dc31191d"
+    },
+    {
+      "path": "eval/llm_report.md",
+      "bytes": 1815,
+      "sha256": "24e667532923649378ab6e0b039a97ec45db42802c4fd1ae53c2b04e48f42858"
+    },
+    {
+      "path": "eval/llm_results.json",
+      "bytes": 345577,
+      "sha256": "20e148a00dacb4b67ff021b4eb75b2f34264370edba488c5d369df13d847fdc9"
+    },
+    {
+      "path": "eval/per_question.csv",
+      "bytes": 9841,
+      "sha256": "73ef2d3816799f53ea6c7edc847d09aade2133b5420f73fc09bfd67327fa7e14"
+    },
+    {
+      "path": "eval/questions.jsonl",
+      "bytes": 19998,
+      "sha256": "183ac79211aa69344cc934903ac904ef57f1a99dc8610991b07a7cd8db9638ee"
+    },
+    {
+      "path": "eval/questions_meta.json",
+      "bytes": 356,
+      "sha256": "a5890d63dca09b5ea4bec60c2027344c76b6e4d0776f7360069a340451abbdb7"
+    },
+    {
+      "path": "eval/report.md",
+      "bytes": 5360,
+      "sha256": "48cf5fbfe76b045b82858651242f3fada023a74da63d1e5eafa368840afa7b92"
+    },
+    {
+      "path": "eval/results.json",
+      "bytes": 374749,
+      "sha256": "9b0973d5c763512e4898ad55702c7d45e8484e01428c9ac3585aaf13b59fc8fd"
+    },
+    {
+      "path": "eval/retrieval_report.md",
+      "bytes": 1290,
+      "sha256": "42d817a22ae1bef605bc5098b33e5377b5f18286a4ed7fd766fb4b041990ece6"
+    },
+    {
+      "path": "eval/retrieval_results.json",
+      "bytes": 47793,
+      "sha256": "e0fcfbf4fee6aa8016bc83f457db7bc338f9aadc1510d854f038cffee5ea5373"
+    },
+    {
+      "path": "eval/robustness_report.md",
+      "bytes": 869,
+      "sha256": "8eb39f51fc05a027236848c8cdad7a3ccca747813dfd62f6b1ec3217fd376ac7"
+    },
+    {
+      "path": "eval/robustness_results.json",
+      "bytes": 565048,
+      "sha256": "f1870ab39f42ec8d4b1c732337b908b32069c6c330a781a76a35c4d8e7a8de1e"
+    },
+    {
+      "path": "eval/run_ablation.py",
+      "bytes": 5704,
+      "sha256": "6455c3da72e60c8543af7187427eb7e118c8fe0e67675c2019b18db95e31b5c6"
+    },
+    {
+      "path": "eval/run_challenge.py",
+      "bytes": 3864,
+      "sha256": "e1712ad8f00e99e406542f007e21143e09a878d68caa91c40bb44eda153fb42f"
+    },
+    {
+      "path": "eval/run_eval.py",
+      "bytes": 32272,
+      "sha256": "77bc1966cbbf162af1426c694ee8bf3cdd71cd5d9ce58a8fb498d1d0593b27ca"
+    },
+    {
+      "path": "eval/run_llm_baseline.py",
+      "bytes": 13457,
+      "sha256": "9089a0bd90af27a348a0fdc3437cad818f99c2f672cfd231973d78713999b20e"
+    },
+    {
+      "path": "eval/run_retrieval_eval.py",
+      "bytes": 7749,
+      "sha256": "add9bdf42f5f3c7e11d8737b70926235c1bcb167f15d45f5c161a704e80b2b10"
+    },
+    {
+      "path": "eval/run_robustness.py",
+      "bytes": 6273,
+      "sha256": "00572d0852e1903c608e5df513b59e49cc7f408d7aa2e8f68e5ed98f5101a3fc"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/agent.py",
+      "bytes": 24056,
+      "sha256": "8316358a6b0af11641fd3871650bb3d763fdad840fd5c42cec0f105804f6ce47"
+    },
+    {
+      "path": "src/batch.py",
+      "bytes": 6946,
+      "sha256": "2a0111331b90c8cfc9d713ecb25ff0cbc5e57756c2911996128a32f6a50d189d"
+    },
+    {
+      "path": "src/calc.py",
+      "bytes": 22945,
+      "sha256": "80ca733edd5bfde5fd130fd702f561050411ccc9cb2e415cd1606a98dfe7f30c"
+    },
+    {
+      "path": "src/cli.py",
+      "bytes": 27117,
+      "sha256": "afd7a8b988d2d437b18022fbc264e13dc32032383414ddb1f6789301e39e2ca4"
+    },
+    {
+      "path": "src/config.py",
+      "bytes": 3450,
+      "sha256": "c910fc1ff44b7835fb023c0cd08b6df0f0f5ceefdc6f7abe43a4a212a9420a21"
+    },
+    {
+      "path": "src/extract.py",
+      "bytes": 21973,
+      "sha256": "53df9c914dfbc6fb65979aadba4c1615d936fc659372d0a614fccd95eb192d3f"
+    },
+    {
+      "path": "src/jsonutil.py",
+      "bytes": 1352,
+      "sha256": "a1c688663c9fb3546d8c2896415a445846131b57dd23b1b8736bbe553de5de4a"
+    },
+    {
+      "path": "src/llm.py",
+      "bytes": 14368,
+      "sha256": "6fec0237add10766a51ab8ba2b57037508d66b94d863ee2af1dfd31f9bdcc659"
+    },
+    {
+      "path": "src/parser.py",
+      "bytes": 53766,
+      "sha256": "ea737387f41f5a1c1d0de75c691d10eed05b58cd1d8d4689346efb2192300254"
+    },
+    {
+      "path": "src/pipeline.py",
+      "bytes": 452,
+      "sha256": "5952201fe7180671eeaa89803b555a9a1178ca0e799e336d6d1628294265ed87"
+    },
+    {
+      "path": "src/render.py",
+      "bytes": 14474,
+      "sha256": "d1e3c9ddf3fddbd4a5db52ba0c49f8ca4211ac76391ebaac2fba566a4e4105aa"
+    },
+    {
+      "path": "src/retrieval.py",
+      "bytes": 11045,
+      "sha256": "8ab0e93910b730c95e11ab289605868a41ee5c58eb172ec18f180f1f08808673"
+    },
+    {
+      "path": "src/semantica_kb.py",
+      "bytes": 38890,
+      "sha256": "5c85e572ef88d2196db5d9c3f885e59047af2358e68d545124a13ecdfadcc7c6"
+    },
+    {
+      "path": "src/services.py",
+      "bytes": 39908,
+      "sha256": "ca9247c59dc63fc0f0da93290ef82d7762770bebaa663e4d09b5a8fd4f2cbc61"
+    },
+    {
+      "path": "src/session.py",
+      "bytes": 1405,
+      "sha256": "e743504b28bc48b42de1960e8a454ebb8fccff3833431f0e56a5a8cd1aa0339f"
+    },
+    {
+      "path": "src/solver.py",
+      "bytes": 23159,
+      "sha256": "4fff38cd635b127cf3e2524569ffe9e4b14c1311f4fbfe441697c17a124f03c7"
+    },
+    {
+      "path": "src/store.py",
+      "bytes": 6238,
+      "sha256": "61cc365f26be89cc4617a9aac0075189bc1a392e8e8a358d673796e2b239427b"
+    },
+    {
+      "path": "src/units.py",
+      "bytes": 9826,
+      "sha256": "fdecff42f541909d30ad23184ab3e7d56b808ca0c79040a4ea2c65e012f7ad71"
+    },
+    {
+      "path": "src/verify.py",
+      "bytes": 9937,
+      "sha256": "7c09d5c163cca78e4b3542d8b280d5af83a6f1b0ccd5420718aa948eb4e29177"
+    }
+  ]
+}

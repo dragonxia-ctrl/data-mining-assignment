@@ -1,0 +1,45 @@
+test_exposure_card_and_manual_are_consistent (test_calc.TestFormulaData.test_exposure_card_and_manual_are_consistent) ... ok
+test_formula_cards_complete (test_calc.TestFormulaData.test_formula_cards_complete) ... ok
+test_manual_is_marked_synthetic (test_calc.TestFormulaData.test_manual_is_marked_synthetic) ... ok
+test_manual_quotes_exist (test_calc.TestFormulaData.test_manual_quotes_exist) ... ok
+test_required_formula_coverage (test_calc.TestFormulaData.test_required_formula_coverage) ... ok
+test_ast_injection_rejected (test_calc.TestSafeEvaluator.test_ast_injection_rejected) ... ok
+test_condition_nd_factor_range_and_magnification (test_calc.TestSafeEvaluator.test_condition_nd_factor_range_and_magnification) ... ok
+test_condition_s_less_h (test_calc.TestSafeEvaluator.test_condition_s_less_h) ... ok
+test_dof_near_far_total_and_derived_h (test_calc.TestSafeEvaluator.test_dof_near_far_total_and_derived_h) ... ok
+test_ev100_formula (test_calc.TestSafeEvaluator.test_ev100_formula) ... ok
+test_exposure_compensation_positive_ec_extends_shutter (test_calc.TestSafeEvaluator.test_exposure_compensation_positive_ec_extends_shutter) ... ok
+test_expression_whitelist_functions (test_calc.TestSafeEvaluator.test_expression_whitelist_functions) ... ok
+test_fov_output_unit_conversion (test_calc.TestSafeEvaluator.test_fov_output_unit_conversion) ... ok
+test_hyperfocal (test_calc.TestSafeEvaluator.test_hyperfocal) ... ok
+test_length_and_time_unit_conversion (test_calc.TestSafeEvaluator.test_length_and_time_unit_conversion) ... ok
+test_missing_parameter_raises (test_calc.TestSafeEvaluator.test_missing_parameter_raises) ... ok
+test_range_validation (test_calc.TestSafeEvaluator.test_range_validation) ... ok
+test_answer_contains_required_sections (test_services.TestAssistantService.test_answer_contains_required_sections) ... ok
+test_concept_answer_uses_manual_quote (test_services.TestAssistantService.test_concept_answer_uses_manual_quote) ... ok
+test_crop_focal_unit_trap_cm (test_services.TestAssistantService.test_crop_focal_unit_trap_cm) ... ok
+test_dof_total_unit_trap_m_to_mm (test_services.TestAssistantService.test_dof_total_unit_trap_m_to_mm) ... ok
+test_equivalent_exposure (test_services.TestAssistantService.test_equivalent_exposure) ... ok
+test_ev100_numeric_answer_and_page (test_services.TestAssistantService.test_ev100_numeric_answer_and_page) ... ok
+test_ev_iso_numeric_answer (test_services.TestAssistantService.test_ev_iso_numeric_answer) ... ok
+test_every_formula_has_page_and_provenance (test_services.TestAssistantService.test_every_formula_has_page_and_provenance) ... ok
+test_explain_variable (test_services.TestAssistantService.test_explain_variable) ... ok
+test_exposure_compensation_positive_ec_end_to_end (test_services.TestAssistantService.test_exposure_compensation_positive_ec_end_to_end) ... ok
+test_flash_guide (test_services.TestAssistantService.test_flash_guide) ... ok
+test_formula_detail_graph_and_provenance (test_services.TestAssistantService.test_formula_detail_graph_and_provenance) ... ok
+test_formula_query_crop_aperture (test_services.TestAssistantService.test_formula_query_crop_aperture) ... ok
+test_gn_iso_retrieval_does_not_pick_flash_guide (test_services.TestAssistantService.test_gn_iso_retrieval_does_not_pick_flash_guide) ... ok
+test_hyperfocal_numeric (test_services.TestAssistantService.test_hyperfocal_numeric) ... ok
+test_incompatible_unit_refused (test_services.TestAssistantService.test_incompatible_unit_refused) ... ok
+test_invalid_zero_aperture_refused (test_services.TestAssistantService.test_invalid_zero_aperture_refused) ... ok
+test_list_and_compare_formulas (test_services.TestAssistantService.test_list_and_compare_formulas) ... ok
+test_missing_coc_no_default (test_services.TestAssistantService.test_missing_coc_no_default) ... ok
+test_missing_focus_distance_follow_up (test_services.TestAssistantService.test_missing_focus_distance_follow_up) ... ok
+test_out_of_kb_refusal_has_no_fabricated_source (test_services.TestAssistantService.test_out_of_kb_refusal_has_no_fabricated_source) ... ok
+test_requested_output_unit_cm (test_services.TestAssistantService.test_requested_output_unit_cm) ... ok
+test_sunny16 (test_services.TestAssistantService.test_sunny16) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.543s
+
+OK

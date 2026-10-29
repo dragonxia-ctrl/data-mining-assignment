@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ev100",
+    "name": "EV100 曝光值",
+    "display": "EV100 = log2(N² / t)",
+    "output_symbol": "EV100",
+    "page": 3,
+    "section": "2.1 曝光值 EV 的定义",
+    "category": "曝光",
+    "unit": "EV"
+  },
+  {
+    "id": "ev_iso",
+    "name": "EV_ISO 与 ISO 扩展",
+    "display": "EV_ISO = EV100 + log2(ISO / 100)",
+    "output_symbol": "EV_ISO",
+    "page": 4,
+    "section": "2.2 EV_ISO 与感光度扩展",
+    "category": "曝光",
+    "unit": "EV"
+  },
+  {
+    "id": "ev_luminance",
+    "name": "EV 与场景亮度",
+    "display": "L = 2^EV100 × K / 100",
+    "output_symbol": "L",
+    "page": 5,
+    "section": "2.3 EV 与场景亮度",
+    "category": "曝光",
+    "unit": "cd/m2"
+  },
+  {
+    "id": "equiv_exposure",
+    "name": "等效曝光时间",
+    "display": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+    "output_symbol": "t2",
+    "page": 6,
+    "section": "2.4 等效曝光",
+    "category": "曝光",
+    "unit": "s"
+  },
+  {
+    "id": "sunny16",
+    "name": "阳光十六法则",
+    "display": "t = 1 / ISO",
+    "output_symbol": "t",
+    "page": 7,
+    "section": "2.5 阳光十六法则",
+    "category": "曝光",
+    "unit": "s"
+  },
+  {
+    "id": "exposure_compensation",
+    "name": "曝光补偿后的快门",
+    "display": "t_new = t_base × 2^EC",
+    "output_symbol": "t_new",
+    "page": 8,
+    "section": "2.6 曝光补偿",
+    "category": "曝光",
+    "unit": "s"
+  },
+  {
+    "id": "nd_filter",
+    "name": "ND 倍率换算档位",
+    "display": "stops = log2(factor)",
+    "output_symbol": "stops",
+    "page": 9,
+    "section": "3.1 ND 滤镜：倍率与档位",
+    "category": "滤镜",
+    "unit": "EV"
+  },
+  {
+    "id": "nd_density",
+    "name": "ND 光学密度换算档位",
+    "display": "stops = OD / log10(2)",
+    "output_symbol": "stops",
+    "page": 10,
+    "section": "3.2 ND 滤镜：光学密度与档位",
+    "category": "滤镜",
+    "unit": "EV"
+  },
+  {
+    "id": "nd_time",
+    "name": "ND 后的快门时间",
+    "display": "t_new = t_base × factor",
+    "output_symbol": "t_new",
+    "page": 11,
+    "section": "3.3 ND 后的快门与多片叠加",
+    "category": "滤镜",
+    "unit": "s"
+  },
+  {
+    "id": "nd_stacked",
+    "name": "ND 档位叠加",
+    "display": "stops_total = stops1 + stops2",
+    "output_symbol": "stops_total",
+    "page": 11,
+    "section": "3.3 ND 后的快门与多片叠加",
+    "category": "滤镜",
+    "unit": "EV"
+  },
+  {
+    "id": "nd_stacked_factor",
+    "name": "ND 倍率叠加",
+    "display": "stops_total = log2(factor1 × factor2)",
+    "output_symbol": "stops_total",
+    "page": 11,
+    "section": "3.3 ND 后的快门与多片叠加",
+    "category": "滤镜",
+    "unit": "EV"
+  },
+  {
+    "id": "flash_guide",
+    "name": "闪光指数与光圈",
+    "display": "N = GN / d",
+    "output_symbol": "N",
+    "page": 12,
+    "section": "4.1 闪光指数与光圈",
+    "category": "闪光",
+    "unit": "f-number"
+  },
+  {
+    "id": "gn_iso",
+    "name": "闪光指数的 ISO 换算",
+    "display": "GN2 = GN1 × sqrt(ISO2 / ISO1)",
+    "output_symbol": "GN2",
+    "page": 13,
+    "section": "4.2 闪光指数的 ISO 与功率换算",
+    "category": "闪光",
+    "unit": "m"
+  },
+  {
+    "id": "flash_power",
+    "name": "闪光指数的功率换算",
+    "display": "GN2 = GN1 × sqrt(P2 / P1)",
+    "output_symbol": "GN2",
+    "page": 13,
+    "section": "4.2 闪光指数的 ISO 与功率换算",
+    "category": "闪光",
+    "unit": "m"
+  },
+  {
+    "id": "inverse_square",
+    "name": "平方反比与照度",
+    "display": "E2 = E1 × (d1 / d2)²",
+    "output_symbol": "E2",
+    "page": 14,
+    "section": "4.3 平方反比与闪光衰减",
+    "category": "闪光",
+    "unit": "lux"
+  },
+  {
+    "id": "camera_shake",
+    "name": "安全快门",
+    "display": "t_min = 1 / (f × crop)",
+    "output_symbol": "t_min",
+    "page": 15,
+    "section": "5.1 安全快门与 500 法则",
+    "category": "拍摄",
+    "unit": "s"
+  },
+  {
+    "id": "astro_500",
+    "name": "星空 500 法则",
+    "display": "t_max = 500 / (f × crop)",
+    "output_symbol": "t_max",
+    "page": 15,
+    "section": "5.1 安全快门与 500 法则",
+    "category": "拍摄",
+    "unit": "s"
+  },
+  {
+    "id": "hyperfocal",
+    "name": "超焦距",
+    "display": "H = f² / (N × c) + f",
+    "output_symbol": "H",
+    "page": 16,
+    "section": "6.1 超焦距",
+    "category": "景深",
+    "unit": "mm"
+  },
+  {
+    "id": "dof_near",
+    "name": "景深近界",
+    "display": "Dn 由 H、s、f 计算",
+    "output_symbol": "Dn",
+    "page": 17,
+    "section": "6.2 景深近界",
+    "category": "景深",
+    "unit": "mm"
+  },
+  {
+    "id": "dof_far",
+    "name": "景深远界",
+    "display": "Df 由 H、s、f 计算",
+    "output_symbol": "Df",
+    "page": 18,
+    "section": "6.3 景深远界",
+    "category": "景深",
+    "unit": "mm"
+  },
+  {
+    "id": "dof_total",
+    "name": "景深总深",
+    "display": "DOF 由 H、s、f 计算",
+    "output_symbol": "DOF",
+    "page": 19,
+    "section": "6.4 景深总深",
+    "category": "景深",
+    "unit": "mm"
+  },
+  {
+    "id": "coc_diagonal",
+    "name": "容许弥散圆（画幅对角线）",
+    "display": "c = d_sensor / 1500",
+    "output_symbol": "c",
+    "page": 20,
+    "section": "6.5 容许弥散圆与画幅",
+    "category": "景深",
+    "unit": "mm"
+  },
+  {
+    "id": "magnification",
+    "name": "横向放大倍率",
+    "display": "m = f / (s − f)",
+    "output_symbol": "m",
+    "page": 21,
+    "section": "7.1 横向放大倍率",
+    "category": "微距",
+    "unit": "dimensionless"
+  },
+  {
+    "id": "macro_dof",
+    "name": "微距景深",
+    "display": "DOF_macro ≈ 2 × N × c × (1 + m) / m²",
+    "output_symbol": "DOF_macro",
+    "page": 22,
+    "section": "7.2 微距景深",
+    "category": "微距",
+    "unit": "mm"
+  },
+  {
+    "id": "macro_aperture",
+    "name": "微距有效光圈",
+    "display": "N_eff = N × (1 + m)",
+    "output_symbol": "N_eff",
+    "page": 23,
+    "section": "7.3 微距有效光圈",
+    "category": "微距",
+    "unit": "f-number"
+  },
+  {
+    "id": "bellows_factor",
+    "name": "皮腔曝光倍率",
+    "display": "factor = (1 + m)²",
+    "output_symbol": "factor",
+    "page": 24,
+    "section": "7.4 皮腔伸出与曝光补偿",
+    "category": "微距",
+    "unit": "dimensionless"
+  },
+  {
+    "id": "fov",
+    "name": "水平视场角",
+    "display": "FOV = 2 × atan(W / (2f))",
+    "output_symbol": "FOV",
+    "page": 25,
+    "section": "8.1 水平视场角",
+    "category": "画幅",
+    "unit": "deg"
+  },
+  {
+    "id": "crop_focal",
+    "name": "裁切等效焦距",
+    "display": "f_eq = f × crop",
+    "output_symbol": "f_eq",
+    "page": 26,
+    "section": "8.2 裁切画幅下的等效焦距与等效光圈",
+    "category": "画幅",
+    "unit": "mm"
+  },
+  {
+    "id": "crop_aperture",
+    "name": "裁切等效光圈",
+    "display": "N_eq = N × crop",
+    "output_symbol": "N_eq",
+    "page": 26,
+    "section": "8.2 裁切画幅下的等效焦距与等效光圈",
+    "category": "画幅",
+    "unit": "f-number"
+  },
+  {
+    "id": "airy_disk",
+    "name": "艾里斑直径",
+    "display": "d_Airy = 2.44 × λ × N",
+    "output_symbol": "d_Airy",
+    "page": 27,
+    "section": "9.1 艾里斑直径",
+    "category": "衍射",
+    "unit": "um"
+  },
+  {
+    "id": "diffraction_limit",
+    "name": "衍射极限光圈",
+    "display": "N_limit = c / (2.44 × λ)",
+    "output_symbol": "N_limit",
+    "page": 28,
+    "section": "9.2 衍射极限光圈",
+    "category": "衍射",
+    "unit": "f-number"
+  },
+  {
+    "id": "ev_difference",
+    "name": "曝光值差",
+    "display": "ΔEV = EV2 − EV1",
+    "output_symbol": "delta_EV",
+    "page": 3,
+    "section": "2.1.1 曝光值差",
+    "category": "曝光",
+    "unit": "EV"
+  }
+]

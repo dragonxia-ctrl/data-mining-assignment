@@ -1,0 +1,2 @@
+{"started": "2026-10-27T21:53:17", "query": "程序设计竞赛报名需要什么材料？", "step": 1, "tool": "search_notices", "arguments": {"query": "程序设计竞赛报名", "top_k": 3}, "timestamp": "2026-10-27T21:53:17", "ok": true, "result_summary": [{"notice_id": "p01", "title": "关于举办2026年校园程序设计竞赛的通知", "score": 59.547}]}
+{"started": "2026-10-27T21:53:17", "query": "程序设计竞赛报名需要什么材料？", "step": 2, "tool": "notice_detail", "arguments": {"key": "p01"}, "timestamp": "2026-10-27T21:53:17", "ok": true, "result_summary": {"notice_id": "p01", "title": "关于举办2026年校园程序设计竞赛的通知", "provenance": 8}}

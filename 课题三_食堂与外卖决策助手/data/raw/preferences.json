@@ -1,0 +1,12 @@
+{
+  "user_id": "demo-user",
+  "synthetic": true,
+  "allergens": ["花生"],
+  "avoid_ingredients": ["香菜"],
+  "spicy_tolerance": 1,
+  "budget": 15.0,
+  "goals": ["清淡", "高蛋白"],
+  "disliked_tags": [],
+  "allow_unknown_allergens": false,
+  "note": "合成偏好档案，仅用于课程演示。过敏与忌口必须由使用者本人核对，不能依赖系统猜测。"
+}

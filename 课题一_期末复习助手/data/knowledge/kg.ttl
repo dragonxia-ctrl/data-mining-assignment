@@ -1,0 +1,419 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix semantica: <https://semantica.dev/ns#> .
+
+<https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "线性表" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第1讲_线性表.md" ;
+    <https://semantica.dev/ns#page> "1"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "1.1 从数据元素到线性表" ;
+    <https://semantica.dev/ns#quote> "线性表是最基本、最常用的一种线性结构，它由 n（n≥0）个类型相同的数据元素组成一个有限序列。" .
+
+<https://semantica.dev/ns#%E9%A1%BA%E5%BA%8F%E8%A1%A8> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "顺序表" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第1讲_线性表.md" ;
+    <https://semantica.dev/ns#page> "1"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "1.2 顺序表" ;
+    <https://semantica.dev/ns#quote> "顺序表是线性表的一种顺序存储实现。" .
+
+<https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "链表" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第1讲_线性表.md" ;
+    <https://semantica.dev/ns#page> "1"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "1.3 链表" ;
+    <https://semantica.dev/ns#quote> "链表是线性表的一种链式存储实现。" .
+
+<https://semantica.dev/ns#%E6%A0%88> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "栈" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第2讲_栈与队列.md" ;
+    <https://semantica.dev/ns#page> "2"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "2.1 栈：操作受限的线性表" ;
+    <https://semantica.dev/ns#quote> "栈是后进先出（LIFO）的线性表，只允许在一端进行插入和删除。" .
+
+<https://semantica.dev/ns#%E9%98%9F%E5%88%97> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "队列" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第2讲_栈与队列.md" ;
+    <https://semantica.dev/ns#page> "2"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "2.2 队列：先进先出的线性表" ;
+    <https://semantica.dev/ns#quote> "队列是先进先出（FIFO）的线性表，只允许在队尾插入元素、在队头删除元素。" .
+
+<https://semantica.dev/ns#%E5%BE%AA%E7%8E%AF%E9%98%9F%E5%88%97> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "循环队列" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第2讲_栈与队列.md" ;
+    <https://semantica.dev/ns#page> "2"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "2.3 循环队列" ;
+    <https://semantica.dev/ns#quote> "循环队列是队列的顺序存储结构。" .
+
+<https://semantica.dev/ns#%E9%80%92%E5%BD%92> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "递归" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第2讲_栈与队列.md" ;
+    <https://semantica.dev/ns#page> "2"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "2.4 递归与栈的关系" ;
+    <https://semantica.dev/ns#quote> "递归是函数直接或间接调用自身的一种程序设计方法。" .
+
+<https://semantica.dev/ns#%E6%A0%91> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "树" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第3讲_树与二叉树.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "3.1 树与森林" ;
+    <https://semantica.dev/ns#quote> "树是由 n（n≥0）个结点组成的有限集合。" .
+
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "二叉树" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第3讲_树与二叉树.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "3.2 二叉树与遍历" ;
+    <https://semantica.dev/ns#quote> "二叉树是一种每个结点最多有两个子结点的树结构，两个子结点有左右之分，次序不能颠倒。" .
+
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "二叉搜索树" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第3讲_树与二叉树.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "3.3 二叉搜索树" ;
+    <https://semantica.dev/ns#quote> "二叉搜索树是一种有序二叉树，它对任意结点都满足：左子树中所有关键字小于该结点关键字，右子树中所有关键字大于该结点关键字。" .
+
+<https://semantica.dev/ns#%E5%B9%B3%E8%A1%A1%E4%BA%8C%E5%8F%89%E6%A0%91> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "平衡二叉树" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第3讲_树与二叉树.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "3.4 平衡二叉树" ;
+    <https://semantica.dev/ns#quote> "平衡二叉树是一种高度平衡的二叉搜索树，最常见的是 AVL 树。" .
+
+<https://semantica.dev/ns#%E5%A0%86> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "堆" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第3讲_树与二叉树.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "3.5 堆" ;
+    <https://semantica.dev/ns#quote> "堆是一种完全二叉树，通常用数组存储，并满足堆序性质：大根堆中每个结点都不小于其孩子，小根堆中每个结点都不大于其孩子。" .
+
+<https://semantica.dev/ns#%E6%A3%AE%E6%9E%97> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "森林" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第3讲_树与二叉树.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "3.1 树与森林" ;
+    <https://semantica.dev/ns#quote> "森林是若干棵互不相交的树的集合。" .
+
+<https://semantica.dev/ns#%E9%81%8D%E5%8E%86> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "遍历" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第3讲_树与二叉树.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "3.2 二叉树与遍历" ;
+    <https://semantica.dev/ns#quote> "遍历的时间复杂度为 O(n)，递归实现需要 O(h) 的调用栈空间，h 为树高。" .
+
+<https://semantica.dev/ns#%E5%9B%BE> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "图" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第4讲_图.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "4.1 图的基本概念" ;
+    <https://semantica.dev/ns#quote> "图是由顶点集合和边集合组成的一种非线性结构，记为 G=(V,E)。" .
+
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E7%9F%A9%E9%98%B5> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "邻接矩阵" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第4讲_图.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "4.2 图的存储：邻接矩阵与邻接表" ;
+    <https://semantica.dev/ns#quote> "邻接矩阵是图的一种顺序存储结构，用一个 n×n 的二维数组表示顶点之间是否有边；" .
+
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E8%A1%A8> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "邻接表" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第4讲_图.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "4.2 图的存储：邻接矩阵与邻接表" ;
+    <https://semantica.dev/ns#quote> "邻接表是图的一种链式存储结构，它为每个顶点维护一个边表，保存所有与该顶点相邻的顶点编号及权值。" .
+
+<https://semantica.dev/ns#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "深度优先搜索" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第4讲_图.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "4.3 深度优先搜索与广度优先搜索" ;
+    <https://semantica.dev/ns#quote> "深度优先搜索（DFS）从起点出发，沿着一条路径尽可能深入，遇到已访问顶点或无法继续时回溯。" .
+
+<https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "广度优先搜索" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第4讲_图.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "4.3 深度优先搜索与广度优先搜索" ;
+    <https://semantica.dev/ns#quote> "广度优先搜索（BFS）从起点出发，先访问所有距离为 1 的顶点，再访问距离为 2 的顶点，通常借助队列实现。" .
+
+<https://semantica.dev/ns#%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "拓扑排序" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第4讲_图.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "4.4 连通分量与拓扑排序" ;
+    <https://semantica.dev/ns#quote> "拓扑排序是对有向无环图顶点的一种线性排序，使得每条有向边都从排在前面顶点指向排在后面顶点。" .
+
+<https://semantica.dev/ns#%E8%BF%9E%E9%80%9A%E5%88%86%E9%87%8F> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "连通分量" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第4讲_图.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "4.4 连通分量与拓扑排序" ;
+    <https://semantica.dev/ns#quote> "连通分量是无向图中极大的连通子图。" .
+
+<https://semantica.dev/ns#%E6%9C%80%E5%B0%8F%E7%94%9F%E6%88%90%E6%A0%91> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "最小生成树" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第4讲_图.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "4.5 最小生成树与最短路径" ;
+    <https://semantica.dev/ns#quote> "最小生成树是连通带权无向图的一棵生成树，它包含全部 n 个顶点和 n−1 条边，并使边权总和最小。" .
+
+<https://semantica.dev/ns#%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "最短路径" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第4讲_图.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "4.5 最小生成树与最短路径" ;
+    <https://semantica.dev/ns#quote> "最短路径关注两点之间权值最小的路径。" .
+
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "时间复杂度" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第1讲_线性表.md" ;
+    <https://semantica.dev/ns#page> "1"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "1.4 复杂度分析" ;
+    <https://semantica.dev/ns#quote> "时间复杂度衡量算法运行时间随问题规模增长的趋势，而不是某台机器上的绝对秒数。" .
+
+<https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "空间复杂度" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第1讲_线性表.md" ;
+    <https://semantica.dev/ns#page> "1"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "1.4 复杂度分析" ;
+    <https://semantica.dev/ns#quote> "空间复杂度衡量算法除输入之外额外占用的存储空间。" .
+
+<https://semantica.dev/ns#%E7%A8%B3%E5%AE%9A%E6%80%A7> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "稳定性" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第5讲_排序与查找.md" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "5.1 排序的基本概念与稳定性" ;
+    <https://semantica.dev/ns#quote> "稳定性是排序算法的一种性质，不是评价算法好坏的唯一标准。" .
+
+<https://semantica.dev/ns#%E5%86%92%E6%B3%A1%E6%8E%92%E5%BA%8F> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "冒泡排序" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第5讲_排序与查找.md" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "5.2 冒泡排序、插入排序与选择排序" ;
+    <https://semantica.dev/ns#quote> "冒泡排序反复比较相邻元素，若次序错误就交换，每一趟把当前最大元素“冒”到末尾。" .
+
+<https://semantica.dev/ns#%E6%8F%92%E5%85%A5%E6%8E%92%E5%BA%8F> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "插入排序" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第5讲_排序与查找.md" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "5.2 冒泡排序、插入排序与选择排序" ;
+    <https://semantica.dev/ns#quote> "插入排序把序列看成“已排序区”和“未排序区”，每次取出未排序区的第一个元素，在已排序区从后向前寻找插入位置并移动元素。" .
+
+<https://semantica.dev/ns#%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "选择排序" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第5讲_排序与查找.md" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "5.2 冒泡排序、插入排序与选择排序" ;
+    <https://semantica.dev/ns#quote> "选择排序每一趟从未排序区选出最小元素，与未排序区首位交换，交换距离较远，因此通常不稳定。" .
+
+<https://semantica.dev/ns#%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "快速排序" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第5讲_排序与查找.md" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "5.3 快速排序" ;
+    <https://semantica.dev/ns#quote> "快速排序是一种基于分治的排序算法。" .
+
+<https://semantica.dev/ns#%E5%BD%92%E5%B9%B6%E6%8E%92%E5%BA%8F> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "归并排序" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第5讲_排序与查找.md" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "5.4 归并排序" ;
+    <https://semantica.dev/ns#quote> "归并排序是一种基于分治的稳定排序算法。" .
+
+<https://semantica.dev/ns#%E5%93%88%E5%B8%8C%E8%A1%A8> a <https://semantica.dev/ns#CONCEPT> ;
+    semantica:text "哈希表" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第5讲_排序与查找.md" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "5.5 哈希表" ;
+    <https://semantica.dev/ns#quote> "哈希表是一种通过哈希函数把关键字映射到存储位置、从而实现快速查找的数据结构。" .
+
+<https://semantica.dev/ns#%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6> a <https://semantica.dev/ns#COURSE> ;
+    semantica:text "高等数学" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "第1讲_线性表.md" ;
+    <https://semantica.dev/ns#page> "1"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#section> "1.4 复杂度分析" ;
+    <https://semantica.dev/ns#quote> "在学习时间复杂度分析之前需要掌握高等数学中极限与对数的基本知识，因为对数阶 O(log n)、线性对数阶 O(n log n) 和指数阶 O(2ⁿ) 的增长速度需要借助极限思想比较。" .
+
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#CONTAINS> <https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#CONTAINS> <https://semantica.dev/ns#%E5%B9%B3%E8%A1%A1%E4%BA%8C%E5%8F%89%E6%A0%91> .
+<https://semantica.dev/ns#%E5%9B%BE> <https://semantica.dev/ns#CONTAINS> <https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E7%9F%A9%E9%98%B5> .
+<https://semantica.dev/ns#%E5%9B%BE> <https://semantica.dev/ns#CONTAINS> <https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E8%A1%A8> .
+<https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> <https://semantica.dev/ns#CONTAINS> <https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> .
+<https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> <https://semantica.dev/ns#CONTAINS> <https://semantica.dev/ns#%E9%A1%BA%E5%BA%8F%E8%A1%A8> .
+<https://semantica.dev/ns#%E9%81%8D%E5%8E%86> <https://semantica.dev/ns#CONTAINS> <https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E9%81%8D%E5%8E%86> <https://semantica.dev/ns#CONTAINS> <https://semantica.dev/ns#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%B9%B3%E8%A1%A1%E4%BA%8C%E5%8F%89%E6%A0%91> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%9B%BE> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A3%AE%E6%9E%97> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%81%8D%E5%8E%86> .
+<https://semantica.dev/ns#%E5%86%92%E6%B3%A1%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%8F%92%E5%85%A5%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E5%86%92%E6%B3%A1%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E5%93%88%E5%B8%8C%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E5%93%88%E5%B8%8C%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E5%9B%BE> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E5%9B%BE> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E5%9B%BE> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E5%9B%BE> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> .
+<https://semantica.dev/ns#%E5%A0%86> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%9B%BE> .
+<https://semantica.dev/ns#%E5%A0%86> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E5%A0%86> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%81%8D%E5%8E%86> .
+<https://semantica.dev/ns#%E5%A0%86> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> .
+<https://semantica.dev/ns#%E5%B9%B3%E8%A1%A1%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%A0%86> .
+<https://semantica.dev/ns#%E5%B9%B3%E8%A1%A1%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%81%8D%E5%8E%86> .
+<https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%88> .
+<https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E7%A8%B3%E5%AE%9A%E6%80%A7> .
+<https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E8%BF%9E%E9%80%9A%E5%88%86%E9%87%8F> .
+<https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%98%9F%E5%88%97> .
+<https://semantica.dev/ns#%E5%BD%92%E5%B9%B6%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%93%88%E5%B8%8C%E8%A1%A8> .
+<https://semantica.dev/ns#%E5%BD%92%E5%B9%B6%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E5%BE%AA%E7%8E%AF%E9%98%9F%E5%88%97> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> .
+<https://semantica.dev/ns#%E5%BE%AA%E7%8E%AF%E9%98%9F%E5%88%97> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%80%92%E5%BD%92> .
+<https://semantica.dev/ns#%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%BD%92%E5%B9%B6%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E7%A8%B3%E5%AE%9A%E6%80%A7> .
+<https://semantica.dev/ns#%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%9C%80%E5%B0%8F%E7%94%9F%E6%88%90%E6%A0%91> .
+<https://semantica.dev/ns#%E6%8F%92%E5%85%A5%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%A0%86> .
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%88> .
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%80%92%E5%BD%92> .
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E7%9F%A9%E9%98%B5> .
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> .
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%98%9F%E5%88%97> .
+<https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%A1%BA%E5%BA%8F%E8%A1%A8> .
+<https://semantica.dev/ns#%E6%9C%80%E5%B0%8F%E7%94%9F%E6%88%90%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84> .
+<https://semantica.dev/ns#%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E7%A8%B3%E5%AE%9A%E6%80%A7> .
+<https://semantica.dev/ns#%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%80%92%E5%BD%92> .
+<https://semantica.dev/ns#%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%81%8D%E5%8E%86> .
+<https://semantica.dev/ns#%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E8%A1%A8> .
+<https://semantica.dev/ns#%E6%A0%88> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%9B%BE> .
+<https://semantica.dev/ns#%E6%A0%88> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%A0%86> .
+<https://semantica.dev/ns#%E6%A0%88> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E6%A0%88> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%98%9F%E5%88%97> .
+<https://semantica.dev/ns#%E6%A0%88> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6> .
+<https://semantica.dev/ns#%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> .
+<https://semantica.dev/ns#%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%9B%BE> .
+<https://semantica.dev/ns#%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E7%A8%B3%E5%AE%9A%E6%80%A7> .
+<https://semantica.dev/ns#%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E8%BF%9E%E9%80%9A%E5%88%86%E9%87%8F> .
+<https://semantica.dev/ns#%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%81%8D%E5%8E%86> .
+<https://semantica.dev/ns#%E6%A0%91> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E7%9F%A9%E9%98%B5> .
+<https://semantica.dev/ns#%E6%A3%AE%E6%9E%97> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%81%8D%E5%8E%86> .
+<https://semantica.dev/ns#%E6%A3%AE%E6%9E%97> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> .
+<https://semantica.dev/ns#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E7%A8%B3%E5%AE%9A%E6%80%A7> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%86%92%E6%B3%A1%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E7%A8%B3%E5%AE%9A%E6%80%A7> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E7%A8%B3%E5%AE%9A%E6%80%A7> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> .
+<https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%8F%92%E5%85%A5%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%88> .
+<https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E8%BF%9E%E9%80%9A%E5%88%86%E9%87%8F> .
+<https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%81%8D%E5%8E%86> .
+<https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%A1%BA%E5%BA%8F%E8%A1%A8> .
+<https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%9B%BE> .
+<https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%BE%AA%E7%8E%AF%E9%98%9F%E5%88%97> .
+<https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E8%BF%9E%E9%80%9A%E5%88%86%E9%87%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%9B%BE> .
+<https://semantica.dev/ns#%E8%BF%9E%E9%80%9A%E5%88%86%E9%87%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E8%BF%9E%E9%80%9A%E5%88%86%E9%87%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E8%BF%9E%E9%80%9A%E5%88%86%E9%87%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%BD%92%E5%B9%B6%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E7%A8%B3%E5%AE%9A%E6%80%A7> .
+<https://semantica.dev/ns#%E9%80%92%E5%BD%92> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E9%80%92%E5%BD%92> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%88> .
+<https://semantica.dev/ns#%E9%80%92%E5%BD%92> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E9%80%92%E5%BD%92> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E9%80%92%E5%BD%92> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> .
+<https://semantica.dev/ns#%E9%81%8D%E5%8E%86> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> .
+<https://semantica.dev/ns#%E9%81%8D%E5%8E%86> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%9B%BE> .
+<https://semantica.dev/ns#%E9%81%8D%E5%8E%86> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E9%81%8D%E5%8E%86> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E8%A1%A8> .
+<https://semantica.dev/ns#%E9%81%8D%E5%8E%86> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> .
+<https://semantica.dev/ns#%E9%81%8D%E5%8E%86> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%98%9F%E5%88%97> .
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E7%9F%A9%E9%98%B5> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84> .
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E7%9F%A9%E9%98%B5> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%81%8D%E5%8E%86> .
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E7%9F%A9%E9%98%B5> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E8%A1%A8> .
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%98%9F%E5%88%97> .
+<https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> .
+<https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%88> .
+<https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%80%92%E5%BD%92> .
+<https://semantica.dev/ns#%E9%98%9F%E5%88%97> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> .
+<https://semantica.dev/ns#%E9%98%9F%E5%88%97> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .
+<https://semantica.dev/ns#%E9%98%9F%E5%88%97> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84> .
+<https://semantica.dev/ns#%E9%98%9F%E5%88%97> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E9%A1%BA%E5%BA%8F%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%81%8D%E5%8E%86> .
+<https://semantica.dev/ns#%E9%A1%BA%E5%BA%8F%E8%A1%A8> <https://semantica.dev/ns#CO_OCCURS_WITH> <https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E5%A0%86> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> .
+<https://semantica.dev/ns#%E5%B9%B3%E8%A1%A1%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> .
+<https://semantica.dev/ns#%E5%BE%AA%E7%8E%AF%E9%98%9F%E5%88%97> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E9%98%9F%E5%88%97> .
+<https://semantica.dev/ns#%E6%9C%80%E5%B0%8F%E7%94%9F%E6%88%90%E6%A0%91> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E5%9B%BE> .
+<https://semantica.dev/ns#%E6%A0%88> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> .
+<https://semantica.dev/ns#%E6%A3%AE%E6%9E%97> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E6%A0%91> .
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E7%9F%A9%E9%98%B5> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E5%9B%BE> .
+<https://semantica.dev/ns#%E9%82%BB%E6%8E%A5%E8%A1%A8> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E5%9B%BE> .
+<https://semantica.dev/ns#%E9%93%BE%E8%A1%A8> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> .
+<https://semantica.dev/ns#%E9%98%9F%E5%88%97> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> .
+<https://semantica.dev/ns#%E9%A1%BA%E5%BA%8F%E8%A1%A8> <https://semantica.dev/ns#IS_A> <https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E5%B9%B3%E8%A1%A1%E4%BA%8C%E5%8F%89%E6%A0%91> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91> .
+<https://semantica.dev/ns#%E4%BA%8C%E5%8F%89%E6%A0%91> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E5%A0%86> .
+<https://semantica.dev/ns#%E5%9B%BE> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E5%9B%BE> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E6%9C%80%E5%B0%8F%E7%94%9F%E6%88%90%E6%A0%91> .
+<https://semantica.dev/ns#%E5%9B%BE> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84> .
+<https://semantica.dev/ns#%E6%A0%88> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E9%80%92%E5%BD%92> .
+<https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E5%93%88%E5%B8%8C%E8%A1%A8> .
+<https://semantica.dev/ns#%E7%BA%BF%E6%80%A7%E8%A1%A8> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E6%A0%88> .
+<https://semantica.dev/ns#%E9%80%92%E5%BD%92> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E5%BD%92%E5%B9%B6%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E9%80%92%E5%BD%92> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F> .
+<https://semantica.dev/ns#%E9%80%92%E5%BD%92> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2> .
+<https://semantica.dev/ns#%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6> <https://semantica.dev/ns#PREREQUISITE_OF> <https://semantica.dev/ns#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6> .

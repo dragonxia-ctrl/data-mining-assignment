@@ -1,0 +1,7296 @@
+{
+  "entities": [
+    {
+      "id": "TAG:清淡",
+      "name": "清淡",
+      "type": "Tag",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "tags",
+        "quote": "合成菜单标签：清淡",
+        "tag": "清淡",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "TAG:清淡",
+              "name": "清淡",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "TAG:清淡",
+              "name": "清淡",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "TAG:清淡",
+        "TAG:清淡"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "TAG:高蛋白",
+      "name": "高蛋白",
+      "type": "Tag",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "tags",
+        "quote": "合成菜单标签：高蛋白",
+        "tag": "高蛋白",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "TAG:高蛋白",
+              "name": "高蛋白",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "TAG:高蛋白",
+              "name": "高蛋白",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "TAG:高蛋白",
+        "TAG:高蛋白"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "TAG:主食",
+      "name": "主食",
+      "type": "Tag",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "tags",
+        "quote": "合成菜单标签：主食",
+        "tag": "主食",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "TAG:主食",
+              "name": "主食",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "TAG:主食",
+              "name": "主食",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "TAG:主食",
+        "TAG:主食"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:鸡胸肉",
+      "name": "鸡胸肉",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 的配料：鸡胸肉。",
+        "menu_name": "鸡胸肉",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:鸡胸肉",
+              "name": "鸡胸肉",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:鸡胸肉",
+              "name": "鸡胸肉",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:鸡胸肉",
+        "ING:鸡胸肉"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:西兰花",
+      "name": "西兰花",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 的配料：西兰花。",
+        "menu_name": "西兰花",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:西兰花",
+              "name": "西兰花",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:西兰花",
+              "name": "西兰花",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:西兰花",
+        "ING:西兰花"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:糙米",
+      "name": "糙米",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 的配料：糙米。",
+        "menu_name": "糙米",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:糙米",
+              "name": "糙米",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:糙米",
+              "name": "糙米",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:糙米",
+        "ING:糙米"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:橄榄油",
+      "name": "橄榄油",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 的配料：橄榄油。",
+        "menu_name": "橄榄油",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:橄榄油",
+              "name": "橄榄油",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:橄榄油",
+              "name": "橄榄油",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:橄榄油",
+        "ING:橄榄油"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "TAG:素食",
+      "name": "素食",
+      "type": "Tag",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "tags",
+        "quote": "合成菜单标签：素食",
+        "tag": "素食",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "TAG:素食",
+              "name": "素食",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "TAG:素食",
+              "name": "素食",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "TAG:素食",
+        "TAG:素食"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:番茄",
+      "name": "番茄",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 的配料：番茄。",
+        "menu_name": "番茄",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:番茄",
+              "name": "番茄",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:番茄",
+              "name": "番茄",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:番茄",
+        "ING:番茄"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ALLERGEN:大豆",
+      "name": "大豆",
+      "type": "Allergen",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "allergen-taxonomy",
+        "quote": "合成过敏原词表：大豆。",
+        "allergen": "大豆",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ALLERGEN:大豆",
+              "name": "大豆",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ALLERGEN:大豆",
+              "name": "大豆",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ALLERGEN:大豆",
+        "ALLERGEN:大豆"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:香菇",
+      "name": "香菇",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 的配料：香菇。",
+        "menu_name": "香菇",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:香菇",
+              "name": "香菇",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:香菇",
+              "name": "香菇",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:香菇",
+        "ING:香菇"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:米饭",
+      "name": "米饭",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 的配料：米饭。",
+        "menu_name": "米饭",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:米饭",
+              "name": "米饭",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:米饭",
+              "name": "米饭",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:米饭",
+        "ING:米饭"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:青菜",
+      "name": "青菜",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "香菇青菜面 的配料：青菜。",
+        "menu_name": "青菜",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:青菜",
+              "name": "青菜",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:青菜",
+              "name": "青菜",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:青菜",
+        "ING:青菜"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:小麦面",
+      "name": "小麦面",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "香菇青菜面 的配料：小麦面。",
+        "menu_name": "小麦面",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:小麦面",
+              "name": "小麦面",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:小麦面",
+              "name": "小麦面",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:小麦面",
+        "ING:小麦面"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ALLERGEN:麸质",
+      "name": "麸质",
+      "type": "Allergen",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "allergen-taxonomy",
+        "quote": "合成过敏原词表：麸质。",
+        "allergen": "麸质",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ALLERGEN:麸质",
+              "name": "麸质",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ALLERGEN:麸质",
+              "name": "麸质",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ALLERGEN:麸质",
+        "ALLERGEN:麸质"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "TAG:辣",
+      "name": "辣",
+      "type": "Tag",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "tags",
+        "quote": "合成菜单标签：辣",
+        "tag": "辣",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "TAG:辣",
+              "name": "辣",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "TAG:辣",
+              "name": "辣",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "TAG:辣",
+        "TAG:辣"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ALLERGEN:花生",
+      "name": "花生",
+      "type": "Allergen",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "allergen-taxonomy",
+        "quote": "合成过敏原词表：花生。",
+        "allergen": "花生",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ALLERGEN:花生",
+              "name": "花生",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ALLERGEN:花生",
+              "name": "花生",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ALLERGEN:花生",
+        "ALLERGEN:花生"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:黄瓜",
+      "name": "黄瓜",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 的配料：黄瓜。",
+        "menu_name": "黄瓜",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:黄瓜",
+              "name": "黄瓜",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:黄瓜",
+              "name": "黄瓜",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:黄瓜",
+        "ING:黄瓜"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:干辣椒",
+      "name": "干辣椒",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 的配料：干辣椒。",
+        "menu_name": "干辣椒",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:干辣椒",
+              "name": "干辣椒",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:干辣椒",
+              "name": "干辣椒",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:干辣椒",
+        "ING:干辣椒"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:牛肉",
+      "name": "牛肉",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 的配料：牛肉。",
+        "menu_name": "牛肉",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:牛肉",
+              "name": "牛肉",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:牛肉",
+              "name": "牛肉",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:牛肉",
+        "ING:牛肉"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:香菜",
+      "name": "香菜",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 的配料：香菜。",
+        "menu_name": "香菜",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:香菜",
+              "name": "香菜",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:香菜",
+              "name": "香菜",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:香菜",
+        "ING:香菜"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:辣椒油",
+      "name": "辣椒油",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 的配料：辣椒油。",
+        "menu_name": "辣椒油",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:辣椒油",
+              "name": "辣椒油",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:辣椒油",
+              "name": "辣椒油",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:辣椒油",
+        "ING:辣椒油"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:白芝麻",
+      "name": "白芝麻",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 的配料：白芝麻。",
+        "menu_name": "白芝麻",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:白芝麻",
+              "name": "白芝麻",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:白芝麻",
+              "name": "白芝麻",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:白芝麻",
+        "ING:白芝麻"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ALLERGEN:芝麻",
+      "name": "芝麻",
+      "type": "Allergen",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "allergen-taxonomy",
+        "quote": "合成过敏原词表：芝麻。",
+        "allergen": "芝麻",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ALLERGEN:芝麻",
+              "name": "芝麻",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ALLERGEN:芝麻",
+              "name": "芝麻",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ALLERGEN:芝麻",
+        "ALLERGEN:芝麻"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "TAG:饮品",
+      "name": "饮品",
+      "type": "Tag",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "tags",
+        "quote": "合成菜单标签：饮品",
+        "tag": "饮品",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "TAG:饮品",
+              "name": "饮品",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "TAG:饮品",
+              "name": "饮品",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "TAG:饮品",
+        "TAG:饮品"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:黄豆",
+      "name": "黄豆",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D06",
+        "quote": "现磨豆浆 的配料：黄豆。",
+        "menu_name": "黄豆",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:黄豆",
+              "name": "黄豆",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:黄豆",
+              "name": "黄豆",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:黄豆",
+        "ING:黄豆"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:水",
+      "name": "水",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D06",
+        "quote": "现磨豆浆 的配料：水。",
+        "menu_name": "水",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:水",
+              "name": "水",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:水",
+              "name": "水",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:水",
+        "ING:水"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:花椒",
+      "name": "花椒",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "水煮牛肉 的配料：花椒。",
+        "menu_name": "花椒",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:花椒",
+              "name": "花椒",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:花椒",
+              "name": "花椒",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:花椒",
+        "ING:花椒"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:葱",
+      "name": "葱",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "麻婆豆腐 的配料：葱。",
+        "menu_name": "葱",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:葱",
+              "name": "葱",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:葱",
+              "name": "葱",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:葱",
+        "ING:葱"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ALLERGEN:鸡蛋",
+      "name": "鸡蛋",
+      "type": "Allergen",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "allergen-taxonomy",
+        "quote": "合成过敏原词表：鸡蛋。",
+        "allergen": "鸡蛋",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ALLERGEN:鸡蛋",
+              "name": "鸡蛋",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ALLERGEN:鸡蛋",
+              "name": "鸡蛋",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ALLERGEN:鸡蛋",
+        "ALLERGEN:鸡蛋"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ALLERGEN:牛奶",
+      "name": "牛奶",
+      "type": "Allergen",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "allergen-taxonomy",
+        "quote": "合成过敏原词表：牛奶。",
+        "allergen": "牛奶",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ALLERGEN:牛奶",
+              "name": "牛奶",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ALLERGEN:牛奶",
+              "name": "牛奶",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ALLERGEN:牛奶",
+        "ALLERGEN:牛奶"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:生菜",
+      "name": "生菜",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 的配料：生菜。",
+        "menu_name": "生菜",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:生菜",
+              "name": "生菜",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:生菜",
+              "name": "生菜",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:生菜",
+        "ING:生菜"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:花生酱",
+      "name": "花生酱",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 的配料：花生酱。",
+        "menu_name": "花生酱",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:花生酱",
+              "name": "花生酱",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:花生酱",
+              "name": "花生酱",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:花生酱",
+        "ING:花生酱"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:辣椒",
+      "name": "辣椒",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 的配料：辣椒。",
+        "menu_name": "辣椒",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:辣椒",
+              "name": "辣椒",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:辣椒",
+              "name": "辣椒",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:辣椒",
+        "ING:辣椒"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "TAG:低脂",
+      "name": "低脂",
+      "type": "Tag",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "tags",
+        "quote": "合成菜单标签：低脂",
+        "tag": "低脂",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "TAG:低脂",
+              "name": "低脂",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "TAG:低脂",
+              "name": "低脂",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "TAG:低脂",
+        "TAG:低脂"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:鸡蛋",
+      "name": "鸡蛋",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "香菜豆腐羹 的配料：鸡蛋。",
+        "menu_name": "鸡蛋",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:鸡蛋",
+              "name": "鸡蛋",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:鸡蛋",
+              "name": "鸡蛋",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:鸡蛋",
+        "ING:鸡蛋"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:淀粉",
+      "name": "淀粉",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "香菜豆腐羹 的配料：淀粉。",
+        "menu_name": "淀粉",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:淀粉",
+              "name": "淀粉",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:淀粉",
+              "name": "淀粉",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:淀粉",
+        "ING:淀粉"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:花生碎",
+      "name": "花生碎",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 的配料：花生碎。",
+        "menu_name": "花生碎",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:花生碎",
+              "name": "花生碎",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:花生碎",
+              "name": "花生碎",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:花生碎",
+        "ING:花生碎"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:醋",
+      "name": "醋",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 的配料：醋。",
+        "menu_name": "醋",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:醋",
+              "name": "醋",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:醋",
+              "name": "醋",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:醋",
+        "ING:醋"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:胡萝卜",
+      "name": "胡萝卜",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄牛腩饭 的配料：胡萝卜。",
+        "menu_name": "胡萝卜",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:胡萝卜",
+              "name": "胡萝卜",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:胡萝卜",
+              "name": "胡萝卜",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:胡萝卜",
+        "ING:胡萝卜"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:蒜",
+      "name": "蒜",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D20",
+        "quote": "清炒时蔬 的配料：蒜。",
+        "menu_name": "蒜",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:蒜",
+              "name": "蒜",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:蒜",
+              "name": "蒜",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:蒜",
+        "ING:蒜"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:玉米",
+      "name": "玉米",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 的配料：玉米。",
+        "menu_name": "玉米",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:玉米",
+              "name": "玉米",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:玉米",
+              "name": "玉米",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:玉米",
+        "ING:玉米"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:照烧汁",
+      "name": "照烧汁",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼饭 的配料：照烧汁。",
+        "menu_name": "照烧汁",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:照烧汁",
+              "name": "照烧汁",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:照烧汁",
+              "name": "照烧汁",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:照烧汁",
+        "ING:照烧汁"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:燕麦",
+      "name": "燕麦",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "花生酱香蕉奶昔 的配料：燕麦。",
+        "menu_name": "燕麦",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:燕麦",
+              "name": "燕麦",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:燕麦",
+              "name": "燕麦",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:燕麦",
+        "ING:燕麦"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:洋葱",
+      "name": "洋葱",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 的配料：洋葱。",
+        "menu_name": "洋葱",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:洋葱",
+              "name": "洋葱",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:洋葱",
+              "name": "洋葱",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:洋葱",
+        "ING:洋葱"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "ING:鸡腿肉",
+      "name": "鸡腿肉",
+      "type": "Ingredient",
+      "properties": {},
+      "relationships": [],
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D36",
+        "quote": "咖喱鸡饭（过敏原待确认） 的配料：鸡腿肉。",
+        "menu_name": "鸡腿肉",
+        "provenance": {
+          "merged_from": [
+            {
+              "id": "ING:鸡腿肉",
+              "name": "鸡腿肉",
+              "source": "data/raw/menu.json"
+            },
+            {
+              "id": "ING:鸡腿肉",
+              "name": "鸡腿肉",
+              "source": "data/raw/menu.json"
+            }
+          ],
+          "merge_count": 2
+        }
+      },
+      "merged_from": [
+        "ING:鸡腿肉",
+        "ING:鸡腿肉"
+      ],
+      "merge_strategy": "keep_most_complete"
+    },
+    {
+      "id": "VENUE:V1",
+      "name": "青禾食堂·轻食窗口",
+      "type": "Venue",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "venues/V1",
+        "quote": "青禾食堂·轻食窗口（canteen，东区一食堂一层）营业时间 10:30-13:30",
+        "venue_type": "canteen",
+        "location": "东区一食堂一层",
+        "hours": "10:30-13:30",
+        "delivery_fee": 0.0
+      }
+    },
+    {
+      "id": "VENUE:V2",
+      "name": "红椒食堂·风味窗口",
+      "type": "Venue",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "venues/V2",
+        "quote": "红椒食堂·风味窗口（canteen，东区二食堂二层）营业时间 10:30-13:30，16:30-19:00",
+        "venue_type": "canteen",
+        "location": "东区二食堂二层",
+        "hours": "10:30-13:30，16:30-19:00",
+        "delivery_fee": 0.0
+      }
+    },
+    {
+      "id": "VENUE:V3",
+      "name": "南苑食堂·面点窗口",
+      "type": "Venue",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "venues/V3",
+        "quote": "南苑食堂·面点窗口（canteen，南苑食堂一层）营业时间 11:00-14:00，16:30-19:30",
+        "venue_type": "canteen",
+        "location": "南苑食堂一层",
+        "hours": "11:00-14:00，16:30-19:30",
+        "delivery_fee": 0.0
+      }
+    },
+    {
+      "id": "VENUE:V4",
+      "name": "暖巷外卖·家常小馆",
+      "type": "Venue",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "venues/V4",
+        "quote": "暖巷外卖·家常小馆（delivery，校外合成商家（配送至校园））营业时间 10:00-22:00",
+        "venue_type": "delivery",
+        "location": "校外合成商家（配送至校园）",
+        "hours": "10:00-22:00",
+        "delivery_fee": 2.0
+      }
+    },
+    {
+      "id": "VENUE:V5",
+      "name": "轻卡外卖·能量碗",
+      "type": "Venue",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "venues/V5",
+        "quote": "轻卡外卖·能量碗（delivery，校外合成商家（配送至校园））营业时间 10:00-21:00",
+        "venue_type": "delivery",
+        "location": "校外合成商家（配送至校园）",
+        "hours": "10:00-21:00",
+        "delivery_fee": 3.0
+      }
+    },
+    {
+      "id": "VENUE:V6",
+      "name": "豆香外卖·素食铺",
+      "type": "Venue",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "venues/V6",
+        "quote": "豆香外卖·素食铺（delivery，校外合成商家（配送至校园））营业时间 10:30-20:30",
+        "venue_type": "delivery",
+        "location": "校外合成商家（配送至校园）",
+        "hours": "10:30-20:30",
+        "delivery_fee": 2.0
+      }
+    },
+    {
+      "id": "DISH:D01",
+      "name": "香煎鸡胸西兰花糙米饭",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸配西兰花和糙米饭，清淡少油，蛋白质充足。",
+        "venue_id": "V1",
+        "price": 14.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "高蛋白",
+          "主食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.6,
+        "menu_rating_count": 28,
+        "protein_g": 27.0,
+        "vegetable_g": 180.0,
+        "freshness": 4.6,
+        "venue_name": "青禾食堂·轻食窗口",
+        "user_rating_avg": 5.0,
+        "user_rating_count": 1
+      }
+    },
+    {
+      "id": "DISH:D02",
+      "name": "番茄豆腐菌菇汤饭",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄、豆腐与菌菇炖煮成汤，配一小碗米饭。",
+        "venue_id": "V1",
+        "price": 11.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "素食",
+          "主食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "大豆"
+        ],
+        "available": true,
+        "menu_rating": 4.4,
+        "menu_rating_count": 20,
+        "protein_g": 14.0,
+        "vegetable_g": 160.0,
+        "freshness": 4.2,
+        "venue_name": "青禾食堂·轻食窗口"
+      }
+    },
+    {
+      "id": "ING:北豆腐",
+      "name": "北豆腐",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 的配料：北豆腐。",
+        "menu_name": "北豆腐"
+      }
+    },
+    {
+      "id": "DISH:D03",
+      "name": "香菇青菜面",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "清汤香菇青菜面，口味温和，含小麦面。",
+        "venue_id": "V1",
+        "price": 9.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "素食",
+          "主食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "麸质"
+        ],
+        "available": true,
+        "menu_rating": 4.2,
+        "menu_rating_count": 16,
+        "protein_g": 10.0,
+        "vegetable_g": 100.0,
+        "freshness": 4.0,
+        "venue_name": "青禾食堂·轻食窗口"
+      }
+    },
+    {
+      "id": "DISH:D04",
+      "name": "宫保鸡丁盖饭",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "微辣宫保鸡丁配米饭，配料含花生米。",
+        "venue_id": "V1",
+        "price": 13.0,
+        "spicy": 2,
+        "tags": [
+          "辣",
+          "高蛋白",
+          "主食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "花生"
+        ],
+        "available": true,
+        "menu_rating": 4.5,
+        "menu_rating_count": 35,
+        "protein_g": 24.0,
+        "vegetable_g": 80.0,
+        "freshness": 4.4,
+        "venue_name": "青禾食堂·轻食窗口"
+      }
+    },
+    {
+      "id": "ING:鸡丁",
+      "name": "鸡丁",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 的配料：鸡丁。",
+        "menu_name": "鸡丁"
+      }
+    },
+    {
+      "id": "ING:花生米",
+      "name": "花生米",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 的配料：花生米。",
+        "menu_name": "花生米"
+      }
+    },
+    {
+      "id": "DISH:D05",
+      "name": "香菜拌牛肉",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "凉拌牛肉，加入香菜和辣椒油，撒白芝麻。",
+        "venue_id": "V1",
+        "price": 15.0,
+        "spicy": 1,
+        "tags": [
+          "辣",
+          "高蛋白"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "芝麻"
+        ],
+        "available": true,
+        "menu_rating": 4.3,
+        "menu_rating_count": 14,
+        "protein_g": 22.0,
+        "vegetable_g": 60.0,
+        "freshness": 4.1,
+        "venue_name": "青禾食堂·轻食窗口"
+      }
+    },
+    {
+      "id": "DISH:D06",
+      "name": "现磨豆浆",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D06",
+        "quote": "无糖现磨豆浆，含大豆。",
+        "venue_id": "V1",
+        "price": 5.0,
+        "spicy": 0,
+        "tags": [
+          "饮品",
+          "素食",
+          "清淡"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "大豆"
+        ],
+        "available": true,
+        "menu_rating": 4.1,
+        "menu_rating_count": 11,
+        "protein_g": 3.0,
+        "vegetable_g": 0.0,
+        "freshness": 4.8,
+        "venue_name": "青禾食堂·轻食窗口"
+      }
+    },
+    {
+      "id": "DISH:D07",
+      "name": "水煮牛肉",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "重辣水煮牛肉，垫豆芽，表面撒香菜。",
+        "venue_id": "V2",
+        "price": 20.0,
+        "spicy": 3,
+        "tags": [
+          "辣",
+          "高蛋白"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.7,
+        "menu_rating_count": 30,
+        "protein_g": 26.0,
+        "vegetable_g": 120.0,
+        "freshness": 4.4,
+        "venue_name": "红椒食堂·风味窗口"
+      }
+    },
+    {
+      "id": "ING:豆芽",
+      "name": "豆芽",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "水煮牛肉 的配料：豆芽。",
+        "menu_name": "豆芽"
+      }
+    },
+    {
+      "id": "DISH:D08",
+      "name": "麻婆豆腐",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "中辣麻婆豆腐，含大豆和麸质。",
+        "venue_id": "V2",
+        "price": 10.0,
+        "spicy": 2,
+        "tags": [
+          "辣",
+          "素食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "大豆",
+          "麸质"
+        ],
+        "available": true,
+        "menu_rating": 4.4,
+        "menu_rating_count": 25,
+        "protein_g": 16.0,
+        "vegetable_g": 80.0,
+        "freshness": 4.0,
+        "venue_name": "红椒食堂·风味窗口"
+      }
+    },
+    {
+      "id": "ING:豆腐",
+      "name": "豆腐",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "麻婆豆腐 的配料：豆腐。",
+        "menu_name": "豆腐"
+      }
+    },
+    {
+      "id": "ING:豆瓣酱",
+      "name": "豆瓣酱",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "麻婆豆腐 的配料：豆瓣酱。",
+        "menu_name": "豆瓣酱"
+      }
+    },
+    {
+      "id": "DISH:D09",
+      "name": "香辣鸡腿堡",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡，面包含麸质、蛋奶，酱料含花生。",
+        "venue_id": "V2",
+        "price": 15.0,
+        "spicy": 2,
+        "tags": [
+          "辣",
+          "主食",
+          "高蛋白"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "麸质",
+          "鸡蛋",
+          "牛奶",
+          "花生"
+        ],
+        "available": true,
+        "menu_rating": 4.2,
+        "menu_rating_count": 22,
+        "protein_g": 25.0,
+        "vegetable_g": 50.0,
+        "freshness": 3.8,
+        "venue_name": "红椒食堂·风味窗口"
+      }
+    },
+    {
+      "id": "ING:鸡腿",
+      "name": "鸡腿",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 的配料：鸡腿。",
+        "menu_name": "鸡腿"
+      }
+    },
+    {
+      "id": "ING:汉堡面包",
+      "name": "汉堡面包",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 的配料：汉堡面包。",
+        "menu_name": "汉堡面包"
+      }
+    },
+    {
+      "id": "DISH:D10",
+      "name": "花生酱拌面",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D10",
+        "quote": "花生酱拌面，配黄瓜丝和白芝麻。",
+        "venue_id": "V2",
+        "price": 12.0,
+        "spicy": 1,
+        "tags": [
+          "主食",
+          "高蛋白"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "麸质",
+          "花生",
+          "芝麻"
+        ],
+        "available": true,
+        "menu_rating": 4.5,
+        "menu_rating_count": 24,
+        "protein_g": 14.0,
+        "vegetable_g": 40.0,
+        "freshness": 4.2,
+        "venue_name": "红椒食堂·风味窗口"
+      }
+    },
+    {
+      "id": "ING:面条",
+      "name": "面条",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D10",
+        "quote": "花生酱拌面 的配料：面条。",
+        "menu_name": "面条"
+      }
+    },
+    {
+      "id": "DISH:D11",
+      "name": "青椒土豆丝",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "微辣青椒土豆丝，全素、少油。",
+        "venue_id": "V2",
+        "price": 7.0,
+        "spicy": 1,
+        "tags": [
+          "辣",
+          "素食",
+          "低脂"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.0,
+        "menu_rating_count": 18,
+        "protein_g": 4.0,
+        "vegetable_g": 100.0,
+        "freshness": 4.3,
+        "venue_name": "红椒食堂·风味窗口"
+      }
+    },
+    {
+      "id": "ING:土豆",
+      "name": "土豆",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "青椒土豆丝 的配料：土豆。",
+        "menu_name": "土豆"
+      }
+    },
+    {
+      "id": "ING:青椒",
+      "name": "青椒",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "青椒土豆丝 的配料：青椒。",
+        "menu_name": "青椒"
+      }
+    },
+    {
+      "id": "ING:米醋",
+      "name": "米醋",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "青椒土豆丝 的配料：米醋。",
+        "menu_name": "米醋"
+      }
+    },
+    {
+      "id": "DISH:D12",
+      "name": "香菜豆腐羹",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "豆腐鸡蛋羹，出锅前撒香菜。",
+        "venue_id": "V2",
+        "price": 8.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "素食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "大豆",
+          "鸡蛋"
+        ],
+        "available": true,
+        "menu_rating": 4.1,
+        "menu_rating_count": 12,
+        "protein_g": 12.0,
+        "vegetable_g": 40.0,
+        "freshness": 4.0,
+        "venue_name": "红椒食堂·风味窗口"
+      }
+    },
+    {
+      "id": "ING:内酯豆腐",
+      "name": "内酯豆腐",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "香菜豆腐羹 的配料：内酯豆腐。",
+        "menu_name": "内酯豆腐"
+      }
+    },
+    {
+      "id": "DISH:D13",
+      "name": "牛肉拉面",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "清汤牛肉拉面，默认加香菜，含小麦面。",
+        "venue_id": "V3",
+        "price": 16.0,
+        "spicy": 1,
+        "tags": [
+          "主食",
+          "高蛋白"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "麸质"
+        ],
+        "available": true,
+        "menu_rating": 4.6,
+        "menu_rating_count": 26,
+        "protein_g": 24.0,
+        "vegetable_g": 80.0,
+        "freshness": 4.5,
+        "venue_name": "南苑食堂·面点窗口"
+      }
+    },
+    {
+      "id": "ING:拉面",
+      "name": "拉面",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "牛肉拉面 的配料：拉面。",
+        "menu_name": "拉面"
+      }
+    },
+    {
+      "id": "ING:白萝卜",
+      "name": "白萝卜",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "牛肉拉面 的配料：白萝卜。",
+        "menu_name": "白萝卜"
+      }
+    },
+    {
+      "id": "DISH:D14",
+      "name": "番茄鸡蛋面",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D14",
+        "quote": "番茄鸡蛋汤面，配青菜，含鸡蛋和小麦面。",
+        "venue_id": "V3",
+        "price": 12.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "主食",
+          "高蛋白"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "鸡蛋",
+          "麸质"
+        ],
+        "available": true,
+        "menu_rating": 4.3,
+        "menu_rating_count": 19,
+        "protein_g": 16.0,
+        "vegetable_g": 120.0,
+        "freshness": 4.2,
+        "venue_name": "南苑食堂·面点窗口"
+      }
+    },
+    {
+      "id": "DISH:D15",
+      "name": "素三鲜水饺",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "韭菜鸡蛋木耳香菇馅水饺，蛋奶素。",
+        "venue_id": "V3",
+        "price": 10.0,
+        "spicy": 0,
+        "tags": [
+          "素食",
+          "主食",
+          "清淡"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "麸质",
+          "鸡蛋"
+        ],
+        "available": true,
+        "menu_rating": 4.2,
+        "menu_rating_count": 17,
+        "protein_g": 13.0,
+        "vegetable_g": 100.0,
+        "freshness": 4.1,
+        "venue_name": "南苑食堂·面点窗口"
+      }
+    },
+    {
+      "id": "ING:饺子皮",
+      "name": "饺子皮",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 的配料：饺子皮。",
+        "menu_name": "饺子皮"
+      }
+    },
+    {
+      "id": "ING:韭菜",
+      "name": "韭菜",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 的配料：韭菜。",
+        "menu_name": "韭菜"
+      }
+    },
+    {
+      "id": "ING:木耳",
+      "name": "木耳",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 的配料：木耳。",
+        "menu_name": "木耳"
+      }
+    },
+    {
+      "id": "DISH:D16",
+      "name": "酸辣粉",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "中辣酸辣粉，表面撒花生碎和香菜。",
+        "venue_id": "V3",
+        "price": 9.0,
+        "spicy": 2,
+        "tags": [
+          "辣",
+          "主食",
+          "素食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "花生"
+        ],
+        "available": true,
+        "menu_rating": 4.4,
+        "menu_rating_count": 31,
+        "protein_g": 8.0,
+        "vegetable_g": 20.0,
+        "freshness": 4.0,
+        "venue_name": "南苑食堂·面点窗口"
+      }
+    },
+    {
+      "id": "ING:红薯粉",
+      "name": "红薯粉",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 的配料：红薯粉。",
+        "menu_name": "红薯粉"
+      }
+    },
+    {
+      "id": "DISH:D17",
+      "name": "卤肉饭",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭配青菜和卤蛋，卤汁含大豆与麸质。",
+        "venue_id": "V3",
+        "price": 14.0,
+        "spicy": 0,
+        "tags": [
+          "主食",
+          "高蛋白"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "大豆",
+          "麸质",
+          "鸡蛋"
+        ],
+        "available": true,
+        "menu_rating": 4.5,
+        "menu_rating_count": 23,
+        "protein_g": 22.0,
+        "vegetable_g": 80.0,
+        "freshness": 4.3,
+        "venue_name": "南苑食堂·面点窗口"
+      }
+    },
+    {
+      "id": "ING:猪肉",
+      "name": "猪肉",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭 的配料：猪肉。",
+        "menu_name": "猪肉"
+      }
+    },
+    {
+      "id": "ING:卤汁",
+      "name": "卤汁",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭 的配料：卤汁。",
+        "menu_name": "卤汁"
+      }
+    },
+    {
+      "id": "DISH:D18",
+      "name": "豆浆油条套餐",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "豆浆配油条，含大豆和小麦制品。",
+        "venue_id": "V3",
+        "price": 6.0,
+        "spicy": 0,
+        "tags": [
+          "饮品",
+          "主食",
+          "素食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "大豆",
+          "麸质"
+        ],
+        "available": true,
+        "menu_rating": 4.0,
+        "menu_rating_count": 15,
+        "protein_g": 9.0,
+        "vegetable_g": 0.0,
+        "freshness": 4.5,
+        "venue_name": "南苑食堂·面点窗口"
+      }
+    },
+    {
+      "id": "ING:面粉",
+      "name": "面粉",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "豆浆油条套餐 的配料：面粉。",
+        "menu_name": "面粉"
+      }
+    },
+    {
+      "id": "ING:食用油",
+      "name": "食用油",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "豆浆油条套餐 的配料：食用油。",
+        "menu_name": "食用油"
+      }
+    },
+    {
+      "id": "DISH:D19",
+      "name": "番茄牛腩饭",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄炖牛腩配米饭和胡萝卜，不辣。",
+        "venue_id": "V4",
+        "price": 22.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "高蛋白",
+          "主食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.7,
+        "menu_rating_count": 29,
+        "protein_g": 29.0,
+        "vegetable_g": 140.0,
+        "freshness": 4.5,
+        "venue_name": "暖巷外卖·家常小馆"
+      }
+    },
+    {
+      "id": "ING:牛腩",
+      "name": "牛腩",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄牛腩饭 的配料：牛腩。",
+        "menu_name": "牛腩"
+      }
+    },
+    {
+      "id": "DISH:D20",
+      "name": "清炒时蔬",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D20",
+        "quote": "当季蔬菜清炒，少油少盐。",
+        "venue_id": "V4",
+        "price": 12.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "素食",
+          "低脂"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.2,
+        "menu_rating_count": 13,
+        "protein_g": 5.0,
+        "vegetable_g": 200.0,
+        "freshness": 4.6,
+        "venue_name": "暖巷外卖·家常小馆"
+      }
+    },
+    {
+      "id": "ING:时令蔬菜",
+      "name": "时令蔬菜",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D20",
+        "quote": "清炒时蔬 的配料：时令蔬菜。",
+        "menu_name": "时令蔬菜"
+      }
+    },
+    {
+      "id": "DISH:D21",
+      "name": "小炒黄牛肉",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "中辣芹菜炒牛肉，加香菜和酱油。",
+        "venue_id": "V4",
+        "price": 24.0,
+        "spicy": 2,
+        "tags": [
+          "辣",
+          "高蛋白"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "大豆",
+          "麸质"
+        ],
+        "available": true,
+        "menu_rating": 4.6,
+        "menu_rating_count": 21,
+        "protein_g": 27.0,
+        "vegetable_g": 60.0,
+        "freshness": 4.2,
+        "venue_name": "暖巷外卖·家常小馆"
+      }
+    },
+    {
+      "id": "ING:芹菜",
+      "name": "芹菜",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 的配料：芹菜。",
+        "menu_name": "芹菜"
+      }
+    },
+    {
+      "id": "ING:小米椒",
+      "name": "小米椒",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 的配料：小米椒。",
+        "menu_name": "小米椒"
+      }
+    },
+    {
+      "id": "ING:酱油",
+      "name": "酱油",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 的配料：酱油。",
+        "menu_name": "酱油"
+      }
+    },
+    {
+      "id": "DISH:D22",
+      "name": "香菜花生拌鸡丝",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D22",
+        "quote": "招牌凉拌鸡丝，含香菜、花生碎和白芝麻。",
+        "venue_id": "V4",
+        "price": 16.0,
+        "spicy": 1,
+        "tags": [
+          "高蛋白",
+          "辣"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "花生",
+          "芝麻"
+        ],
+        "available": true,
+        "menu_rating": 4.9,
+        "menu_rating_count": 40,
+        "protein_g": 26.0,
+        "vegetable_g": 50.0,
+        "freshness": 4.1,
+        "venue_name": "暖巷外卖·家常小馆"
+      }
+    },
+    {
+      "id": "DISH:D23",
+      "name": "玉米排骨汤",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨清汤，一顿刚好十五元。",
+        "venue_id": "V4",
+        "price": 15.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "高蛋白"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.4,
+        "menu_rating_count": 20,
+        "protein_g": 19.0,
+        "vegetable_g": 80.0,
+        "freshness": 4.3,
+        "venue_name": "暖巷外卖·家常小馆"
+      }
+    },
+    {
+      "id": "ING:排骨",
+      "name": "排骨",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 的配料：排骨。",
+        "menu_name": "排骨"
+      }
+    },
+    {
+      "id": "ING:姜",
+      "name": "姜",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 的配料：姜。",
+        "menu_name": "姜"
+      }
+    },
+    {
+      "id": "ING:枸杞",
+      "name": "枸杞",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 的配料：枸杞。",
+        "menu_name": "枸杞"
+      }
+    },
+    {
+      "id": "DISH:D24",
+      "name": "酸梅汤",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "冰镇酸梅汤，无乳制品和坚果。",
+        "venue_id": "V4",
+        "price": 6.0,
+        "spicy": 0,
+        "tags": [
+          "饮品",
+          "素食",
+          "清淡"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.3,
+        "menu_rating_count": 22,
+        "protein_g": 1.0,
+        "vegetable_g": 0.0,
+        "freshness": 4.7,
+        "venue_name": "暖巷外卖·家常小馆"
+      }
+    },
+    {
+      "id": "ING:乌梅",
+      "name": "乌梅",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "酸梅汤 的配料：乌梅。",
+        "menu_name": "乌梅"
+      }
+    },
+    {
+      "id": "ING:山楂",
+      "name": "山楂",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "酸梅汤 的配料：山楂。",
+        "menu_name": "山楂"
+      }
+    },
+    {
+      "id": "ING:冰糖",
+      "name": "冰糖",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "酸梅汤 的配料：冰糖。",
+        "menu_name": "冰糖"
+      }
+    },
+    {
+      "id": "DISH:D25",
+      "name": "香煎鸡胸藜麦碗",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "鸡胸肉、藜麦、牛油果和生菜组成的谷物碗。",
+        "venue_id": "V5",
+        "price": 19.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "高蛋白",
+          "主食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.6,
+        "menu_rating_count": 24,
+        "protein_g": 32.0,
+        "vegetable_g": 160.0,
+        "freshness": 4.5,
+        "venue_name": "轻卡外卖·能量碗"
+      }
+    },
+    {
+      "id": "ING:藜麦",
+      "name": "藜麦",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 的配料：藜麦。",
+        "menu_name": "藜麦"
+      }
+    },
+    {
+      "id": "ING:牛油果",
+      "name": "牛油果",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 的配料：牛油果。",
+        "menu_name": "牛油果"
+      }
+    },
+    {
+      "id": "DISH:D26",
+      "name": "照烧三文鱼饭",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼配米饭和西兰花，含鱼和豆麦酱汁。",
+        "venue_id": "V5",
+        "price": 30.0,
+        "spicy": 0,
+        "tags": [
+          "高蛋白",
+          "主食",
+          "清淡"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "海鲜",
+          "大豆",
+          "麸质"
+        ],
+        "available": true,
+        "menu_rating": 4.8,
+        "menu_rating_count": 16,
+        "protein_g": 30.0,
+        "vegetable_g": 100.0,
+        "freshness": 4.4,
+        "venue_name": "轻卡外卖·能量碗"
+      }
+    },
+    {
+      "id": "ING:三文鱼",
+      "name": "三文鱼",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼饭 的配料：三文鱼。",
+        "menu_name": "三文鱼"
+      }
+    },
+    {
+      "id": "ALLERGEN:海鲜",
+      "name": "海鲜",
+      "type": "Allergen",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "allergen-taxonomy",
+        "quote": "合成过敏原词表：海鲜。",
+        "allergen": "海鲜"
+      }
+    },
+    {
+      "id": "DISH:D27",
+      "name": "低脂牛肉沙拉",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉，配生菜、圣女果和玉米。",
+        "venue_id": "V5",
+        "price": 18.0,
+        "spicy": 0,
+        "tags": [
+          "高蛋白",
+          "清淡",
+          "低脂"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.5,
+        "menu_rating_count": 21,
+        "protein_g": 28.0,
+        "vegetable_g": 200.0,
+        "freshness": 4.6,
+        "venue_name": "轻卡外卖·能量碗"
+      }
+    },
+    {
+      "id": "ING:圣女果",
+      "name": "圣女果",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 的配料：圣女果。",
+        "menu_name": "圣女果"
+      }
+    },
+    {
+      "id": "ING:油醋汁",
+      "name": "油醋汁",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 的配料：油醋汁。",
+        "menu_name": "油醋汁"
+      }
+    },
+    {
+      "id": "DISH:D28",
+      "name": "辣味鸡胸意面",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "中辣鸡胸意面，含小麦面和奶酪。",
+        "venue_id": "V5",
+        "price": 20.0,
+        "spicy": 2,
+        "tags": [
+          "辣",
+          "高蛋白",
+          "主食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "麸质",
+          "牛奶"
+        ],
+        "available": true,
+        "menu_rating": 4.2,
+        "menu_rating_count": 14,
+        "protein_g": 30.0,
+        "vegetable_g": 80.0,
+        "freshness": 4.2,
+        "venue_name": "轻卡外卖·能量碗"
+      }
+    },
+    {
+      "id": "ING:意大利面",
+      "name": "意大利面",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 的配料：意大利面。",
+        "menu_name": "意大利面"
+      }
+    },
+    {
+      "id": "ING:番茄酱",
+      "name": "番茄酱",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 的配料：番茄酱。",
+        "menu_name": "番茄酱"
+      }
+    },
+    {
+      "id": "ING:帕玛森奶酪",
+      "name": "帕玛森奶酪",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 的配料：帕玛森奶酪。",
+        "menu_name": "帕玛森奶酪"
+      }
+    },
+    {
+      "id": "DISH:D29",
+      "name": "花生酱香蕉奶昔",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "香蕉牛奶花生酱奶昔，含花生、牛奶和燕麦。",
+        "venue_id": "V5",
+        "price": 12.0,
+        "spicy": 0,
+        "tags": [
+          "饮品",
+          "高蛋白"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "牛奶",
+          "花生",
+          "麸质"
+        ],
+        "available": true,
+        "menu_rating": 4.4,
+        "menu_rating_count": 19,
+        "protein_g": 12.0,
+        "vegetable_g": 0.0,
+        "freshness": 4.8,
+        "venue_name": "轻卡外卖·能量碗"
+      }
+    },
+    {
+      "id": "ING:香蕉",
+      "name": "香蕉",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "花生酱香蕉奶昔 的配料：香蕉。",
+        "menu_name": "香蕉"
+      }
+    },
+    {
+      "id": "ING:牛奶",
+      "name": "牛奶",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "花生酱香蕉奶昔 的配料：牛奶。",
+        "menu_name": "牛奶"
+      }
+    },
+    {
+      "id": "DISH:D30",
+      "name": "时蔬豆腐羹",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D30",
+        "quote": "豆腐蔬菜羹，含大豆。",
+        "venue_id": "V5",
+        "price": 11.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "素食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "大豆"
+        ],
+        "available": true,
+        "menu_rating": 4.1,
+        "menu_rating_count": 12,
+        "protein_g": 11.0,
+        "vegetable_g": 100.0,
+        "freshness": 4.2,
+        "venue_name": "轻卡外卖·能量碗"
+      }
+    },
+    {
+      "id": "ING:嫩豆腐",
+      "name": "嫩豆腐",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D30",
+        "quote": "时蔬豆腐羹 的配料：嫩豆腐。",
+        "menu_name": "嫩豆腐"
+      }
+    },
+    {
+      "id": "DISH:D31",
+      "name": "素炒西兰花",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D31",
+        "quote": "蒜蓉清炒西兰花，全素少油。",
+        "venue_id": "V6",
+        "price": 10.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "素食",
+          "低脂"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.3,
+        "menu_rating_count": 20,
+        "protein_g": 4.0,
+        "vegetable_g": 200.0,
+        "freshness": 4.5,
+        "venue_name": "豆香外卖·素食铺"
+      }
+    },
+    {
+      "id": "DISH:D32",
+      "name": "杂粮饭配烤南瓜",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "糙米燕麦杂粮饭配烤南瓜和鹰嘴豆。",
+        "venue_id": "V6",
+        "price": 12.0,
+        "spicy": 0,
+        "tags": [
+          "素食",
+          "主食",
+          "清淡"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "麸质"
+        ],
+        "available": true,
+        "menu_rating": 4.2,
+        "menu_rating_count": 17,
+        "protein_g": 12.0,
+        "vegetable_g": 90.0,
+        "freshness": 4.1,
+        "venue_name": "豆香外卖·素食铺"
+      }
+    },
+    {
+      "id": "ING:南瓜",
+      "name": "南瓜",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "杂粮饭配烤南瓜 的配料：南瓜。",
+        "menu_name": "南瓜"
+      }
+    },
+    {
+      "id": "ING:鹰嘴豆",
+      "name": "鹰嘴豆",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "杂粮饭配烤南瓜 的配料：鹰嘴豆。",
+        "menu_name": "鹰嘴豆"
+      }
+    },
+    {
+      "id": "DISH:D33",
+      "name": "香菜豆干拌面",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D33",
+        "quote": "豆干香菜拌面，含小麦面与大豆制品。",
+        "venue_id": "V6",
+        "price": 11.0,
+        "spicy": 0,
+        "tags": [
+          "素食",
+          "主食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "麸质",
+          "大豆"
+        ],
+        "available": true,
+        "menu_rating": 4.5,
+        "menu_rating_count": 16,
+        "protein_g": 7.0,
+        "vegetable_g": 90.0,
+        "freshness": 4.3,
+        "venue_name": "豆香外卖·素食铺"
+      }
+    },
+    {
+      "id": "ING:豆干",
+      "name": "豆干",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D33",
+        "quote": "香菜豆干拌面 的配料：豆干。",
+        "menu_name": "豆干"
+      }
+    },
+    {
+      "id": "DISH:D34",
+      "name": "花生豆浆",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D34",
+        "quote": "黄豆与花生一起研磨的豆浆，含花生。",
+        "venue_id": "V6",
+        "price": 5.0,
+        "spicy": 0,
+        "tags": [
+          "饮品",
+          "高蛋白",
+          "素食"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [
+          "大豆",
+          "花生"
+        ],
+        "available": true,
+        "menu_rating": 4.3,
+        "menu_rating_count": 18,
+        "protein_g": 8.0,
+        "vegetable_g": 0.0,
+        "freshness": 4.7,
+        "venue_name": "豆香外卖·素食铺"
+      }
+    },
+    {
+      "id": "ING:花生",
+      "name": "花生",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D34",
+        "quote": "花生豆浆 的配料：花生。",
+        "menu_name": "花生"
+      }
+    },
+    {
+      "id": "DISH:D35",
+      "name": "蘑菇蔬菜汤",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇、胡萝卜和洋葱慢煮的蔬菜汤。",
+        "venue_id": "V6",
+        "price": 8.0,
+        "spicy": 0,
+        "tags": [
+          "清淡",
+          "素食",
+          "低脂"
+        ],
+        "allergen_status": "known",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.2,
+        "menu_rating_count": 15,
+        "protein_g": 5.0,
+        "vegetable_g": 150.0,
+        "freshness": 4.5,
+        "venue_name": "豆香外卖·素食铺"
+      }
+    },
+    {
+      "id": "ING:蘑菇",
+      "name": "蘑菇",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 的配料：蘑菇。",
+        "menu_name": "蘑菇"
+      }
+    },
+    {
+      "id": "ING:香草",
+      "name": "香草",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 的配料：香草。",
+        "menu_name": "香草"
+      }
+    },
+    {
+      "id": "DISH:D36",
+      "name": "咖喱鸡饭（过敏原待确认）",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D36",
+        "quote": "咖喱鸡饭，咖喱酱的过敏原信息未标注，需人工确认。",
+        "venue_id": "V6",
+        "price": 13.0,
+        "spicy": 0,
+        "tags": [
+          "高蛋白",
+          "主食"
+        ],
+        "allergen_status": "unknown",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.4,
+        "menu_rating_count": 9,
+        "protein_g": 25.0,
+        "vegetable_g": 100.0,
+        "freshness": 4.2,
+        "venue_name": "豆香外卖·素食铺"
+      }
+    },
+    {
+      "id": "ING:咖喱酱",
+      "name": "咖喱酱",
+      "type": "Ingredient",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D36",
+        "quote": "咖喱鸡饭（过敏原待确认） 的配料：咖喱酱。",
+        "menu_name": "咖喱酱"
+      }
+    },
+    {
+      "id": "DISH:D37",
+      "name": "照烧鸡腿饭（过敏原待确认）",
+      "type": "Dish",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D37",
+        "quote": "照烧鸡腿饭，照烧汁过敏原信息缺失，需人工确认。",
+        "venue_id": "V5",
+        "price": 14.0,
+        "spicy": 0,
+        "tags": [
+          "高蛋白",
+          "主食"
+        ],
+        "allergen_status": "unknown",
+        "declared_allergens": [],
+        "available": true,
+        "menu_rating": 4.5,
+        "menu_rating_count": 8,
+        "protein_g": 26.0,
+        "vegetable_g": 80.0,
+        "freshness": 4.3,
+        "venue_name": "轻卡外卖·能量碗"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DISH:D01",
+      "target": "VENUE:V1",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 由 青禾食堂·轻食窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D01",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D01",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D01",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D01",
+      "target": "ING:鸡胸肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 含配料 鸡胸肉。"
+      }
+    },
+    {
+      "source": "DISH:D01",
+      "target": "ING:西兰花",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 含配料 西兰花。"
+      }
+    },
+    {
+      "source": "DISH:D01",
+      "target": "ING:糙米",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 含配料 糙米。"
+      }
+    },
+    {
+      "source": "DISH:D01",
+      "target": "ING:橄榄油",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D01",
+        "quote": "香煎鸡胸西兰花糙米饭 含配料 橄榄油。"
+      }
+    },
+    {
+      "source": "DISH:D02",
+      "target": "VENUE:V1",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 由 青禾食堂·轻食窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D02",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D02",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D02",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D02",
+      "target": "ING:番茄",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 含配料 番茄。"
+      }
+    },
+    {
+      "source": "DISH:D02",
+      "target": "ING:北豆腐",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 含配料 北豆腐。"
+      }
+    },
+    {
+      "source": "ING:北豆腐",
+      "target": "ALLERGEN:大豆",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "配料 北豆腐 标注过敏原 大豆。"
+      }
+    },
+    {
+      "source": "DISH:D02",
+      "target": "ING:香菇",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 含配料 香菇。"
+      }
+    },
+    {
+      "source": "DISH:D02",
+      "target": "ING:米饭",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D02",
+        "quote": "番茄豆腐菌菇汤饭 含配料 米饭。"
+      }
+    },
+    {
+      "source": "DISH:D03",
+      "target": "VENUE:V1",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "香菇青菜面 由 青禾食堂·轻食窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D03",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "香菇青菜面 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D03",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "香菇青菜面 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D03",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "香菇青菜面 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D03",
+      "target": "ING:香菇",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "香菇青菜面 含配料 香菇。"
+      }
+    },
+    {
+      "source": "DISH:D03",
+      "target": "ING:青菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "香菇青菜面 含配料 青菜。"
+      }
+    },
+    {
+      "source": "DISH:D03",
+      "target": "ING:小麦面",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "香菇青菜面 含配料 小麦面。"
+      }
+    },
+    {
+      "source": "ING:小麦面",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D03",
+        "quote": "配料 小麦面 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D04",
+      "target": "VENUE:V1",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 由 青禾食堂·轻食窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D04",
+      "target": "TAG:辣",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 标签：辣。"
+      }
+    },
+    {
+      "source": "DISH:D04",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D04",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D04",
+      "target": "ING:鸡丁",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 含配料 鸡丁。"
+      }
+    },
+    {
+      "source": "DISH:D04",
+      "target": "ING:花生米",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 含配料 花生米。"
+      }
+    },
+    {
+      "source": "ING:花生米",
+      "target": "ALLERGEN:花生",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "配料 花生米 标注过敏原 花生。"
+      }
+    },
+    {
+      "source": "DISH:D04",
+      "target": "ING:黄瓜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 含配料 黄瓜。"
+      }
+    },
+    {
+      "source": "DISH:D04",
+      "target": "ING:米饭",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 含配料 米饭。"
+      }
+    },
+    {
+      "source": "DISH:D04",
+      "target": "ING:干辣椒",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D04",
+        "quote": "宫保鸡丁盖饭 含配料 干辣椒。"
+      }
+    },
+    {
+      "source": "DISH:D05",
+      "target": "VENUE:V1",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 由 青禾食堂·轻食窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D05",
+      "target": "TAG:辣",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 标签：辣。"
+      }
+    },
+    {
+      "source": "DISH:D05",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D05",
+      "target": "ING:牛肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 含配料 牛肉。"
+      }
+    },
+    {
+      "source": "DISH:D05",
+      "target": "ING:香菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 含配料 香菜。"
+      }
+    },
+    {
+      "source": "DISH:D05",
+      "target": "ING:辣椒油",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 含配料 辣椒油。"
+      }
+    },
+    {
+      "source": "DISH:D05",
+      "target": "ING:白芝麻",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "香菜拌牛肉 含配料 白芝麻。"
+      }
+    },
+    {
+      "source": "ING:白芝麻",
+      "target": "ALLERGEN:芝麻",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D05",
+        "quote": "配料 白芝麻 标注过敏原 芝麻。"
+      }
+    },
+    {
+      "source": "DISH:D06",
+      "target": "VENUE:V1",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D06",
+        "quote": "现磨豆浆 由 青禾食堂·轻食窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D06",
+      "target": "TAG:饮品",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D06",
+        "quote": "现磨豆浆 标签：饮品。"
+      }
+    },
+    {
+      "source": "DISH:D06",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D06",
+        "quote": "现磨豆浆 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D06",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D06",
+        "quote": "现磨豆浆 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D06",
+      "target": "ING:黄豆",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D06",
+        "quote": "现磨豆浆 含配料 黄豆。"
+      }
+    },
+    {
+      "source": "ING:黄豆",
+      "target": "ALLERGEN:大豆",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D06",
+        "quote": "配料 黄豆 标注过敏原 大豆。"
+      }
+    },
+    {
+      "source": "DISH:D06",
+      "target": "ING:水",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D06",
+        "quote": "现磨豆浆 含配料 水。"
+      }
+    },
+    {
+      "source": "DISH:D07",
+      "target": "VENUE:V2",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "水煮牛肉 由 红椒食堂·风味窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D07",
+      "target": "TAG:辣",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "水煮牛肉 标签：辣。"
+      }
+    },
+    {
+      "source": "DISH:D07",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "水煮牛肉 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D07",
+      "target": "ING:牛肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "水煮牛肉 含配料 牛肉。"
+      }
+    },
+    {
+      "source": "DISH:D07",
+      "target": "ING:豆芽",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "水煮牛肉 含配料 豆芽。"
+      }
+    },
+    {
+      "source": "DISH:D07",
+      "target": "ING:干辣椒",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "水煮牛肉 含配料 干辣椒。"
+      }
+    },
+    {
+      "source": "DISH:D07",
+      "target": "ING:花椒",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "水煮牛肉 含配料 花椒。"
+      }
+    },
+    {
+      "source": "DISH:D07",
+      "target": "ING:香菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D07",
+        "quote": "水煮牛肉 含配料 香菜。"
+      }
+    },
+    {
+      "source": "DISH:D08",
+      "target": "VENUE:V2",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "麻婆豆腐 由 红椒食堂·风味窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D08",
+      "target": "TAG:辣",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "麻婆豆腐 标签：辣。"
+      }
+    },
+    {
+      "source": "DISH:D08",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "麻婆豆腐 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D08",
+      "target": "ING:豆腐",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "麻婆豆腐 含配料 豆腐。"
+      }
+    },
+    {
+      "source": "ING:豆腐",
+      "target": "ALLERGEN:大豆",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "配料 豆腐 标注过敏原 大豆。"
+      }
+    },
+    {
+      "source": "DISH:D08",
+      "target": "ING:豆瓣酱",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "麻婆豆腐 含配料 豆瓣酱。"
+      }
+    },
+    {
+      "source": "ING:豆瓣酱",
+      "target": "ALLERGEN:大豆",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "配料 豆瓣酱 标注过敏原 大豆。"
+      }
+    },
+    {
+      "source": "ING:豆瓣酱",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "配料 豆瓣酱 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D08",
+      "target": "ING:花椒",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "麻婆豆腐 含配料 花椒。"
+      }
+    },
+    {
+      "source": "DISH:D08",
+      "target": "ING:葱",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D08",
+        "quote": "麻婆豆腐 含配料 葱。"
+      }
+    },
+    {
+      "source": "DISH:D09",
+      "target": "VENUE:V2",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 由 红椒食堂·风味窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D09",
+      "target": "TAG:辣",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 标签：辣。"
+      }
+    },
+    {
+      "source": "DISH:D09",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D09",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D09",
+      "target": "ING:鸡腿",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 含配料 鸡腿。"
+      }
+    },
+    {
+      "source": "DISH:D09",
+      "target": "ING:汉堡面包",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 含配料 汉堡面包。"
+      }
+    },
+    {
+      "source": "ING:汉堡面包",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "配料 汉堡面包 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "ING:汉堡面包",
+      "target": "ALLERGEN:鸡蛋",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "配料 汉堡面包 标注过敏原 鸡蛋。"
+      }
+    },
+    {
+      "source": "ING:汉堡面包",
+      "target": "ALLERGEN:牛奶",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "配料 汉堡面包 标注过敏原 牛奶。"
+      }
+    },
+    {
+      "source": "DISH:D09",
+      "target": "ING:生菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 含配料 生菜。"
+      }
+    },
+    {
+      "source": "DISH:D09",
+      "target": "ING:花生酱",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 含配料 花生酱。"
+      }
+    },
+    {
+      "source": "ING:花生酱",
+      "target": "ALLERGEN:花生",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "配料 花生酱 标注过敏原 花生。"
+      }
+    },
+    {
+      "source": "DISH:D09",
+      "target": "ING:辣椒",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D09",
+        "quote": "香辣鸡腿堡 含配料 辣椒。"
+      }
+    },
+    {
+      "source": "DISH:D10",
+      "target": "VENUE:V2",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D10",
+        "quote": "花生酱拌面 由 红椒食堂·风味窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D10",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D10",
+        "quote": "花生酱拌面 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D10",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D10",
+        "quote": "花生酱拌面 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D10",
+      "target": "ING:面条",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D10",
+        "quote": "花生酱拌面 含配料 面条。"
+      }
+    },
+    {
+      "source": "ING:面条",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D10",
+        "quote": "配料 面条 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D10",
+      "target": "ING:花生酱",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D10",
+        "quote": "花生酱拌面 含配料 花生酱。"
+      }
+    },
+    {
+      "source": "DISH:D10",
+      "target": "ING:黄瓜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D10",
+        "quote": "花生酱拌面 含配料 黄瓜。"
+      }
+    },
+    {
+      "source": "DISH:D10",
+      "target": "ING:白芝麻",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D10",
+        "quote": "花生酱拌面 含配料 白芝麻。"
+      }
+    },
+    {
+      "source": "DISH:D11",
+      "target": "VENUE:V2",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "青椒土豆丝 由 红椒食堂·风味窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D11",
+      "target": "TAG:辣",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "青椒土豆丝 标签：辣。"
+      }
+    },
+    {
+      "source": "DISH:D11",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "青椒土豆丝 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D11",
+      "target": "TAG:低脂",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "青椒土豆丝 标签：低脂。"
+      }
+    },
+    {
+      "source": "DISH:D11",
+      "target": "ING:土豆",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "青椒土豆丝 含配料 土豆。"
+      }
+    },
+    {
+      "source": "DISH:D11",
+      "target": "ING:青椒",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "青椒土豆丝 含配料 青椒。"
+      }
+    },
+    {
+      "source": "DISH:D11",
+      "target": "ING:米醋",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D11",
+        "quote": "青椒土豆丝 含配料 米醋。"
+      }
+    },
+    {
+      "source": "DISH:D12",
+      "target": "VENUE:V2",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "香菜豆腐羹 由 红椒食堂·风味窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D12",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "香菜豆腐羹 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D12",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "香菜豆腐羹 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D12",
+      "target": "ING:内酯豆腐",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "香菜豆腐羹 含配料 内酯豆腐。"
+      }
+    },
+    {
+      "source": "ING:内酯豆腐",
+      "target": "ALLERGEN:大豆",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "配料 内酯豆腐 标注过敏原 大豆。"
+      }
+    },
+    {
+      "source": "DISH:D12",
+      "target": "ING:香菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "香菜豆腐羹 含配料 香菜。"
+      }
+    },
+    {
+      "source": "DISH:D12",
+      "target": "ING:鸡蛋",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "香菜豆腐羹 含配料 鸡蛋。"
+      }
+    },
+    {
+      "source": "ING:鸡蛋",
+      "target": "ALLERGEN:鸡蛋",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "配料 鸡蛋 标注过敏原 鸡蛋。"
+      }
+    },
+    {
+      "source": "DISH:D12",
+      "target": "ING:淀粉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D12",
+        "quote": "香菜豆腐羹 含配料 淀粉。"
+      }
+    },
+    {
+      "source": "DISH:D13",
+      "target": "VENUE:V3",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "牛肉拉面 由 南苑食堂·面点窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D13",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "牛肉拉面 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D13",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "牛肉拉面 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D13",
+      "target": "ING:牛肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "牛肉拉面 含配料 牛肉。"
+      }
+    },
+    {
+      "source": "DISH:D13",
+      "target": "ING:拉面",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "牛肉拉面 含配料 拉面。"
+      }
+    },
+    {
+      "source": "ING:拉面",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "配料 拉面 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D13",
+      "target": "ING:香菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "牛肉拉面 含配料 香菜。"
+      }
+    },
+    {
+      "source": "DISH:D13",
+      "target": "ING:白萝卜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "牛肉拉面 含配料 白萝卜。"
+      }
+    },
+    {
+      "source": "DISH:D13",
+      "target": "ING:葱",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D13",
+        "quote": "牛肉拉面 含配料 葱。"
+      }
+    },
+    {
+      "source": "DISH:D14",
+      "target": "VENUE:V3",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D14",
+        "quote": "番茄鸡蛋面 由 南苑食堂·面点窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D14",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D14",
+        "quote": "番茄鸡蛋面 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D14",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D14",
+        "quote": "番茄鸡蛋面 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D14",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D14",
+        "quote": "番茄鸡蛋面 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D14",
+      "target": "ING:番茄",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D14",
+        "quote": "番茄鸡蛋面 含配料 番茄。"
+      }
+    },
+    {
+      "source": "DISH:D14",
+      "target": "ING:鸡蛋",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D14",
+        "quote": "番茄鸡蛋面 含配料 鸡蛋。"
+      }
+    },
+    {
+      "source": "DISH:D14",
+      "target": "ING:小麦面",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D14",
+        "quote": "番茄鸡蛋面 含配料 小麦面。"
+      }
+    },
+    {
+      "source": "DISH:D14",
+      "target": "ING:青菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D14",
+        "quote": "番茄鸡蛋面 含配料 青菜。"
+      }
+    },
+    {
+      "source": "DISH:D15",
+      "target": "VENUE:V3",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 由 南苑食堂·面点窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D15",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D15",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D15",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D15",
+      "target": "ING:饺子皮",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 含配料 饺子皮。"
+      }
+    },
+    {
+      "source": "ING:饺子皮",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "配料 饺子皮 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D15",
+      "target": "ING:韭菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 含配料 韭菜。"
+      }
+    },
+    {
+      "source": "DISH:D15",
+      "target": "ING:鸡蛋",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 含配料 鸡蛋。"
+      }
+    },
+    {
+      "source": "DISH:D15",
+      "target": "ING:木耳",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 含配料 木耳。"
+      }
+    },
+    {
+      "source": "DISH:D15",
+      "target": "ING:香菇",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D15",
+        "quote": "素三鲜水饺 含配料 香菇。"
+      }
+    },
+    {
+      "source": "DISH:D16",
+      "target": "VENUE:V3",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 由 南苑食堂·面点窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D16",
+      "target": "TAG:辣",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 标签：辣。"
+      }
+    },
+    {
+      "source": "DISH:D16",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D16",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D16",
+      "target": "ING:红薯粉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 含配料 红薯粉。"
+      }
+    },
+    {
+      "source": "DISH:D16",
+      "target": "ING:花生碎",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 含配料 花生碎。"
+      }
+    },
+    {
+      "source": "ING:花生碎",
+      "target": "ALLERGEN:花生",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "配料 花生碎 标注过敏原 花生。"
+      }
+    },
+    {
+      "source": "DISH:D16",
+      "target": "ING:香菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 含配料 香菜。"
+      }
+    },
+    {
+      "source": "DISH:D16",
+      "target": "ING:醋",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 含配料 醋。"
+      }
+    },
+    {
+      "source": "DISH:D16",
+      "target": "ING:辣椒油",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D16",
+        "quote": "酸辣粉 含配料 辣椒油。"
+      }
+    },
+    {
+      "source": "DISH:D17",
+      "target": "VENUE:V3",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭 由 南苑食堂·面点窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D17",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D17",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D17",
+      "target": "ING:猪肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭 含配料 猪肉。"
+      }
+    },
+    {
+      "source": "DISH:D17",
+      "target": "ING:米饭",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭 含配料 米饭。"
+      }
+    },
+    {
+      "source": "DISH:D17",
+      "target": "ING:卤汁",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭 含配料 卤汁。"
+      }
+    },
+    {
+      "source": "ING:卤汁",
+      "target": "ALLERGEN:大豆",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "配料 卤汁 标注过敏原 大豆。"
+      }
+    },
+    {
+      "source": "ING:卤汁",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "配料 卤汁 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D17",
+      "target": "ING:青菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭 含配料 青菜。"
+      }
+    },
+    {
+      "source": "DISH:D17",
+      "target": "ING:鸡蛋",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D17",
+        "quote": "卤肉饭 含配料 鸡蛋。"
+      }
+    },
+    {
+      "source": "DISH:D18",
+      "target": "VENUE:V3",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "豆浆油条套餐 由 南苑食堂·面点窗口 提供。"
+      }
+    },
+    {
+      "source": "DISH:D18",
+      "target": "TAG:饮品",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "豆浆油条套餐 标签：饮品。"
+      }
+    },
+    {
+      "source": "DISH:D18",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "豆浆油条套餐 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D18",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "豆浆油条套餐 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D18",
+      "target": "ING:黄豆",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "豆浆油条套餐 含配料 黄豆。"
+      }
+    },
+    {
+      "source": "DISH:D18",
+      "target": "ING:面粉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "豆浆油条套餐 含配料 面粉。"
+      }
+    },
+    {
+      "source": "ING:面粉",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "配料 面粉 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D18",
+      "target": "ING:食用油",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D18",
+        "quote": "豆浆油条套餐 含配料 食用油。"
+      }
+    },
+    {
+      "source": "DISH:D19",
+      "target": "VENUE:V4",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄牛腩饭 由 暖巷外卖·家常小馆 提供。"
+      }
+    },
+    {
+      "source": "DISH:D19",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄牛腩饭 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D19",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄牛腩饭 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D19",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄牛腩饭 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D19",
+      "target": "ING:牛腩",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄牛腩饭 含配料 牛腩。"
+      }
+    },
+    {
+      "source": "DISH:D19",
+      "target": "ING:番茄",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄牛腩饭 含配料 番茄。"
+      }
+    },
+    {
+      "source": "DISH:D19",
+      "target": "ING:米饭",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄牛腩饭 含配料 米饭。"
+      }
+    },
+    {
+      "source": "DISH:D19",
+      "target": "ING:胡萝卜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D19",
+        "quote": "番茄牛腩饭 含配料 胡萝卜。"
+      }
+    },
+    {
+      "source": "DISH:D20",
+      "target": "VENUE:V4",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D20",
+        "quote": "清炒时蔬 由 暖巷外卖·家常小馆 提供。"
+      }
+    },
+    {
+      "source": "DISH:D20",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D20",
+        "quote": "清炒时蔬 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D20",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D20",
+        "quote": "清炒时蔬 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D20",
+      "target": "TAG:低脂",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D20",
+        "quote": "清炒时蔬 标签：低脂。"
+      }
+    },
+    {
+      "source": "DISH:D20",
+      "target": "ING:时令蔬菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D20",
+        "quote": "清炒时蔬 含配料 时令蔬菜。"
+      }
+    },
+    {
+      "source": "DISH:D20",
+      "target": "ING:蒜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D20",
+        "quote": "清炒时蔬 含配料 蒜。"
+      }
+    },
+    {
+      "source": "DISH:D20",
+      "target": "ING:橄榄油",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D20",
+        "quote": "清炒时蔬 含配料 橄榄油。"
+      }
+    },
+    {
+      "source": "DISH:D21",
+      "target": "VENUE:V4",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 由 暖巷外卖·家常小馆 提供。"
+      }
+    },
+    {
+      "source": "DISH:D21",
+      "target": "TAG:辣",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 标签：辣。"
+      }
+    },
+    {
+      "source": "DISH:D21",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D21",
+      "target": "ING:牛肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 含配料 牛肉。"
+      }
+    },
+    {
+      "source": "DISH:D21",
+      "target": "ING:芹菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 含配料 芹菜。"
+      }
+    },
+    {
+      "source": "DISH:D21",
+      "target": "ING:小米椒",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 含配料 小米椒。"
+      }
+    },
+    {
+      "source": "DISH:D21",
+      "target": "ING:香菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 含配料 香菜。"
+      }
+    },
+    {
+      "source": "DISH:D21",
+      "target": "ING:酱油",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "小炒黄牛肉 含配料 酱油。"
+      }
+    },
+    {
+      "source": "ING:酱油",
+      "target": "ALLERGEN:大豆",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "配料 酱油 标注过敏原 大豆。"
+      }
+    },
+    {
+      "source": "ING:酱油",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D21",
+        "quote": "配料 酱油 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D22",
+      "target": "VENUE:V4",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D22",
+        "quote": "香菜花生拌鸡丝 由 暖巷外卖·家常小馆 提供。"
+      }
+    },
+    {
+      "source": "DISH:D22",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D22",
+        "quote": "香菜花生拌鸡丝 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D22",
+      "target": "TAG:辣",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D22",
+        "quote": "香菜花生拌鸡丝 标签：辣。"
+      }
+    },
+    {
+      "source": "DISH:D22",
+      "target": "ING:鸡胸肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D22",
+        "quote": "香菜花生拌鸡丝 含配料 鸡胸肉。"
+      }
+    },
+    {
+      "source": "DISH:D22",
+      "target": "ING:香菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D22",
+        "quote": "香菜花生拌鸡丝 含配料 香菜。"
+      }
+    },
+    {
+      "source": "DISH:D22",
+      "target": "ING:花生碎",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D22",
+        "quote": "香菜花生拌鸡丝 含配料 花生碎。"
+      }
+    },
+    {
+      "source": "DISH:D22",
+      "target": "ING:白芝麻",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D22",
+        "quote": "香菜花生拌鸡丝 含配料 白芝麻。"
+      }
+    },
+    {
+      "source": "DISH:D22",
+      "target": "ING:辣椒油",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D22",
+        "quote": "香菜花生拌鸡丝 含配料 辣椒油。"
+      }
+    },
+    {
+      "source": "DISH:D23",
+      "target": "VENUE:V4",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 由 暖巷外卖·家常小馆 提供。"
+      }
+    },
+    {
+      "source": "DISH:D23",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D23",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D23",
+      "target": "ING:玉米",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 含配料 玉米。"
+      }
+    },
+    {
+      "source": "DISH:D23",
+      "target": "ING:排骨",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 含配料 排骨。"
+      }
+    },
+    {
+      "source": "DISH:D23",
+      "target": "ING:姜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 含配料 姜。"
+      }
+    },
+    {
+      "source": "DISH:D23",
+      "target": "ING:枸杞",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D23",
+        "quote": "玉米排骨汤 含配料 枸杞。"
+      }
+    },
+    {
+      "source": "DISH:D24",
+      "target": "VENUE:V4",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "酸梅汤 由 暖巷外卖·家常小馆 提供。"
+      }
+    },
+    {
+      "source": "DISH:D24",
+      "target": "TAG:饮品",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "酸梅汤 标签：饮品。"
+      }
+    },
+    {
+      "source": "DISH:D24",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "酸梅汤 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D24",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "酸梅汤 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D24",
+      "target": "ING:乌梅",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "酸梅汤 含配料 乌梅。"
+      }
+    },
+    {
+      "source": "DISH:D24",
+      "target": "ING:山楂",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "酸梅汤 含配料 山楂。"
+      }
+    },
+    {
+      "source": "DISH:D24",
+      "target": "ING:冰糖",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D24",
+        "quote": "酸梅汤 含配料 冰糖。"
+      }
+    },
+    {
+      "source": "DISH:D25",
+      "target": "VENUE:V5",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 由 轻卡外卖·能量碗 提供。"
+      }
+    },
+    {
+      "source": "DISH:D25",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D25",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D25",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D25",
+      "target": "ING:鸡胸肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 含配料 鸡胸肉。"
+      }
+    },
+    {
+      "source": "DISH:D25",
+      "target": "ING:藜麦",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 含配料 藜麦。"
+      }
+    },
+    {
+      "source": "DISH:D25",
+      "target": "ING:生菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 含配料 生菜。"
+      }
+    },
+    {
+      "source": "DISH:D25",
+      "target": "ING:牛油果",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 含配料 牛油果。"
+      }
+    },
+    {
+      "source": "DISH:D25",
+      "target": "ING:橄榄油",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D25",
+        "quote": "香煎鸡胸藜麦碗 含配料 橄榄油。"
+      }
+    },
+    {
+      "source": "DISH:D26",
+      "target": "VENUE:V5",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼饭 由 轻卡外卖·能量碗 提供。"
+      }
+    },
+    {
+      "source": "DISH:D26",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼饭 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D26",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼饭 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D26",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼饭 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D26",
+      "target": "ING:三文鱼",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼饭 含配料 三文鱼。"
+      }
+    },
+    {
+      "source": "ING:三文鱼",
+      "target": "ALLERGEN:海鲜",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "配料 三文鱼 标注过敏原 海鲜。"
+      }
+    },
+    {
+      "source": "DISH:D26",
+      "target": "ING:米饭",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼饭 含配料 米饭。"
+      }
+    },
+    {
+      "source": "DISH:D26",
+      "target": "ING:西兰花",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼饭 含配料 西兰花。"
+      }
+    },
+    {
+      "source": "DISH:D26",
+      "target": "ING:照烧汁",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "照烧三文鱼饭 含配料 照烧汁。"
+      }
+    },
+    {
+      "source": "ING:照烧汁",
+      "target": "ALLERGEN:大豆",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "配料 照烧汁 标注过敏原 大豆。"
+      }
+    },
+    {
+      "source": "ING:照烧汁",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D26",
+        "quote": "配料 照烧汁 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D27",
+      "target": "VENUE:V5",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 由 轻卡外卖·能量碗 提供。"
+      }
+    },
+    {
+      "source": "DISH:D27",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D27",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D27",
+      "target": "TAG:低脂",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 标签：低脂。"
+      }
+    },
+    {
+      "source": "DISH:D27",
+      "target": "ING:牛肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 含配料 牛肉。"
+      }
+    },
+    {
+      "source": "DISH:D27",
+      "target": "ING:生菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 含配料 生菜。"
+      }
+    },
+    {
+      "source": "DISH:D27",
+      "target": "ING:圣女果",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 含配料 圣女果。"
+      }
+    },
+    {
+      "source": "DISH:D27",
+      "target": "ING:玉米",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 含配料 玉米。"
+      }
+    },
+    {
+      "source": "DISH:D27",
+      "target": "ING:油醋汁",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D27",
+        "quote": "低脂牛肉沙拉 含配料 油醋汁。"
+      }
+    },
+    {
+      "source": "DISH:D28",
+      "target": "VENUE:V5",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 由 轻卡外卖·能量碗 提供。"
+      }
+    },
+    {
+      "source": "DISH:D28",
+      "target": "TAG:辣",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 标签：辣。"
+      }
+    },
+    {
+      "source": "DISH:D28",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D28",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D28",
+      "target": "ING:鸡胸肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 含配料 鸡胸肉。"
+      }
+    },
+    {
+      "source": "DISH:D28",
+      "target": "ING:意大利面",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 含配料 意大利面。"
+      }
+    },
+    {
+      "source": "ING:意大利面",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "配料 意大利面 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D28",
+      "target": "ING:辣椒",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 含配料 辣椒。"
+      }
+    },
+    {
+      "source": "DISH:D28",
+      "target": "ING:番茄酱",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 含配料 番茄酱。"
+      }
+    },
+    {
+      "source": "DISH:D28",
+      "target": "ING:帕玛森奶酪",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "辣味鸡胸意面 含配料 帕玛森奶酪。"
+      }
+    },
+    {
+      "source": "ING:帕玛森奶酪",
+      "target": "ALLERGEN:牛奶",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D28",
+        "quote": "配料 帕玛森奶酪 标注过敏原 牛奶。"
+      }
+    },
+    {
+      "source": "DISH:D29",
+      "target": "VENUE:V5",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "花生酱香蕉奶昔 由 轻卡外卖·能量碗 提供。"
+      }
+    },
+    {
+      "source": "DISH:D29",
+      "target": "TAG:饮品",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "花生酱香蕉奶昔 标签：饮品。"
+      }
+    },
+    {
+      "source": "DISH:D29",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "花生酱香蕉奶昔 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D29",
+      "target": "ING:香蕉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "花生酱香蕉奶昔 含配料 香蕉。"
+      }
+    },
+    {
+      "source": "DISH:D29",
+      "target": "ING:牛奶",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "花生酱香蕉奶昔 含配料 牛奶。"
+      }
+    },
+    {
+      "source": "ING:牛奶",
+      "target": "ALLERGEN:牛奶",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "配料 牛奶 标注过敏原 牛奶。"
+      }
+    },
+    {
+      "source": "DISH:D29",
+      "target": "ING:花生酱",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "花生酱香蕉奶昔 含配料 花生酱。"
+      }
+    },
+    {
+      "source": "DISH:D29",
+      "target": "ING:燕麦",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "花生酱香蕉奶昔 含配料 燕麦。"
+      }
+    },
+    {
+      "source": "ING:燕麦",
+      "target": "ALLERGEN:麸质",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D29",
+        "quote": "配料 燕麦 标注过敏原 麸质。"
+      }
+    },
+    {
+      "source": "DISH:D30",
+      "target": "VENUE:V5",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D30",
+        "quote": "时蔬豆腐羹 由 轻卡外卖·能量碗 提供。"
+      }
+    },
+    {
+      "source": "DISH:D30",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D30",
+        "quote": "时蔬豆腐羹 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D30",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D30",
+        "quote": "时蔬豆腐羹 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D30",
+      "target": "ING:嫩豆腐",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D30",
+        "quote": "时蔬豆腐羹 含配料 嫩豆腐。"
+      }
+    },
+    {
+      "source": "ING:嫩豆腐",
+      "target": "ALLERGEN:大豆",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D30",
+        "quote": "配料 嫩豆腐 标注过敏原 大豆。"
+      }
+    },
+    {
+      "source": "DISH:D30",
+      "target": "ING:西兰花",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D30",
+        "quote": "时蔬豆腐羹 含配料 西兰花。"
+      }
+    },
+    {
+      "source": "DISH:D30",
+      "target": "ING:胡萝卜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D30",
+        "quote": "时蔬豆腐羹 含配料 胡萝卜。"
+      }
+    },
+    {
+      "source": "DISH:D30",
+      "target": "ING:淀粉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D30",
+        "quote": "时蔬豆腐羹 含配料 淀粉。"
+      }
+    },
+    {
+      "source": "DISH:D31",
+      "target": "VENUE:V6",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D31",
+        "quote": "素炒西兰花 由 豆香外卖·素食铺 提供。"
+      }
+    },
+    {
+      "source": "DISH:D31",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D31",
+        "quote": "素炒西兰花 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D31",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D31",
+        "quote": "素炒西兰花 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D31",
+      "target": "TAG:低脂",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D31",
+        "quote": "素炒西兰花 标签：低脂。"
+      }
+    },
+    {
+      "source": "DISH:D31",
+      "target": "ING:西兰花",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D31",
+        "quote": "素炒西兰花 含配料 西兰花。"
+      }
+    },
+    {
+      "source": "DISH:D31",
+      "target": "ING:蒜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D31",
+        "quote": "素炒西兰花 含配料 蒜。"
+      }
+    },
+    {
+      "source": "DISH:D31",
+      "target": "ING:橄榄油",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D31",
+        "quote": "素炒西兰花 含配料 橄榄油。"
+      }
+    },
+    {
+      "source": "DISH:D32",
+      "target": "VENUE:V6",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "杂粮饭配烤南瓜 由 豆香外卖·素食铺 提供。"
+      }
+    },
+    {
+      "source": "DISH:D32",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "杂粮饭配烤南瓜 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D32",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "杂粮饭配烤南瓜 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D32",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "杂粮饭配烤南瓜 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D32",
+      "target": "ING:糙米",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "杂粮饭配烤南瓜 含配料 糙米。"
+      }
+    },
+    {
+      "source": "DISH:D32",
+      "target": "ING:燕麦",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "杂粮饭配烤南瓜 含配料 燕麦。"
+      }
+    },
+    {
+      "source": "DISH:D32",
+      "target": "ING:南瓜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "杂粮饭配烤南瓜 含配料 南瓜。"
+      }
+    },
+    {
+      "source": "DISH:D32",
+      "target": "ING:鹰嘴豆",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D32",
+        "quote": "杂粮饭配烤南瓜 含配料 鹰嘴豆。"
+      }
+    },
+    {
+      "source": "DISH:D33",
+      "target": "VENUE:V6",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D33",
+        "quote": "香菜豆干拌面 由 豆香外卖·素食铺 提供。"
+      }
+    },
+    {
+      "source": "DISH:D33",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D33",
+        "quote": "香菜豆干拌面 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D33",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D33",
+        "quote": "香菜豆干拌面 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D33",
+      "target": "ING:小麦面",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D33",
+        "quote": "香菜豆干拌面 含配料 小麦面。"
+      }
+    },
+    {
+      "source": "DISH:D33",
+      "target": "ING:豆干",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D33",
+        "quote": "香菜豆干拌面 含配料 豆干。"
+      }
+    },
+    {
+      "source": "ING:豆干",
+      "target": "ALLERGEN:大豆",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D33",
+        "quote": "配料 豆干 标注过敏原 大豆。"
+      }
+    },
+    {
+      "source": "DISH:D33",
+      "target": "ING:香菜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D33",
+        "quote": "香菜豆干拌面 含配料 香菜。"
+      }
+    },
+    {
+      "source": "DISH:D33",
+      "target": "ING:醋",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D33",
+        "quote": "香菜豆干拌面 含配料 醋。"
+      }
+    },
+    {
+      "source": "DISH:D34",
+      "target": "VENUE:V6",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D34",
+        "quote": "花生豆浆 由 豆香外卖·素食铺 提供。"
+      }
+    },
+    {
+      "source": "DISH:D34",
+      "target": "TAG:饮品",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D34",
+        "quote": "花生豆浆 标签：饮品。"
+      }
+    },
+    {
+      "source": "DISH:D34",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D34",
+        "quote": "花生豆浆 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D34",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D34",
+        "quote": "花生豆浆 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D34",
+      "target": "ING:黄豆",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D34",
+        "quote": "花生豆浆 含配料 黄豆。"
+      }
+    },
+    {
+      "source": "DISH:D34",
+      "target": "ING:花生",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D34",
+        "quote": "花生豆浆 含配料 花生。"
+      }
+    },
+    {
+      "source": "ING:花生",
+      "target": "ALLERGEN:花生",
+      "type": "HAS_ALLERGEN",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D34",
+        "quote": "配料 花生 标注过敏原 花生。"
+      }
+    },
+    {
+      "source": "DISH:D34",
+      "target": "ING:水",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D34",
+        "quote": "花生豆浆 含配料 水。"
+      }
+    },
+    {
+      "source": "DISH:D35",
+      "target": "VENUE:V6",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 由 豆香外卖·素食铺 提供。"
+      }
+    },
+    {
+      "source": "DISH:D35",
+      "target": "TAG:清淡",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 标签：清淡。"
+      }
+    },
+    {
+      "source": "DISH:D35",
+      "target": "TAG:素食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 标签：素食。"
+      }
+    },
+    {
+      "source": "DISH:D35",
+      "target": "TAG:低脂",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 标签：低脂。"
+      }
+    },
+    {
+      "source": "DISH:D35",
+      "target": "ING:蘑菇",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 含配料 蘑菇。"
+      }
+    },
+    {
+      "source": "DISH:D35",
+      "target": "ING:胡萝卜",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 含配料 胡萝卜。"
+      }
+    },
+    {
+      "source": "DISH:D35",
+      "target": "ING:洋葱",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 含配料 洋葱。"
+      }
+    },
+    {
+      "source": "DISH:D35",
+      "target": "ING:香草",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D35",
+        "quote": "蘑菇蔬菜汤 含配料 香草。"
+      }
+    },
+    {
+      "source": "DISH:D36",
+      "target": "VENUE:V6",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D36",
+        "quote": "咖喱鸡饭（过敏原待确认） 由 豆香外卖·素食铺 提供。"
+      }
+    },
+    {
+      "source": "DISH:D36",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D36",
+        "quote": "咖喱鸡饭（过敏原待确认） 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D36",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D36",
+        "quote": "咖喱鸡饭（过敏原待确认） 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D36",
+      "target": "ING:鸡腿肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D36",
+        "quote": "咖喱鸡饭（过敏原待确认） 含配料 鸡腿肉。"
+      }
+    },
+    {
+      "source": "DISH:D36",
+      "target": "ING:米饭",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D36",
+        "quote": "咖喱鸡饭（过敏原待确认） 含配料 米饭。"
+      }
+    },
+    {
+      "source": "DISH:D36",
+      "target": "ING:咖喱酱",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D36",
+        "quote": "咖喱鸡饭（过敏原待确认） 含配料 咖喱酱。"
+      }
+    },
+    {
+      "source": "DISH:D36",
+      "target": "ING:洋葱",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D36",
+        "quote": "咖喱鸡饭（过敏原待确认） 含配料 洋葱。"
+      }
+    },
+    {
+      "source": "DISH:D37",
+      "target": "VENUE:V5",
+      "type": "SERVED_AT",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D37",
+        "quote": "照烧鸡腿饭（过敏原待确认） 由 轻卡外卖·能量碗 提供。"
+      }
+    },
+    {
+      "source": "DISH:D37",
+      "target": "TAG:高蛋白",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D37",
+        "quote": "照烧鸡腿饭（过敏原待确认） 标签：高蛋白。"
+      }
+    },
+    {
+      "source": "DISH:D37",
+      "target": "TAG:主食",
+      "type": "HAS_TAG",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D37",
+        "quote": "照烧鸡腿饭（过敏原待确认） 标签：主食。"
+      }
+    },
+    {
+      "source": "DISH:D37",
+      "target": "ING:鸡腿肉",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D37",
+        "quote": "照烧鸡腿饭（过敏原待确认） 含配料 鸡腿肉。"
+      }
+    },
+    {
+      "source": "DISH:D37",
+      "target": "ING:米饭",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D37",
+        "quote": "照烧鸡腿饭（过敏原待确认） 含配料 米饭。"
+      }
+    },
+    {
+      "source": "DISH:D37",
+      "target": "ING:照烧汁",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D37",
+        "quote": "照烧鸡腿饭（过敏原待确认） 含配料 照烧汁。"
+      }
+    },
+    {
+      "source": "DISH:D37",
+      "target": "ING:西兰花",
+      "type": "CONTAINS",
+      "confidence": 0.99,
+      "metadata": {
+        "source": "data/raw/menu.json",
+        "page": 1,
+        "section": "dishes/D37",
+        "quote": "照烧鸡腿饭（过敏原待确认） 含配料 西兰花。"
+      }
+    }
+  ],
+  "metadata": {
+    "num_entities": 142,
+    "num_relationships": 317,
+    "temporal_enabled": true,
+    "timestamp": "2026-10-27T22:18:00.913759",
+    "entity_resolution_applied": true,
+    "rejected_relationships": 0
+  }
+}

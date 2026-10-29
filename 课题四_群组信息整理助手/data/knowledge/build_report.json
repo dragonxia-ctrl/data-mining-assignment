@@ -1,0 +1,198 @@
+{
+  "engine": "Semantica 0.7.0",
+  "input_entities": 230,
+  "input_relationships": 343,
+  "output_entities": 230,
+  "output_relationships": 343,
+  "graphbuilder_merged": 0,
+  "entity_resolution_strategy": "exact (after DuplicateDetector/EntityMerger seller-bucket dedupe)",
+  "dedupe": {
+    "method": "DuplicateDetector + EntityMerger（按卖家分桶）",
+    "similarity_threshold": 0.65,
+    "sellers": 18,
+    "input_listings": 55,
+    "detector_pairs": 26,
+    "confirmed_pairs": 26,
+    "rejected_pairs": 0,
+    "merged_groups": 15,
+    "merged_listings": 20,
+    "groups": [
+      {
+        "seller": "用户A",
+        "canonical": "高等数学上册",
+        "edition": "同济第7版",
+        "merged": 3,
+        "source_ids": [
+          "L:970651bae16a:0",
+          "L:4b84591fa304:0",
+          "L:086b7a46b577:0"
+        ]
+      },
+      {
+        "seller": "用户B",
+        "canonical": "考研英语真题",
+        "edition": "",
+        "merged": 3,
+        "source_ids": [
+          "L:8f66a8a11310:0",
+          "L:0fcbb7ee7182:0",
+          "L:74ad056e1da9:0"
+        ]
+      },
+      {
+        "seller": "用户B",
+        "canonical": "线性代数",
+        "edition": "同济第6版",
+        "merged": 2,
+        "source_ids": [
+          "L:249494ec6fe4:0",
+          "L:9f6821cc969d:0"
+        ]
+      },
+      {
+        "seller": "用户C",
+        "canonical": "高等数学上册",
+        "edition": "同济第7版",
+        "merged": 2,
+        "source_ids": [
+          "L:ffd774578957:0",
+          "L:d5172a57631b:0"
+        ]
+      },
+      {
+        "seller": "用户D",
+        "canonical": "概率论与数理统计",
+        "edition": "",
+        "merged": 2,
+        "source_ids": [
+          "L:bc1e63f5db18:0",
+          "L:e4deaadc2622:0"
+        ]
+      },
+      {
+        "seller": "用户F",
+        "canonical": "数据结构",
+        "edition": "",
+        "merged": 3,
+        "source_ids": [
+          "L:ce98edbab097:0",
+          "L:4d91a30eebfb:0",
+          "L:db6e623a57f5:0"
+        ]
+      },
+      {
+        "seller": "用户F",
+        "canonical": "键盘",
+        "edition": "",
+        "merged": 4,
+        "source_ids": [
+          "L:fce99ab8e047:0",
+          "L:ae6afe6e1600:0",
+          "L:26932c63f8b7:0",
+          "L:7ef663313c3e:0"
+        ]
+      },
+      {
+        "seller": "用户H",
+        "canonical": "中秋读书分享会",
+        "edition": "",
+        "merged": 2,
+        "source_ids": [
+          "L:6508fd395506:0",
+          "L:283ac917f76a:0"
+        ]
+      },
+      {
+        "seller": "用户H",
+        "canonical": "开源技术分享会",
+        "edition": "",
+        "merged": 2,
+        "source_ids": [
+          "L:6ffedc9d6c0c:0",
+          "L:52168c54822c:0"
+        ]
+      },
+      {
+        "seller": "用户I",
+        "canonical": "吉他",
+        "edition": "",
+        "merged": 2,
+        "source_ids": [
+          "L:b52422994aa8:0",
+          "L:470983d78920:0"
+        ]
+      },
+      {
+        "seller": "用户I",
+        "canonical": "小冰箱",
+        "edition": "",
+        "merged": 2,
+        "source_ids": [
+          "L:4ac6e8b5d0ed:0",
+          "L:470983d78920:1"
+        ]
+      },
+      {
+        "seller": "用户K",
+        "canonical": "自行车",
+        "edition": "",
+        "merged": 2,
+        "source_ids": [
+          "L:4e659b69d933:0",
+          "L:207d2fb0a32e:0"
+        ]
+      },
+      {
+        "seller": "用户M",
+        "canonical": "求职经验分享会",
+        "edition": "",
+        "merged": 2,
+        "source_ids": [
+          "L:5f421d40efc6:0",
+          "L:4ba49052a1c1:0"
+        ]
+      },
+      {
+        "seller": "用户P",
+        "canonical": "耳机",
+        "edition": "",
+        "merged": 2,
+        "source_ids": [
+          "L:9e561b864567:0",
+          "L:032a612c3a3e:0"
+        ]
+      },
+      {
+        "seller": "用户S",
+        "canonical": "新媒体运营兼职",
+        "edition": "",
+        "merged": 2,
+        "source_ids": [
+          "L:4e588dde734b:0",
+          "L:932a38df9eb2:0"
+        ]
+      }
+    ],
+    "rejected_examples": [],
+    "output_listings": 35,
+    "status_resolution": {
+      "status_messages": 18,
+      "applied": 16,
+      "pending": 2,
+      "methods": {
+        "mention": 14,
+        "mention_same_seller": 2
+      }
+    }
+  },
+  "metrics": {
+    "num_nodes": 230,
+    "num_edges": 340,
+    "entity_count": 230,
+    "relationship_count": 343,
+    "density": 0.012910575280045567,
+    "avg_degree": 2.9565217391304346,
+    "max_degree": 19,
+    "min_degree": 0
+  }
+}

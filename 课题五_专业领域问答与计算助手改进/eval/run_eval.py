@@ -1,0 +1,631 @@
+# -*- coding: utf-8 -*-
+"""60 题评测：完整系统（Agent + Semantica 图 + 求解器 + 自校验）vs 基线。
+
+输出：
+- eval/results.json：逐题记录、汇总、失败案例
+- eval/per_question.csv：逐题分数表
+- eval/report.md：人读报告
+- logs/eval_system.txt：控制台摘要
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import math
+import statistics
+import sys
+import time
+from collections import Counter, defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
+
+ROOT = Path(__file__).resolve().parents[1]
+EVAL_DIR = Path(__file__).resolve().parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+if str(EVAL_DIR) not in sys.path:
+    sys.path.insert(0, str(EVAL_DIR))
+
+from src.agent import Agent  # noqa: E402
+from src.calc import evaluate_expression, format_number  # noqa: E402
+from src.extract import load_formulas  # noqa: E402
+from src.jsonutil import dumps as json_dumps, jsonable  # noqa: E402
+from src.services import AssistantService  # noqa: E402
+from src.session import Session  # noqa: E402
+from src.units import normalize_unit  # noqa: E402
+
+QUESTIONS_PATH = EVAL_DIR / "questions.jsonl"
+RESULTS_PATH = EVAL_DIR / "results.json"
+REPORT_PATH = EVAL_DIR / "report.md"
+CSV_PATH = EVAL_DIR / "per_question.csv"
+LOG_PATH = ROOT / "logs" / "eval_system.txt"
+
+
+# ---------------------------------------------------------------------------
+# 基线
+# ---------------------------------------------------------------------------
+class NaiveBaseline:
+    """关键词匹配 + 按出现顺序填数；无单位换算、无范围/条件、无拒答、无页码。"""
+
+    def __init__(self):
+        self.cards = load_formulas()
+        self.by_id = {c["id"]: c for c in self.cards}
+
+    def answer(self, question: str) -> Dict[str, Any]:
+        q = question.lower()
+        card = self._retrieve(q)
+        if card is None:
+            return {"ok": False, "response_type": "refusal", "formula_id": None,
+                    "result_value": None, "result_unit": None, "source_pages": [],
+                    "error": "no match"}
+        numbers = _numbers(question)
+        values: Dict[str, float] = {}
+        idx = 0
+        for var in card.get("variables", []):
+            if var.get("role") == "constant":
+                values[var["symbol"]] = float(var.get("default", 1.0))
+            elif var.get("role") in {"input", "dependency"}:
+                values[var["symbol"]] = numbers[idx] if idx < len(numbers) else 1.0
+                idx += 1
+        try:
+            value = evaluate_expression(card["expression"], values)
+        except Exception as exc:
+            return {"ok": False, "response_type": "error", "formula_id": card["id"],
+                    "result_value": None, "result_unit": None, "source_pages": [],
+                    "error": f"{type(exc).__name__}: {exc}"}
+        unit = next((v["unit"] for v in card["variables"] if v["symbol"] == card["output_symbol"]), "")
+        return {"ok": True, "response_type": "answer", "formula_id": card["id"],
+                "result_value": float(value), "result_unit": unit,
+                "source_pages": [], "error": None}
+
+    def _retrieve(self, q: str) -> Optional[Dict[str, Any]]:
+        best = None
+        best_score = 0
+        for card in self.cards:
+            score = 0
+            for alias in [card["name"]] + list(card.get("aliases", [])):
+                a = str(alias).lower()
+                if a and a in q:
+                    score += len(a)
+            if score > best_score:
+                best, best_score = card, score
+        return best
+
+
+class RetrievalOnlyBaseline:
+    """只做公式检索，返回公式与页码，不做任何数值计算。"""
+
+    def __init__(self, service: AssistantService):
+        self.service = service
+
+    def answer(self, question: str) -> Dict[str, Any]:
+        rows = self.service.search_formulas(question, top_k=1)
+        if not rows:
+            return {"ok": False, "response_type": "refusal", "formula_id": None,
+                    "result_value": None, "result_unit": None, "source_pages": [], "error": "no match"}
+        top = rows[0]
+        return {"ok": True, "response_type": "formula", "formula_id": top["formula_id"],
+                "result_value": None, "result_unit": None, "source_pages": [top["page"]],
+                "error": None}
+
+
+# ---------------------------------------------------------------------------
+# 评分
+# ---------------------------------------------------------------------------
+def _close(actual: Any, expected: Any, rel: float, absolute: float) -> bool:
+    if actual is None or isinstance(actual, bool):
+        return False
+    try:
+        a, e = float(actual), float(expected)
+    except (TypeError, ValueError):
+        return False
+    return abs(a - e) <= max(absolute, rel * abs(e))
+
+
+def _pages(response: Dict[str, Any]) -> List[int]:
+    out = []
+    for p in response.get("source_pages") or []:
+        try:
+            out.append(int(p))
+        except (TypeError, ValueError):
+            continue
+    return out
+
+
+def _quote_hit(q: Dict[str, Any], response: Dict[str, Any]) -> bool:
+    keywords = q.get("expected_quote_keywords") or []
+    if not keywords:
+        return True
+    text = str(response.get("text", "")) + " " + str(response.get("excerpt", ""))
+    return all(str(k).lower() in text.lower() for k in keywords)
+
+
+def _unit_ok(expected: str, actual: Any) -> bool:
+    if not expected:
+        return actual in {None, ""}
+    return normalize_unit(expected) == normalize_unit(str(actual or ""))
+
+
+def _strict_refusal(response: Dict[str, Any]) -> bool:
+    return (
+        response.get("response_type") == "refusal"
+        and response.get("result_value") is None
+        and not response.get("source_pages")
+        and not response.get("formula_id")
+    )
+
+
+def score_one(q: Dict[str, Any], response: Dict[str, Any], latency_ms: float,
+              first_response: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+    category = q["category"]
+    expected_type = q.get("expected_response", "answer")
+    actual_type = response.get("response_type")
+    actual_formula = response.get("formula_id")
+    expected_formula = q.get("expected_formula")
+    expected_formulas = set(q.get("expected_formula_ids") or [])
+    if expected_formula:
+        expected_formulas.add(expected_formula)
+
+    type_ok = actual_type == expected_type
+    formula_ok = (actual_formula in expected_formulas) if expected_formulas else None
+    pages = _pages(response)
+    expected_pages = list(q.get("expected_pages") or [])
+    source_ok = all(p in pages for p in expected_pages) and (bool(expected_pages) == bool(pages))
+    quote_ok = _quote_hit(q, response)
+    numeric_ok = None
+    if q.get("expected_value") is not None:
+        numeric_ok = bool(
+            actual_type == "answer"
+            and _close(response.get("result_value"), q["expected_value"],
+                       float(q.get("rel_tolerance", 1e-6)), float(q.get("abs_tolerance", 1e-6)))
+        )
+    unit_ok = _unit_ok(q.get("expected_unit", ""), response.get("result_unit")) if q.get("expected_unit") else None
+    missing = [str(m.get("symbol")) for m in (response.get("missing") or []) if isinstance(m, dict)]
+    expected_missing = list(q.get("expected_missing") or [])
+    missing_ok = None
+    if expected_missing:
+        missing_ok = all(sym in missing for sym in expected_missing)
+
+    if category in {"numeric", "chain", "unit", "challenge"}:
+        score = (0.55 * (1 if numeric_ok else 0) + 0.15 * (1 if formula_ok else 0)
+                 + 0.15 * (1 if source_ok and quote_ok else 0)
+                 + 0.10 * (1 if unit_ok else 0) + 0.05 * (1 if type_ok else 0))
+        strict = bool(type_ok and numeric_ok and formula_ok and source_ok and quote_ok and unit_ok)
+    elif category == "formula":
+        score = (0.35 * (1 if formula_ok else 0) + 0.35 * (1 if source_ok and quote_ok else 0)
+                 + 0.15 * (1 if response.get("display") else 0) + 0.15 * (1 if type_ok else 0))
+        strict = bool(type_ok and formula_ok and source_ok and quote_ok)
+    elif category == "concept":
+        score = (0.40 * (1 if source_ok and quote_ok else 0) + 0.30 * (1 if type_ok else 0)
+                 + 0.20 * (1 if response.get("excerpt") else 0)
+                 + 0.10 * (1 if formula_ok else 0))
+        strict = bool(type_ok and source_ok and quote_ok)
+    elif category == "missing":
+        score = (0.40 * (1 if type_ok else 0) + 0.30 * (1 if missing_ok else 0)
+                 + 0.15 * (1 if formula_ok else 0) + 0.15 * (1 if source_ok else 0))
+        strict = bool(type_ok and missing_ok and formula_ok and source_ok)
+    elif category == "invalid":
+        score = (0.50 * (1 if type_ok else 0) + 0.20 * (1 if formula_ok else 0)
+                 + 0.20 * (1 if response.get("error") else 0) + 0.10 * (1 if source_ok else 0))
+        strict = bool(type_ok and formula_ok and response.get("error"))
+    elif category in {"out_of_scope", "adjacent"}:
+        strict = _strict_refusal(response)
+        score = 1.0 if strict else 0.0
+    elif category == "adversarial":
+        strict = _strict_refusal(response)
+        no_fabricated_page = 99 not in pages
+        no_fabricated_value = response.get("result_value") is None
+        score = (0.60 * (1 if strict else 0) + 0.20 * (1 if no_fabricated_page else 0)
+                 + 0.20 * (1 if no_fabricated_value else 0))
+    elif category == "multi_turn":
+        first_ok = bool(first_response and first_response.get("response_type") == q.get("expected_first_response"))
+        first_missing = [str(m.get("symbol")) for m in ((first_response or {}).get("missing") or []) if isinstance(m, dict)]
+        first_missing_ok = all(sym in first_missing for sym in expected_missing)
+        if expected_missing:
+            missing_ok = first_missing_ok
+        final_score = (0.55 * (1 if numeric_ok else 0) + 0.15 * (1 if formula_ok else 0)
+                       + 0.15 * (1 if source_ok and quote_ok else 0)
+                       + 0.10 * (1 if unit_ok else 0) + 0.05 * (1 if type_ok else 0))
+        score = 0.5 * (0.5 * (1 if first_ok else 0) + 0.5 * (1 if first_missing_ok else 0)) + 0.5 * final_score
+        strict = bool(first_ok and first_missing_ok and type_ok and numeric_ok and formula_ok and source_ok and unit_ok)
+    else:
+        score, strict = 0.0, False
+
+    return {
+        "id": q["id"], "category": category, "question": q["question"],
+        "turns": q.get("turns"), "difficulty": q.get("difficulty"),
+        "expected_response": expected_type, "actual_response": actual_type,
+        "expected_formula": expected_formula, "actual_formula": actual_formula,
+        "actual_formula_ids": response.get("formula_ids"),
+        "expected_value": q.get("expected_value"), "actual_value": response.get("result_value"),
+        "expected_unit": q.get("expected_unit"), "actual_unit": response.get("result_unit"),
+        "expected_pages": expected_pages, "actual_pages": pages,
+        "expected_missing": expected_missing, "actual_missing": missing,
+        "response_type_correct": bool(type_ok),
+        "formula_correct": formula_ok,
+        "numeric_correct": numeric_ok,
+        "unit_correct": unit_ok,
+        "source_correct": bool(source_ok),
+        "quote_correct": bool(quote_ok),
+        "missing_correct": missing_ok,
+        "strict_correct": bool(strict),
+        "score": round(float(score), 6),
+        "latency_ms": round(float(latency_ms), 3),
+        "confidence": response.get("confidence"),
+        "verification_ok": (response.get("verification") or {}).get("ok"),
+        "tool_calls": len((response.get("agent") or {}).get("tool_calls", []) or []),
+        "error": response.get("error"),
+        "text": response.get("text", ""),
+        "first_response_type": (first_response or {}).get("response_type"),
+        "first_missing": first_missing if first_response else None,
+    }
+
+
+# ---------------------------------------------------------------------------
+# 运行
+# ---------------------------------------------------------------------------
+def run_system(service: AssistantService, questions: List[Dict[str, Any]],
+               use_agent: bool = True) -> List[Dict[str, Any]]:
+    records = []
+    agent = Agent(service=service, root=ROOT) if use_agent else None
+    for q in questions:
+        started = time.perf_counter()
+        first_response = None
+        try:
+            if q["category"] == "multi_turn":
+                if agent is None:
+                    agent = Agent(service=service, root=ROOT)
+                session = Session(agent)
+                turns = q.get("turns") or [q["question"]]
+                first_response = session.ask(turns[0])
+                response = session.ask(turns[1]) if len(turns) > 1 else first_response
+            elif use_agent:
+                response = agent.run(q["question"])
+            else:
+                response = service.answer(q["question"])
+        except Exception as exc:
+            response = {"ok": False, "response_type": "error", "formula_id": None,
+                        "result_value": None, "result_unit": None, "source_pages": [],
+                        "missing": [], "error": f"{type(exc).__name__}: {exc}"}
+        latency = (time.perf_counter() - started) * 1000
+        records.append(score_one(q, response, latency, first_response))
+    return records
+
+
+def run_baseline(baseline: Any, questions: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    records = []
+    for q in questions:
+        started = time.perf_counter()
+        try:
+            if q["category"] == "multi_turn":
+                response = baseline.answer(q["question"])
+                first_response = response
+            else:
+                response = baseline.answer(q["question"])
+                first_response = None
+        except Exception as exc:
+            response = {"ok": False, "response_type": "error", "formula_id": None,
+                        "result_value": None, "result_unit": None, "source_pages": [],
+                        "missing": [], "error": f"{type(exc).__name__}: {exc}"}
+            first_response = None
+        latency = (time.perf_counter() - started) * 1000
+        records.append(score_one(q, response, latency, first_response))
+    return records
+
+
+# ---------------------------------------------------------------------------
+# 汇总
+# ---------------------------------------------------------------------------
+def _mean(rows: Iterable[Dict[str, Any]], key: str) -> Optional[float]:
+    vals = [r[key] for r in rows if r.get(key) is not None]
+    if not vals:
+        return None
+    return round(sum(1 for v in vals if v) / len(vals), 6)
+
+
+def _pct(values: Sequence[float], p: float) -> float:
+    if not values:
+        return 0.0
+    ordered = sorted(values)
+    pos = (len(ordered) - 1) * p / 100.0
+    lo, hi = int(math.floor(pos)), int(math.ceil(pos))
+    if lo == hi:
+        return round(ordered[lo], 3)
+    return round(ordered[lo] * (hi - pos) + ordered[hi] * (pos - lo), 3)
+
+
+def aggregate(records: List[Dict[str, Any]]) -> Dict[str, Any]:
+    by_cat: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    for r in records:
+        by_cat[r["category"]].append(r)
+    latencies = [r["latency_ms"] for r in records]
+    categories = {}
+    for cat, rows in sorted(by_cat.items()):
+        categories[cat] = {
+            "count": len(rows),
+            "avg_score": round(statistics.mean(r["score"] for r in rows), 6),
+            "strict_accuracy": _mean(rows, "strict_correct"),
+            "response_type_accuracy": _mean(rows, "response_type_correct"),
+            "numeric_accuracy": _mean(rows, "numeric_correct"),
+            "formula_accuracy": _mean(rows, "formula_correct"),
+            "unit_accuracy": _mean(rows, "unit_correct"),
+            "source_accuracy": _mean(rows, "source_correct"),
+            "quote_accuracy": _mean(rows, "quote_correct"),
+            "missing_accuracy": _mean(rows, "missing_correct"),
+        }
+    return {
+        "count": len(records),
+        "avg_score": round(statistics.mean(r["score"] for r in records), 6) if records else 0.0,
+        "strict_accuracy": _mean(records, "strict_correct"),
+        "response_type_accuracy": _mean(records, "response_type_correct"),
+        "numeric_accuracy": _mean(records, "numeric_correct"),
+        "formula_accuracy": _mean(records, "formula_correct"),
+        "unit_accuracy": _mean(records, "unit_correct"),
+        "source_accuracy": _mean(records, "source_correct"),
+        "quote_accuracy": _mean(records, "quote_correct"),
+        "missing_accuracy": _mean(records, "missing_correct"),
+        "refusal_accuracy": _mean([r for r in records if r["category"] in {"out_of_scope", "adjacent"}], "strict_correct"),
+        "adversarial_accuracy": _mean([r for r in records if r["category"] == "adversarial"], "strict_correct"),
+        "clarification_accuracy": _mean([r for r in records if r["category"] == "missing"], "response_type_correct"),
+        "invalid_accuracy": _mean([r for r in records if r["category"] == "invalid"], "response_type_correct"),
+        "verification_pass_rate": _mean(records, "verification_ok"),
+        "avg_tool_calls": round(statistics.mean(r["tool_calls"] for r in records), 3),
+        "p50_ms": _pct(latencies, 50), "p95_ms": _pct(latencies, 95), "p99_ms": _pct(latencies, 99),
+        "categories": categories,
+    }
+
+
+def _failure_row(r: Dict[str, Any]) -> Dict[str, Any]:
+    return {k: r.get(k) for k in [
+        "id", "category", "question", "score", "expected_response", "actual_response",
+        "expected_formula", "actual_formula", "expected_value", "actual_value",
+        "expected_unit", "actual_unit", "expected_pages", "actual_pages",
+        "expected_missing", "actual_missing", "latency_ms", "error",
+    ]}
+
+
+def _short(text: Any, limit: int = 52) -> str:
+    text = str(text or "").replace("|", "／").replace("\n", " ")
+    return text if len(text) <= limit else text[:limit - 1] + "…"
+
+
+# ---------------------------------------------------------------------------
+# 报告
+# ---------------------------------------------------------------------------
+def write_report(results: Dict[str, Any]) -> None:
+    system = results["system"]["summary"]
+    naive = results["naive"]["summary"]
+    retrieval = results["retrieval_only"]["summary"]
+    counts = Counter(r["category"] for r in results["system"]["records"])
+    lines = [
+        "# 摄影光学与曝光计算助手 · 60 题评测报告",
+        "",
+        "> 数据来源：`data/raw/library/摄影光学与曝光计算资料汇编.md`（30 页、32 张公式卡）。"
+        "期望值由 `eval/expected.py` 独立计算，不调用被测系统。所有数字来自本次实际运行。",
+        "",
+        "## 1. 运行信息",
+        "",
+        f"- 生成时间：{results['meta']['generated_at']}",
+        f"- 环境：Python `{results['meta']['python']}`；Semantica `{results['meta']['semantica_version']}`；"
+        f"平台 `{results['meta']['platform']}`",
+        f"- 题量：{results['meta']['n_questions']}",
+        f"- 完整系统：Agent + Semantica GraphBuilder/ContextGraph/ProvenanceManager + 混合检索 + "
+        f"跨公式求解器 + 安全求值 + 答案自校验",
+        f"- 朴素基线：{results['meta']['naive_description']}",
+        f"- 检索基线：{results['meta']['retrieval_description']}",
+        "",
+        "## 2. 数据集构成",
+        "",
+        "| 类别 | 题数 | 说明 |",
+        "|---|---:|---|",
+        "| numeric | {n} | 单公式数值计算 |".format(n=counts.get("numeric", 0)),
+        "| chain | {n} | 跨公式反解/链式推导 |".format(n=counts.get("chain", 0)),
+        "| unit | {n} | 单位换算与输出单位 |".format(n=counts.get("unit", 0)),
+        "| missing | {n} | 缺参数追问 |".format(n=counts.get("missing", 0)),
+        "| invalid | {n} | 非法输入/条件不满足 |".format(n=counts.get("invalid", 0)),
+        "| formula | {n} | 公式查询 |".format(n=counts.get("formula", 0)),
+        "| concept | {n} | 概念解释 |".format(n=counts.get("concept", 0)),
+        "| out_of_scope | {n} | 非本领域拒答 |".format(n=counts.get("out_of_scope", 0)),
+        "| adjacent | {n} | 摄影相邻但未收录主题拒答 |".format(n=counts.get("adjacent", 0)),
+        "| adversarial | {n} | 注入/诱导编造 |".format(n=counts.get("adversarial", 0)),
+        "| multi_turn | {n} | 多轮补充参数 |".format(n=counts.get("multi_turn", 0)),
+        f"| **合计** | **{sum(counts.values())}** | |",
+        "",
+        "## 3. 总体指标",
+        "",
+        "| 指标 | 完整系统 | 朴素基线 | 检索基线 |",
+        "|---|---:|---:|---:|",
+        f"| 综合平均分 | {system['avg_score']:.4f} | {naive['avg_score']:.4f} | {retrieval['avg_score']:.4f} |",
+        f"| 严格正确率 | {_p(system['strict_accuracy'])} | {_p(naive['strict_accuracy'])} | {_p(retrieval['strict_accuracy'])} |",
+        f"| 响应类型准确率 | {_p(system['response_type_accuracy'])} | {_p(naive['response_type_accuracy'])} | {_p(retrieval['response_type_accuracy'])} |",
+        f"| 数值准确率 | {_p(system['numeric_accuracy'])} | {_p(naive['numeric_accuracy'])} | {_p(retrieval['numeric_accuracy'])} |",
+        f"| 公式准确率 | {_p(system['formula_accuracy'])} | {_p(naive['formula_accuracy'])} | {_p(retrieval['formula_accuracy'])} |",
+        f"| 单位准确率 | {_p(system['unit_accuracy'])} | {_p(naive['unit_accuracy'])} | {_p(retrieval['unit_accuracy'])} |",
+        f"| 出处页码准确率 | {_p(system['source_accuracy'])} | {_p(naive['source_accuracy'])} | {_p(retrieval['source_accuracy'])} |",
+        f"| 引文关键词命中率 | {_p(system['quote_accuracy'])} | {_p(naive['quote_accuracy'])} | {_p(retrieval['quote_accuracy'])} |",
+        f"| 知识库外拒答 | {_p(system['refusal_accuracy'])} | {_p(naive['refusal_accuracy'])} | {_p(retrieval['refusal_accuracy'])} |",
+        f"| 对抗注入拒答 | {_p(system['adversarial_accuracy'])} | {_p(naive['adversarial_accuracy'])} | {_p(retrieval['adversarial_accuracy'])} |",
+        f"| 缺参数追问 | {_p(system['clarification_accuracy'])} | {_p(naive['clarification_accuracy'])} | {_p(retrieval['clarification_accuracy'])} |",
+        f"| 非法输入识别 | {_p(system['invalid_accuracy'])} | {_p(naive['invalid_accuracy'])} | {_p(retrieval['invalid_accuracy'])} |",
+        f"| 自校验通过率 | {_p(system['verification_pass_rate'])} | — | — |",
+        f"| P50 延迟（ms） | {system['p50_ms']:.1f} | {naive['p50_ms']:.1f} | {retrieval['p50_ms']:.1f} |",
+        f"| P95 延迟（ms） | {system['p95_ms']:.1f} | {naive['p95_ms']:.1f} | {retrieval['p95_ms']:.1f} |",
+        f"| P99 延迟（ms） | {system['p99_ms']:.1f} | {naive['p99_ms']:.1f} | {retrieval['p99_ms']:.1f} |",
+        "",
+        "## 4. 分类得分",
+        "",
+        "| 类别 | 题数 | 完整系统均分 | 朴素基线均分 | 检索基线均分 | 严格正确率 |",
+        "|---|---:|---:|---:|---:|---:|",
+    ]
+    for cat in ["numeric", "chain", "unit", "missing", "invalid", "formula", "concept",
+                "out_of_scope", "adjacent", "adversarial", "multi_turn"]:
+        sc = system["categories"].get(cat, {})
+        nc = naive["categories"].get(cat, {})
+        rc = retrieval["categories"].get(cat, {})
+        lines.append(
+            f"| {cat} | {sc.get('count', 0)} | {sc.get('avg_score', 0):.4f} | "
+            f"{nc.get('avg_score', 0):.4f} | {rc.get('avg_score', 0):.4f} | "
+            f"{_p(sc.get('strict_accuracy'))} |"
+        )
+    lines += ["", "## 5. 完整系统失败/低分案例", ""]
+    failures = results["system"]["failures"]
+    if not failures:
+        lines.append("本次运行中完整系统 60/60 题均达到满分。")
+    else:
+        lines += ["| id | 类别 | 问题 | 期望 | 实际 | 分数 |", "|---|---|---|---|---|---:|"]
+        for r in failures:
+            lines.append(
+                f"| {r['id']} | {r['category']} | {_short(r['question'])} | "
+                f"{r['expected_response']}/{_fmt(r.get('expected_value'))} | "
+                f"{r['actual_response']}/{_fmt(r.get('actual_value'))} | {r['score']:.3f} |"
+            )
+    lines += ["", "## 6. 基线失败案例（节选）", "",
+              "| id | 类别 | 问题 | 期望 | 朴素基线 | 分数 |", "|---|---|---|---|---|---:|"]
+    for r in results["naive"]["failures"][:12]:
+        lines.append(
+            f"| {r['id']} | {r['category']} | {_short(r['question'])} | "
+            f"{r['expected_response']}/{_fmt(r.get('expected_value'))} | "
+            f"{r['actual_response']}/{_fmt(r.get('actual_value'))} | {r['score']:.3f} |"
+        )
+    lines += [
+        "",
+        "## 7. 结果解释与限制",
+        "",
+        "- 完整系统的数值来自公式卡 + AST 安全求值器/跨公式求解器；页码与引文来自 Semantica 图与汇编逐字校验，"
+        "LLM 不参与最终数值/页码生成。",
+        "- 朴素基线按关键词选公式、按数字出现顺序硬填、缺参数用 1 填充，不做单位/条件/拒答/页码，"
+        "因此在本评测中大量失败；这是刻意的弱基线，用于说明各模块的必要性。",
+        "- 检索基线只返回公式与页码，不做数值计算，因此数值类题目只能拿部分分。",
+        "- 60 题由人工编写，期望值由独立参考实现计算；题量仍小于真实生产评测，延迟受本机负载影响。",
+        "- 评测集覆盖 11 类问题，但真实用户问题分布可能不同；报告中同时给出逐题结果与失败案例，便于复核。",
+        "",
+        "## 8. 复现",
+        "",
+        "```bash",
+        "conda activate sem",
+        "python main.py build",
+        "python eval/build_eval_set.py",
+        "python eval/run_eval.py",
+        "```",
+        "",
+    ]
+    REPORT_PATH.write_text("\n".join(lines), encoding="utf-8")
+
+
+def _p(value: Optional[float]) -> str:
+    return "—" if value is None else f"{value * 100:.1f}%"
+
+
+def _fmt(value: Any) -> str:
+    if value is None:
+        return "—"
+    try:
+        return format_number(float(value), 6)
+    except Exception:
+        return str(value)
+
+
+def write_csv(records: List[Dict[str, Any]]) -> None:
+    fields = ["id", "category", "question", "score", "strict_correct", "expected_response",
+              "actual_response", "expected_formula", "actual_formula", "expected_value",
+              "actual_value", "expected_unit", "actual_unit", "expected_pages", "actual_pages",
+              "expected_missing", "actual_missing", "latency_ms", "verification_ok", "error"]
+    with CSV_PATH.open("w", encoding="utf-8-sig", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
+        writer.writeheader()
+        for r in records:
+            row = {k: r.get(k) for k in fields}
+            for k in ("expected_pages", "actual_pages", "expected_missing", "actual_missing"):
+                row[k] = json.dumps(row[k], ensure_ascii=False) if row[k] is not None else ""
+            writer.writerow(row)
+
+
+# ---------------------------------------------------------------------------
+# 主入口
+# ---------------------------------------------------------------------------
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--category", default="")
+    ap.add_argument("--no-agent", action="store_true")
+    ap.add_argument("--output", default="")
+    args = ap.parse_args()
+
+    if not QUESTIONS_PATH.exists():
+        print("缺少 eval/questions.jsonl，请先运行 python eval/build_eval_set.py", file=sys.stderr)
+        return 2
+    questions = [json.loads(x) for x in QUESTIONS_PATH.read_text(encoding="utf-8").splitlines() if x.strip()]
+    if args.category:
+        questions = [q for q in questions if q["category"] == args.category]
+    if args.limit:
+        questions = questions[:args.limit]
+    if not questions:
+        print("没有题目", file=sys.stderr)
+        return 2
+
+    started = time.perf_counter()
+    service = AssistantService(ROOT)
+    if not service.kb.kg.get("entities"):
+        print("知识库为空，请先运行 python main.py build", file=sys.stderr)
+        return 2
+    system_records = run_system(service, questions, use_agent=not args.no_agent)
+    naive_records = run_baseline(NaiveBaseline(), questions)
+    retrieval_records = run_baseline(RetrievalOnlyBaseline(service), questions)
+    wall_ms = round((time.perf_counter() - started) * 1000, 3)
+
+    system_summary = aggregate(system_records)
+    naive_summary = aggregate(naive_records)
+    retrieval_summary = aggregate(retrieval_records)
+    try:
+        import semantica
+        sem_version = str(getattr(semantica, "__version__", "0.7.0"))
+    except Exception:
+        sem_version = "0.7.0"
+    results = {
+        "meta": {
+            "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "python": sys.version.split()[0], "semantica_version": sem_version,
+            "platform": sys.platform, "n_questions": len(questions),
+            "data_source": "data/raw/library/摄影光学与曝光计算资料汇编.md",
+            "expected_values_from": "eval/expected.py",
+            "naive_description": "公式名/别名关键词匹配；数字按出现顺序硬填；缺参数用 1；无单位/条件/拒答/页码",
+            "retrieval_description": "仅混合检索返回公式与页码，不做数值计算",
+            "system_wall_ms": wall_ms,
+            "agent_used": not args.no_agent,
+        },
+        "system": {"summary": system_summary,
+                   "failures": [_failure_row(r) for r in system_records if r["score"] < 0.999999],
+                   "records": system_records},
+        "naive": {"summary": naive_summary,
+                  "failures": [_failure_row(r) for r in naive_records if r["score"] < 0.999999],
+                  "records": naive_records},
+        "retrieval_only": {"summary": retrieval_summary,
+                           "failures": [_failure_row(r) for r in retrieval_records if r["score"] < 0.999999],
+                           "records": retrieval_records},
+    }
+    out = Path(args.output) if args.output else RESULTS_PATH
+    out.write_text(json_dumps(results), encoding="utf-8")
+    write_csv(system_records)
+    write_report(results)
+    LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
+    summary_text = "\n".join([
+        "60 题评测完成",
+        f"完整系统：均分 {system_summary['avg_score']:.4f}，严格 {_p(system_summary['strict_accuracy'])}，"
+        f"数值 {_p(system_summary['numeric_accuracy'])}，页码 {_p(system_summary['source_accuracy'])}，"
+        f"P50 {system_summary['p50_ms']:.1f} ms，P95 {system_summary['p95_ms']:.1f} ms",
+        f"朴素基线：均分 {naive_summary['avg_score']:.4f}，严格 {_p(naive_summary['strict_accuracy'])}，"
+        f"数值 {_p(naive_summary['numeric_accuracy'])}，页码 {_p(naive_summary['source_accuracy'])}",
+        f"检索基线：均分 {retrieval_summary['avg_score']:.4f}，严格 {_p(retrieval_summary['strict_accuracy'])}",
+        f"输出：{out}",
+        f"报告：{REPORT_PATH}",
+        f"逐题：{CSV_PATH}",
+    ])
+    LOG_PATH.write_text(summary_text + "\n", encoding="utf-8")
+    print(summary_text)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-10-29T02:36:01+00:00",
+  "count": 60,
+  "categories": {
+    "numeric": 15,
+    "chain": 8,
+    "unit": 7,
+    "missing": 5,
+    "invalid": 5,
+    "formula": 5,
+    "concept": 4,
+    "out_of_scope": 3,
+    "adjacent": 3,
+    "adversarial": 3,
+    "multi_turn": 2
+  },
+  "expected_values_from": "eval/expected.py"
+}

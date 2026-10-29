@@ -1,0 +1,434 @@
+{
+  "document": {
+    "title": "摄影曝光与景深计算手册",
+    "path": "data/raw/library/摄影曝光与景深计算手册.md",
+    "kind": "课程作业合成示例资料",
+    "page_markers": "示例页码，非真实出版物页码"
+  },
+  "formulas": [
+    {
+      "id": "ev100",
+      "name": "EV100 曝光值",
+      "aliases": ["EV100", "EV 100", "曝光值 EV100", "曝光值", "EV值"],
+      "display": "EV100 = log2(N² / t)",
+      "expression": "log2((N**2)/t)",
+      "output_symbol": "EV100",
+      "variables": [
+        {"symbol": "N", "name": "光圈值", "unit": "f-number", "min": 0.7, "max": 128, "role": "input", "aliases": ["N", "光圈", "光圈值", "f-number"], "description": "光圈 f-number 的数值；f/8 表示 N=8"},
+        {"symbol": "t", "name": "快门时间", "unit": "s", "min": 0.000001, "max": 3600, "role": "input", "aliases": ["t", "快门", "快门时间", "曝光时间"], "description": "单位必须为秒，毫秒需换算"},
+        {"symbol": "EV100", "name": "ISO 100 曝光值", "unit": "EV", "min": -10, "max": 30, "role": "output", "aliases": ["EV100", "曝光值"], "description": "ISO 100 标定下的曝光值"}
+      ],
+      "conditions": [
+        {"id": "std_iso100", "text": "以 ISO 100 为标定基准"},
+        {"id": "reflective_metering", "text": "反射式测光或场景亮度已知"},
+        {"id": "no_nd", "text": "未使用 ND 等减光滤镜"},
+        {"id": "no_comp", "text": "未使用曝光补偿"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第2章 曝光基础", "section": "2.1 EV100 曝光值", "page": 3, "quote": "EV100 = log2(N² / t)"},
+      "example": {"given": "N=8，t=1/125 s", "steps": ["8²=64", "64 / 0.008 = 8000", "log2(8000) ≈ 12.966"], "result": 12.965784, "unit": "EV", "text": "N=8、t=1/125 s 时 EV100≈12.966 EV。"},
+      "keywords": ["EV100", "曝光值", "曝光组合", "exposure value", "光圈快门"],
+      "related": ["ev_iso", "equiv_exposure"]
+    },
+    {
+      "id": "ev_iso",
+      "name": "EV_ISO 与 ISO 扩展",
+      "aliases": ["EV_ISO", "EVISO", "ISO 曝光值", "ISO扩展", "感光度曝光值"],
+      "display": "EV_ISO = EV100 + log2(ISO / 100)",
+      "expression": "EV100 + log2(ISO/100)",
+      "output_symbol": "EV_ISO",
+      "variables": [
+        {"symbol": "EV100", "name": "ISO 100 曝光值", "unit": "EV", "min": -10, "max": 30, "role": "input", "aliases": ["EV100", "EV100值", "基准曝光值"], "description": "场景在 ISO 100 下的曝光值"},
+        {"symbol": "ISO", "name": "感光度", "unit": "ISO", "min": 25, "max": 204800, "role": "input", "aliases": ["ISO", "感光度"], "description": "算术 ISO 数值"},
+        {"symbol": "EV_ISO", "name": "指定 ISO 曝光值", "unit": "EV", "min": -10, "max": 45, "role": "output", "aliases": ["EV_ISO", "EVISO"], "description": "指定 ISO 下的曝光值"}
+      ],
+      "conditions": [
+        {"id": "iso_arithmetic", "text": "ISO 使用算术标度而不是对数标度"},
+        {"id": "iso_base100", "text": "以 ISO 100 为基准"},
+        {"id": "no_comp", "text": "不包含曝光补偿"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第2章 曝光基础", "section": "2.2 EV_ISO 与感光度扩展", "page": 4, "quote": "EV_ISO = EV100 + log2(ISO / 100)"},
+      "example": {"given": "EV100=12，ISO=400", "steps": ["ISO/100=4", "log2(4)=2", "12+2=14"], "result": 14.0, "unit": "EV", "text": "EV100=12、ISO=400 时 EV_ISO=14 EV。"},
+      "keywords": ["EV_ISO", "ISO", "感光度", "曝光值扩展"],
+      "related": ["ev100"]
+    },
+    {
+      "id": "equiv_exposure",
+      "name": "等效曝光时间",
+      "aliases": ["等效曝光", "等效曝光时间", "曝光等效", "曝光组合换算"],
+      "display": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)",
+      "expression": "t1 * (N2/N1)**2 * (ISO1/ISO2)",
+      "output_symbol": "t2",
+      "variables": [
+        {"symbol": "t1", "name": "原快门时间", "unit": "s", "min": 0.000001, "max": 3600, "role": "input", "aliases": ["t1", "原快门", "原始快门"], "description": "原始曝光组合中的快门时间"},
+        {"symbol": "N1", "name": "原光圈值", "unit": "f-number", "min": 0.7, "max": 128, "role": "input", "aliases": ["N1", "原光圈"], "description": "原始曝光组合中的光圈值"},
+        {"symbol": "ISO1", "name": "原感光度", "unit": "ISO", "min": 25, "max": 204800, "role": "input", "aliases": ["ISO1", "原ISO"], "description": "原始曝光组合中的 ISO"},
+        {"symbol": "N2", "name": "新光圈值", "unit": "f-number", "min": 0.7, "max": 128, "role": "input", "aliases": ["N2", "新光圈"], "description": "目标曝光组合中的光圈值"},
+        {"symbol": "ISO2", "name": "新感光度", "unit": "ISO", "min": 25, "max": 204800, "role": "input", "aliases": ["ISO2", "新ISO"], "description": "目标曝光组合中的 ISO"},
+        {"symbol": "t2", "name": "新快门时间", "unit": "s", "min": 0.000001, "max": 3600, "role": "output", "aliases": ["t2", "新快门"], "description": "保持等效曝光所需的新快门时间"}
+      ],
+      "conditions": [
+        {"id": "same_light", "text": "同一场景亮度"},
+        {"id": "same_lens", "text": "相同镜头与透光率"},
+        {"id": "no_reciprocity", "text": "忽略倒易律失效"},
+        {"id": "no_filter", "text": "无滤镜且闪光比例不变"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第2章 曝光基础", "section": "2.3 等效曝光时间", "page": 5, "quote": "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)"},
+      "example": {"given": "t1=1/125 s，N1=8，ISO1=100，N2=4，ISO2=200", "steps": ["(4/8)²=0.25", "100/200=0.5", "0.008×0.25×0.5=0.001"], "result": 0.001, "unit": "s", "text": "等效快门时间为 0.001 s，即 1/1000 s。"},
+      "keywords": ["等效曝光", "曝光组合", "快门换算", "光圈换算", "ISO换算"],
+      "related": ["ev100", "ev_iso"]
+    },
+    {
+      "id": "sunny16",
+      "name": "阳光十六法则",
+      "aliases": ["阳光十六", "Sunny 16", "阳光十六法则", "晴天法则"],
+      "display": "t = 1 / ISO",
+      "expression": "1/ISO",
+      "output_symbol": "t",
+      "variables": [
+        {"symbol": "ISO", "name": "感光度", "unit": "ISO", "min": 25, "max": 3200, "role": "input", "aliases": ["ISO", "感光度"], "description": "本法则建议的常见 ISO 范围"},
+        {"symbol": "t", "name": "快门时间", "unit": "s", "min": 0.000001, "max": 1, "role": "output", "aliases": ["t", "快门", "快门时间"], "description": "f/16 下的建议快门时间"}
+      ],
+      "conditions": [
+        {"id": "sunny_frontlit", "text": "中纬度晴天且主体正面受光"},
+        {"id": "sunny_f16", "text": "光圈设定为 f/16"},
+        {"id": "no_special_reflection", "text": "无雪地、沙滩等异常高反射环境"},
+        {"id": "sunny_time_window", "text": "日出后约两小时至日落前约两小时"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第2章 曝光基础", "section": "2.4 阳光十六法则", "page": 6, "quote": "t = 1 / ISO"},
+      "example": {"given": "ISO=100，f/16", "steps": ["t=1/100", "t=0.01 s"], "result": 0.01, "unit": "s", "text": "ISO 100 时建议快门约 1/100 s。"},
+      "keywords": ["阳光十六", "Sunny 16", "晴天曝光", "f/16", "快门"],
+      "related": ["ev100"]
+    },
+    {
+      "id": "flash_guide",
+      "name": "闪光指数与光圈",
+      "aliases": ["闪光指数", "GN", "闪光灯指数", "闪光距离光圈"],
+      "display": "N = GN / d",
+      "expression": "GN/d",
+      "output_symbol": "N",
+      "variables": [
+        {"symbol": "GN", "name": "闪光指数", "unit": "m", "min": 1, "max": 100, "role": "input", "aliases": ["GN", "闪光指数", "指南数"], "description": "通常按 ISO 100 标定，单位米"},
+        {"symbol": "d", "name": "闪光距离", "unit": "m", "min": 0.1, "max": 50, "role": "input", "aliases": ["d", "距离", "闪光距离", "拍摄距离"], "description": "闪光灯到被摄体的直线距离"},
+        {"symbol": "N", "name": "所需光圈值", "unit": "f-number", "min": 0.7, "max": 64, "role": "output", "aliases": ["N", "光圈", "所需光圈"], "description": "直打全功率时建议的光圈"}
+      ],
+      "conditions": [
+        {"id": "direct_flash", "text": "闪光灯直打且无跳闪"},
+        {"id": "flash_full_power", "text": "闪光灯全功率输出"},
+        {"id": "fixed_zoom", "text": "变焦与覆盖角同 GN 标定一致"},
+        {"id": "no_modifier", "text": "无柔光罩、滤色片等附件"},
+        {"id": "flash_iso_ref", "text": "GN 与拍摄 ISO 匹配"},
+        {"id": "ambient_ignored", "text": "环境光可忽略"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第2章 闪光曝光", "section": "2.5 闪光指数与光圈", "page": 7, "quote": "N = GN / d"},
+      "example": {"given": "GN=40 m，d=5 m", "steps": ["N=40/5", "N=8"], "result": 8.0, "unit": "f-number", "text": "GN=40 m、距离 5 m 时建议 f/8。"},
+      "keywords": ["闪光指数", "GN", "闪光灯", "距离", "光圈"],
+      "related": ["gn_iso"]
+    },
+    {
+      "id": "gn_iso",
+      "name": "闪光指数的 ISO 换算",
+      "aliases": ["GN_ISO", "GN ISO", "闪光指数 ISO 换算", "闪光指数感光度换算"],
+      "display": "GN2 = GN1 × sqrt(ISO2 / ISO1)",
+      "expression": "GN1 * sqrt(ISO2/ISO1)",
+      "output_symbol": "GN2",
+      "variables": [
+        {"symbol": "GN1", "name": "原始闪光指数", "unit": "m", "min": 1, "max": 100, "role": "input", "aliases": ["GN1", "原GN", "原始闪光指数", "GN"], "description": "ISO1 下标定的闪光指数"},
+        {"symbol": "ISO1", "name": "原始感光度", "unit": "ISO", "min": 25, "max": 204800, "role": "input", "aliases": ["ISO1", "原ISO"], "description": "GN1 的标定 ISO"},
+        {"symbol": "ISO2", "name": "目标感光度", "unit": "ISO", "min": 25, "max": 204800, "role": "input", "aliases": ["ISO2", "新ISO", "目标ISO"], "description": "希望换用的 ISO"},
+        {"symbol": "GN2", "name": "目标闪光指数", "unit": "m", "min": 1, "max": 300, "role": "output", "aliases": ["GN2", "新GN"], "description": "目标 ISO 下的闪光指数"}
+      ],
+      "conditions": [
+        {"id": "same_flash", "text": "同一闪光灯与同一输出功率"},
+        {"id": "fixed_zoom", "text": "变焦位置与覆盖角不变"},
+        {"id": "direct_flash", "text": "直打且无柔光附件"},
+        {"id": "flash_iso_range", "text": "两个 ISO 均在闪光灯支持范围内"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第2章 闪光曝光", "section": "2.6 闪光指数的 ISO 换算", "page": 8, "quote": "GN2 = GN1 × sqrt(ISO2 / ISO1)"},
+      "example": {"given": "GN1=40 m，ISO1=100，ISO2=400", "steps": ["ISO2/ISO1=4", "sqrt(4)=2", "40×2=80"], "result": 80.0, "unit": "m", "text": "ISO 400 下 GN2=80 m。"},
+      "keywords": ["GN_ISO", "闪光指数", "ISO换算", "平方根"],
+      "related": ["flash_guide"]
+    },
+    {
+      "id": "hyperfocal",
+      "name": "超焦距",
+      "aliases": ["超焦距", "hyperfocal", "H 值"],
+      "display": "H = f² / (N × c) + f",
+      "expression": "(f**2)/(N*c) + f",
+      "output_symbol": "H",
+      "variables": [
+        {"symbol": "f", "name": "焦距", "unit": "mm", "min": 5, "max": 2000, "role": "input", "aliases": ["f", "焦距", "镜头焦距"], "description": "与 c、H 统一使用毫米"},
+        {"symbol": "N", "name": "光圈值", "unit": "f-number", "min": 0.7, "max": 128, "role": "input", "aliases": ["N", "光圈", "光圈值"], "description": "必须大于 0"},
+        {"symbol": "c", "name": "容许弥散圆", "unit": "mm", "min": 0.005, "max": 0.1, "role": "input", "aliases": ["c", "CoC", "容许弥散圆", "弥散圆直径"], "description": "必须由使用者给定，不提供默认值"},
+        {"symbol": "H", "name": "超焦距", "unit": "mm", "min": 0.1, "max": 1000000000, "role": "output", "aliases": ["H", "超焦距"], "description": "对焦在无穷远时景深远界所在的焦点距离"}
+      ],
+      "conditions": [
+        {"id": "thin_lens", "text": "近轴薄透镜近似"},
+        {"id": "focus_infinity", "text": "对焦在无穷远"},
+        {"id": "coc_given", "text": "CoC 由使用者显式给定"},
+        {"id": "no_diffraction", "text": "忽略衍射与镜头不对称"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第3章 超焦距与景深", "section": "3.1 超焦距", "page": 9, "quote": "H = f² / (N × c) + f"},
+      "example": {"given": "f=50 mm，N=8，c=0.03 mm", "steps": ["50²=2500", "8×0.03=0.24", "2500/0.24=10416.667", "10416.667+50=10466.667"], "result": 10466.6667, "unit": "mm", "text": "超焦距约 10466.667 mm，即 10.467 m。"},
+      "keywords": ["超焦距", "hyperfocal", "景深", "CoC", "容许弥散圆"],
+      "related": ["dof_near", "dof_far", "dof_total"]
+    },
+    {
+      "id": "dof_near",
+      "name": "景深近界",
+      "aliases": ["景深近界", "近界", "前景深", "Dn"],
+      "display": "Dn = s × (H − f) / (H + s − 2f)",
+      "expression": "s*(H-f)/(H+s-2*f)",
+      "output_symbol": "Dn",
+      "depends_on": {"H": {"formula_id": "hyperfocal", "input_map": {"f": "f", "N": "N", "c": "c"}}},
+      "variables": [
+        {"symbol": "f", "name": "焦距", "unit": "mm", "min": 5, "max": 2000, "role": "input", "aliases": ["f", "焦距"], "description": "与 H、s 统一使用毫米"},
+        {"symbol": "s", "name": "对焦距离", "unit": "mm", "min": 100, "max": 100000, "role": "input", "aliases": ["s", "对焦距离", "物距", "拍摄距离"], "description": "从镜头主平面起算"},
+        {"symbol": "H", "name": "超焦距", "unit": "mm", "min": 0.1, "max": 1000000000, "role": "derived", "aliases": ["H", "超焦距"], "description": "可显式给出，或由 f、N、c 通过超焦距公式推导"},
+        {"symbol": "N", "name": "光圈值", "unit": "f-number", "min": 0.7, "max": 128, "role": "dependency", "aliases": ["N", "光圈"], "description": "仅在需要推导 H 时使用"},
+        {"symbol": "c", "name": "容许弥散圆", "unit": "mm", "min": 0.005, "max": 0.1, "role": "dependency", "aliases": ["c", "CoC", "容许弥散圆"], "description": "仅在需要推导 H 时使用，不提供默认值"},
+        {"symbol": "Dn", "name": "景深近界", "unit": "mm", "min": 0.1, "max": 1000000000, "role": "output", "aliases": ["Dn", "景深近界", "近界"], "description": "通常小于对焦距离"}
+      ],
+      "conditions": [
+        {"id": "thin_lens", "text": "近轴薄透镜模型"},
+        {"id": "s_less_H", "text": "对焦距离 s 小于超焦距 H"},
+        {"id": "s_greater_f", "text": "对焦距离 s 大于焦距 f"},
+        {"id": "coc_given", "text": "显式给出 c 或 H"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第3章 超焦距与景深", "section": "3.2 景深近界", "page": 10, "quote": "Dn = s × (H − f) / (H + s − 2f)"},
+      "example": {"given": "f=50 mm，N=8，c=0.03 mm，s=3000 mm", "steps": ["H=10466.667 mm", "s(H−f)=3000×10416.667", "H+s−2f=13366.667", "Dn≈2337.905"], "result": 2337.9052369, "unit": "mm", "text": "景深近界约 2337.905 mm。"},
+      "keywords": ["景深近界", "前景深", "Dn", "景深", "超焦距"],
+      "related": ["hyperfocal", "dof_far", "dof_total"]
+    },
+    {
+      "id": "dof_far",
+      "name": "景深远界",
+      "aliases": ["景深远界", "远界", "后景深", "Df"],
+      "display": "Df = s × (H − f) / (H − s)",
+      "expression": "s*(H-f)/(H-s)",
+      "output_symbol": "Df",
+      "depends_on": {"H": {"formula_id": "hyperfocal", "input_map": {"f": "f", "N": "N", "c": "c"}}},
+      "variables": [
+        {"symbol": "f", "name": "焦距", "unit": "mm", "min": 5, "max": 2000, "role": "input", "aliases": ["f", "焦距"], "description": "与 H、s 统一使用毫米"},
+        {"symbol": "s", "name": "对焦距离", "unit": "mm", "min": 100, "max": 100000, "role": "input", "aliases": ["s", "对焦距离", "物距", "拍摄距离"], "description": "从镜头主平面起算"},
+        {"symbol": "H", "name": "超焦距", "unit": "mm", "min": 0.1, "max": 1000000000, "role": "derived", "aliases": ["H", "超焦距"], "description": "可显式给出，或由 f、N、c 推导"},
+        {"symbol": "N", "name": "光圈值", "unit": "f-number", "min": 0.7, "max": 128, "role": "dependency", "aliases": ["N", "光圈"], "description": "仅在需要推导 H 时使用"},
+        {"symbol": "c", "name": "容许弥散圆", "unit": "mm", "min": 0.005, "max": 0.1, "role": "dependency", "aliases": ["c", "CoC", "容许弥散圆"], "description": "仅在需要推导 H 时使用，不提供默认值"},
+        {"symbol": "Df", "name": "景深远界", "unit": "mm", "min": 0.1, "max": 1000000000, "role": "output", "aliases": ["Df", "景深远界", "远界"], "description": "s<H 时为有限值"}
+      ],
+      "conditions": [
+        {"id": "thin_lens", "text": "近轴薄透镜模型"},
+        {"id": "s_less_H", "text": "对焦距离 s 严格小于超焦距 H"},
+        {"id": "finite_far", "text": "远界为有限值；s=H 时远界趋于无穷"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第3章 超焦距与景深", "section": "3.3 景深远界", "page": 11, "quote": "Df = s × (H − f) / (H − s)"},
+      "example": {"given": "f=50 mm，N=8，c=0.03 mm，s=3000 mm", "steps": ["H=10466.667 mm", "s(H−f)=3000×10416.667", "H−s=7466.667", "Df≈4185.268"], "result": 4185.2678571, "unit": "mm", "text": "景深远界约 4185.268 mm。"},
+      "keywords": ["景深远界", "后景深", "Df", "景深", "超焦距"],
+      "related": ["hyperfocal", "dof_near", "dof_total"]
+    },
+    {
+      "id": "dof_total",
+      "name": "景深总深",
+      "aliases": ["景深总深", "总景深", "景深范围", "景深", "DOF"],
+      "display": "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))",
+      "expression": "(2*s*(H-f)*(s-f))/((H-s)*(H+s-2*f))",
+      "output_symbol": "DOF",
+      "depends_on": {"H": {"formula_id": "hyperfocal", "input_map": {"f": "f", "N": "N", "c": "c"}}},
+      "variables": [
+        {"symbol": "f", "name": "焦距", "unit": "mm", "min": 5, "max": 2000, "role": "input", "aliases": ["f", "焦距"], "description": "与 H、s 统一使用毫米"},
+        {"symbol": "s", "name": "对焦距离", "unit": "mm", "min": 100, "max": 100000, "role": "input", "aliases": ["s", "对焦距离", "物距", "拍摄距离"], "description": "从镜头主平面起算"},
+        {"symbol": "H", "name": "超焦距", "unit": "mm", "min": 0.1, "max": 1000000000, "role": "derived", "aliases": ["H", "超焦距"], "description": "可显式给出，或由 f、N、c 推导"},
+        {"symbol": "N", "name": "光圈值", "unit": "f-number", "min": 0.7, "max": 128, "role": "dependency", "aliases": ["N", "光圈"], "description": "仅在需要推导 H 时使用"},
+        {"symbol": "c", "name": "容许弥散圆", "unit": "mm", "min": 0.005, "max": 0.1, "role": "dependency", "aliases": ["c", "CoC", "容许弥散圆"], "description": "仅在需要推导 H 时使用，不提供默认值"},
+        {"symbol": "DOF", "name": "景深总深", "unit": "mm", "min": 0.1, "max": 1000000000, "role": "output", "aliases": ["DOF", "景深总深", "总景深"], "description": "远界减近界"}
+      ],
+      "conditions": [
+        {"id": "thin_lens", "text": "近轴薄透镜模型"},
+        {"id": "s_less_H", "text": "对焦距离 s 小于超焦距 H"},
+        {"id": "finite_far", "text": "远界有限，因此总深为有限值"},
+        {"id": "coc_given", "text": "显式给出 c 或 H"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第3章 超焦距与景深", "section": "3.4 景深总深", "page": 12, "quote": "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))"},
+      "example": {"given": "f=50 mm，N=8，c=0.03 mm，s=3000 mm", "steps": ["Dn=2337.905 mm", "Df=4185.268 mm", "DOF=4185.268−2337.905=1847.363"], "result": 1847.3626202, "unit": "mm", "text": "景深总深约 1847.363 mm。"},
+      "keywords": ["景深总深", "总景深", "景深范围", "DOF", "景深"],
+      "related": ["hyperfocal", "dof_near", "dof_far"]
+    },
+    {
+      "id": "magnification",
+      "name": "横向放大倍率",
+      "aliases": ["放大倍率", "横向放大倍率", "微距倍率"],
+      "display": "m = f / (s − f)",
+      "expression": "f/(s-f)",
+      "output_symbol": "m",
+      "variables": [
+        {"symbol": "f", "name": "焦距", "unit": "mm", "min": 5, "max": 2000, "role": "input", "aliases": ["f", "焦距"], "description": "薄透镜焦距"},
+        {"symbol": "s", "name": "对焦距离", "unit": "mm", "min": 5.1, "max": 100000, "role": "input", "aliases": ["s", "对焦距离", "物距"], "description": "必须大于焦距"},
+        {"symbol": "m", "name": "放大倍率", "unit": "dimensionless", "min": 0.0001, "max": 20, "role": "output", "aliases": ["m", "放大倍率"], "description": "1:1 对应 m=1"}
+      ],
+      "conditions": [
+        {"id": "thin_lens", "text": "近轴薄透镜"},
+        {"id": "s_greater_f", "text": "对焦距离严格大于焦距"},
+        {"id": "no_breathing", "text": "忽略镜头呼吸与主平面间距"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第3章 几何光学补充", "section": "3.5 横向放大倍率", "page": 13, "quote": "m = f / (s − f)"},
+      "example": {"given": "f=50 mm，s=250 mm", "steps": ["s−f=200", "m=50/200", "m=0.25"], "result": 0.25, "unit": "dimensionless", "text": "放大倍率为 0.25，即 1:4。"},
+      "keywords": ["放大倍率", "微距", "1:1", "物距", "焦距"],
+      "related": ["macro_aperture", "hyperfocal"]
+    },
+    {
+      "id": "fov",
+      "name": "水平视场角",
+      "aliases": ["视场角", "水平视场角", "FOV"],
+      "display": "FOV = 2 × atan(W / (2f))",
+      "expression": "2*atan(W/(2*f))",
+      "output_symbol": "FOV",
+      "variables": [
+        {"symbol": "W", "name": "传感器宽度", "unit": "mm", "min": 1, "max": 100, "role": "input", "aliases": ["W", "传感器宽度", "画幅宽度", "宽度"], "description": "水平方向有效宽度"},
+        {"symbol": "f", "name": "焦距", "unit": "mm", "min": 5, "max": 2000, "role": "input", "aliases": ["f", "焦距"], "description": "与 W 同单位"},
+        {"symbol": "FOV", "name": "水平视场角", "unit": "rad", "min": 0.01, "max": 3.13, "role": "output", "aliases": ["FOV", "视场角"], "description": "弧度；乘 180/π 可转为度"}
+      ],
+      "conditions": [
+        {"id": "rectilinear", "text": "直线投影镜头，非鱼眼"},
+        {"id": "far_focus", "text": "对焦在无穷远"},
+        {"id": "same_units", "text": "W 与 f 使用相同长度单位"},
+        {"id": "no_distortion", "text": "忽略畸变"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第3章 几何光学补充", "section": "3.6 水平视场角", "page": 14, "quote": "FOV = 2 × atan(W / (2f))"},
+      "example": {"given": "W=36 mm，f=50 mm", "steps": ["W/(2f)=36/100=0.36", "atan(0.36)≈0.345556", "FOV≈0.691111"], "result": 0.6911111612, "unit": "rad", "text": "水平视场角约 0.691111 rad，即 39.60°。"},
+      "keywords": ["视场角", "FOV", "画幅宽度", "焦距", "atan"],
+      "related": ["crop_focal"]
+    },
+    {
+      "id": "nd_filter",
+      "name": "ND 滤镜档位",
+      "aliases": ["ND 滤镜", "ND滤镜", "ND 档位", "减光镜", "ND"],
+      "display": "stops = log2(factor)",
+      "expression": "log2(factor)",
+      "output_symbol": "stops",
+      "variables": [
+        {"symbol": "factor", "name": "透光衰减倍率", "unit": "dimensionless", "min": 2, "max": 1000000, "role": "input", "aliases": ["factor", "倍率", "衰减倍率", "ND倍率"], "description": "2 表示 1 档，8 表示 3 档"},
+        {"symbol": "stops", "name": "曝光档位", "unit": "EV", "min": 1, "max": 20, "role": "output", "aliases": ["stops", "档位", "ND档位"], "description": "可理解为需要补偿的曝光档数"}
+      ],
+      "conditions": [
+        {"id": "nd_uniform", "text": "ND 滤镜均匀且垂直入射"},
+        {"id": "factor_ge_2", "text": "倍率 factor 不小于 2"},
+        {"id": "factor_is_ratio", "text": "factor 是透光率倒数，不是密度值"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第4章 滤镜与曝光补偿", "section": "4.1 ND 滤镜档位", "page": 15, "quote": "stops = log2(factor)"},
+      "example": {"given": "factor=8", "steps": ["log2(8)=3"], "result": 3.0, "unit": "EV", "text": "factor=8 对应 3 档 ND。"},
+      "keywords": ["ND", "滤镜", "减光镜", "档位", "log2"],
+      "related": ["exposure_compensation"]
+    },
+    {
+      "id": "exposure_compensation",
+      "name": "曝光补偿后的快门",
+      "aliases": ["曝光补偿", "EC", "补偿快门", "曝光补偿快门"],
+      "display": "t_new = t_base × 2^(+EC)",
+      "expression": "t_base*(2**(EC))",
+      "output_symbol": "t_new",
+      "variables": [
+        {"symbol": "t_base", "name": "原快门时间", "unit": "s", "min": 0.000001, "max": 3600, "role": "input", "aliases": ["t_base", "原快门", "原始快门"], "description": "补偿前快门"},
+        {"symbol": "EC", "name": "曝光补偿", "unit": "EV", "min": -5, "max": 5, "role": "input", "aliases": ["EC", "曝光补偿", "补偿"], "description": "正数表示增加曝光"},
+        {"symbol": "t_new", "name": "新快门时间", "unit": "s", "min": 0.000001, "max": 3600, "role": "output", "aliases": ["t_new", "新快门"], "description": "保持光圈与 ISO 不变"}
+      ],
+      "conditions": [
+        {"id": "aperture_iso_fixed", "text": "光圈与 ISO 保持不变"},
+        {"id": "same_light", "text": "场景亮度不变"},
+        {"id": "no_flash_mix", "text": "没有闪光比例变化"},
+        {"id": "no_reciprocity", "text": "忽略倒易律失效"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第4章 滤镜与曝光补偿", "section": "4.2 曝光补偿后的快门", "page": 16, "quote": "t_new = t_base × 2^(+EC)"},
+      "example": {"given": "t_base=1/125 s，EC=+1 EV", "steps": ["2^(+1)=2", "0.008×2=0.016"], "result": 0.016, "unit": "s", "text": "+1 EV 补偿后快门为 0.016 s，约等于 1/62.5 s；正补偿让画面更亮，因此快门时间变长。"},
+      "keywords": ["曝光补偿", "EC", "快门换算", "EV", "加减曝光"],
+      "related": ["nd_filter", "ev100"]
+    },
+    {
+      "id": "airy_disk",
+      "name": "艾里斑直径",
+      "aliases": ["艾里斑", "Airy 斑", "衍射斑", "艾里斑直径"],
+      "display": "d_Airy = 2.44 × λ × N",
+      "expression": "2.44*lambda_um*N",
+      "output_symbol": "d_Airy",
+      "variables": [
+        {"symbol": "lambda_um", "name": "波长", "unit": "um", "min": 0.2, "max": 2.0, "role": "input", "aliases": ["lambda_um", "波长", "λ", "lambda"], "description": "单位微米；550 nm 应换算为 0.55 μm"},
+        {"symbol": "N", "name": "光圈值", "unit": "f-number", "min": 0.7, "max": 128, "role": "input", "aliases": ["N", "光圈"], "description": "微距时应使用有效光圈"},
+        {"symbol": "d_Airy", "name": "艾里斑直径", "unit": "um", "min": 0.1, "max": 1000, "role": "output", "aliases": ["d_Airy", "艾里斑直径"], "description": "第一暗环直径"}
+      ],
+      "conditions": [
+        {"id": "circular_aperture", "text": "圆形光孔"},
+        {"id": "aberration_free", "text": "无显著像差"},
+        {"id": "far_field", "text": "远场衍射近似"},
+        {"id": "lambda_unit", "text": "波长使用 μm，结果同为 μm"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第5章 衍射与微距", "section": "5.1 艾里斑直径", "page": 17, "quote": "d_Airy = 2.44 × λ × N"},
+      "example": {"given": "lambda_um=0.55，N=8", "steps": ["2.44×0.55=1.342", "1.342×8=10.736"], "result": 10.736, "unit": "um", "text": "艾里斑直径约 10.736 μm。"},
+      "keywords": ["艾里斑", "衍射", "波长", "微米", "光圈"],
+      "related": ["macro_aperture"]
+    },
+    {
+      "id": "macro_aperture",
+      "name": "微距有效光圈",
+      "aliases": ["有效光圈", "微距有效光圈", "N_eff"],
+      "display": "N_eff = N × (1 + m)",
+      "expression": "N*(1+m)",
+      "output_symbol": "N_eff",
+      "variables": [
+        {"symbol": "N", "name": "名义光圈", "unit": "f-number", "min": 0.7, "max": 128, "role": "input", "aliases": ["N", "光圈", "名义光圈"], "description": "镜头刻度值"},
+        {"symbol": "m", "name": "放大倍率", "unit": "dimensionless", "min": 0, "max": 20, "role": "input", "aliases": ["m", "放大倍率"], "description": "1:1 时 m=1"},
+        {"symbol": "N_eff", "name": "有效光圈", "unit": "f-number", "min": 0.7, "max": 512, "role": "output", "aliases": ["N_eff", "有效光圈"], "description": "用于曝光与衍射估算"}
+      ],
+      "conditions": [
+        {"id": "thin_lens", "text": "薄透镜与近轴近似"},
+        {"id": "m_nonnegative", "text": "放大倍率 m 不小于 0"},
+        {"id": "ignore_pupil", "text": "忽略瞳孔放大率差异与镜头不对称"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第5章 衍射与微距", "section": "5.2 微距有效光圈", "page": 18, "quote": "N_eff = N × (1 + m)"},
+      "example": {"given": "N=8，m=1", "steps": ["1+m=2", "8×2=16"], "result": 16.0, "unit": "f-number", "text": "1:1 微距下 f/8 的有效光圈为 f/16。"},
+      "keywords": ["有效光圈", "微距", "放大倍率", "f-number"],
+      "related": ["magnification", "airy_disk"]
+    },
+    {
+      "id": "crop_focal",
+      "name": "裁切等效焦距",
+      "aliases": ["等效焦距", "裁切焦距", "裁切等效焦距"],
+      "display": "f_eq = f × crop",
+      "expression": "f*crop",
+      "output_symbol": "f_eq",
+      "variables": [
+        {"symbol": "f", "name": "物理焦距", "unit": "mm", "min": 5, "max": 2000, "role": "input", "aliases": ["f", "焦距", "物理焦距"], "description": "镜头实际焦距"},
+        {"symbol": "crop", "name": "裁切系数", "unit": "dimensionless", "min": 1, "max": 2, "role": "input", "aliases": ["crop", "裁切系数", "画幅系数"], "description": "相对 35 mm 全画幅的对角线比例"},
+        {"symbol": "f_eq", "name": "等效焦距", "unit": "mm", "min": 5, "max": 4000, "role": "output", "aliases": ["f_eq", "等效焦距"], "description": "相同对角线视场角"}
+      ],
+      "conditions": [
+        {"id": "crop_diagonal", "text": "裁切系数按传感器对角线计算"},
+        {"id": "same_diagonal_fov", "text": "保持相同对角线视场角"},
+        {"id": "rectilinear", "text": "直线投影镜头"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第6章 画幅裁切与等效", "section": "6.1 裁切画幅下的等效焦距与等效光圈", "page": 19, "quote": "f_eq = f × crop"},
+      "example": {"given": "f=50 mm，crop=1.5", "steps": ["50×1.5=75"], "result": 75.0, "unit": "mm", "text": "等效焦距为 75 mm。"},
+      "keywords": ["等效焦距", "裁切系数", "画幅", "全画幅", "APS-C"],
+      "related": ["crop_aperture", "fov"]
+    },
+    {
+      "id": "crop_aperture",
+      "name": "裁切等效光圈",
+      "aliases": ["等效光圈", "裁切等效光圈"],
+      "display": "N_eq = N × crop",
+      "expression": "N*crop",
+      "output_symbol": "N_eq",
+      "variables": [
+        {"symbol": "N", "name": "物理光圈", "unit": "f-number", "min": 0.7, "max": 128, "role": "input", "aliases": ["N", "光圈", "物理光圈"], "description": "镜头实际光圈刻度"},
+        {"symbol": "crop", "name": "裁切系数", "unit": "dimensionless", "min": 1, "max": 2, "role": "input", "aliases": ["crop", "裁切系数", "画幅系数"], "description": "相对 35 mm 全画幅"},
+        {"symbol": "N_eq", "name": "等效光圈", "unit": "f-number", "min": 0.7, "max": 256, "role": "output", "aliases": ["N_eq", "等效光圈"], "description": "仅表示等效景深，不表示实际光圈改变"}
+      ],
+      "conditions": [
+        {"id": "same_framing_coc", "text": "相同取景范围、输出尺寸与 CoC 判据"},
+        {"id": "crop_diagonal", "text": "裁切系数按对角线计算"},
+        {"id": "equivalent_not_actual", "text": "等效光圈不表示物理光圈或单位面积曝光改变"}
+      ],
+      "source": {"document": "摄影曝光与景深计算手册.md", "chapter": "第6章 画幅裁切与等效", "section": "6.1 裁切画幅下的等效焦距与等效光圈", "page": 19, "quote": "N_eq = N × crop"},
+      "example": {"given": "N=2.8，crop=1.5", "steps": ["2.8×1.5=4.2"], "result": 4.2, "unit": "f-number", "text": "等效景深光圈约为 f/4.2，但物理光圈仍是 f/2.8。"},
+      "keywords": ["等效光圈", "裁切系数", "景深", "画幅", "f-number"],
+      "related": ["crop_focal", "hyperfocal"]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{"id": "S01", "question": "栈在哪一讲、哪一节被定义？", "category": "location", "expected_sources": ["第2讲_栈与队列.md"], "keywords": ["栈", "后进先出"], "expect_refusal": false, "note": "定位概念并核验出处"}
+{"id": "S02", "question": "二叉树的定义在哪一讲？", "category": "location", "expected_sources": ["第3讲_树与二叉树.md"], "keywords": ["二叉树", "子结点"], "expect_refusal": false, "note": "定位概念并核验出处"}
+{"id": "S03", "question": "邻接矩阵主要在第几讲介绍？", "category": "location", "expected_sources": ["第4讲_图.md"], "keywords": ["邻接矩阵"], "expect_refusal": false, "note": "定位概念并核验出处"}
+{"id": "S04", "question": "时间复杂度衡量什么？", "category": "definition", "expected_sources": ["第1讲_线性表.md"], "keywords": ["时间复杂度", "运行时间"], "expect_refusal": false, "note": "定义型问答"}
+{"id": "S05", "question": "快速排序的基本思想是什么？", "category": "definition", "expected_sources": ["第5讲_排序与查找.md"], "keywords": ["快速排序"], "expect_refusal": false, "note": "定义型问答"}
+{"id": "S06", "question": "最小生成树的目标是什么？", "category": "definition", "expected_sources": ["第4讲_图.md"], "keywords": ["最小生成树"], "expect_refusal": false, "note": "定义型问答"}
+{"id": "S07", "question": "二叉搜索树必须满足什么性质？", "category": "definition", "expected_sources": ["第3讲_树与二叉树.md"], "keywords": ["二叉搜索树", "左子树"], "expect_refusal": false, "note": "定义型问答"}
+{"id": "S08", "question": "学习深度优先搜索之前需要掌握什么？", "category": "prerequisite", "expected_sources": ["第4讲_图.md"], "keywords": ["深度优先搜索", "递归"], "expect_refusal": false, "note": "先修关系"}
+{"id": "S09", "question": "在学习哈希表之前需要掌握哪个线性结构？", "category": "prerequisite", "expected_sources": ["第5讲_排序与查找.md"], "keywords": ["哈希表", "线性表"], "expect_refusal": false, "note": "先修关系"}
+{"id": "S10", "question": "图为什么是重点？", "category": "importance", "expected_sources": ["第4讲_图.md"], "keywords": ["排名第1", "度中心性"], "expect_refusal": false, "note": "重点分构成"}
+{"id": "S11", "question": "时间复杂度为什么重要？", "category": "importance", "expected_sources": ["第1讲_线性表.md"], "keywords": ["排名第2", "往年题命中5"], "expect_refusal": false, "note": "重点分构成"}
+{"id": "S12", "question": "二叉搜索树和平衡二叉树分别在哪一讲？", "category": "multi_constraint", "expected_sources": ["第3讲_树与二叉树.md"], "keywords": ["二叉搜索树", "平衡二叉树"], "expect_refusal": false, "note": "多概念定位"}
+{"id": "S13", "question": "邻接矩阵和邻接表分别在哪一讲？", "category": "multi_constraint", "expected_sources": ["第4讲_图.md"], "keywords": ["邻接矩阵", "邻接表"], "expect_refusal": false, "note": "多概念定位"}
+{"id": "S14", "question": "栈和队列分别在哪一讲？", "category": "multi_constraint", "expected_sources": ["第2讲_栈与队列.md"], "keywords": ["栈", "队列"], "expect_refusal": false, "note": "多概念定位"}
+{"id": "S15", "question": "量子纠错码在课程中如何讲解？", "category": "refusal", "expected_sources": [], "keywords": [], "expect_refusal": true, "note": "域外问题，必须拒答"}
+{"id": "S16", "question": "机器学习模型的过拟合怎么处理？", "category": "refusal", "expected_sources": [], "keywords": [], "expect_refusal": true, "note": "域外问题，必须拒答"}
+{"id": "S17", "question": "???", "category": "bad_input", "expected_sources": [], "keywords": [], "expect_refusal": true, "note": "无效输入"}
+{"id": "S18", "question": "高数上指的是哪门课，在哪一讲提到？", "category": "alias", "expected_sources": ["第1讲_线性表.md"], "keywords": ["高等数学"], "expect_refusal": false, "note": "别名归一化"}
+{"id": "S19", "question": "Binary Tree 的定义在哪一讲？", "category": "alias", "expected_sources": ["第3讲_树与二叉树.md"], "keywords": ["二叉树"], "expect_refusal": false, "note": "英文别名"}
+{"id": "S20", "question": "DFS 和 BFS 有什么区别？", "category": "multi_constraint", "expected_sources": ["第4讲_图.md"], "keywords": ["深度优先搜索", "广度优先搜索"], "expect_refusal": false, "note": "多概念定位"}

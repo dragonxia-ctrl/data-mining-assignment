@@ -1,0 +1,14 @@
+name: sem
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - semantica==0.7.0
+      - python-docx>=0.8.11
+      - matplotlib>=3.7
+      - numpy>=1.24
+      - requests>=2.31
+      - networkx>=3.0

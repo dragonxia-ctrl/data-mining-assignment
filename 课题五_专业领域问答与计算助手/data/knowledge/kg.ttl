@@ -1,0 +1,1906 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix semantica: <https://semantica.dev/ns#> .
+
+<COND:focus_infinity> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "对焦在无穷远" ;
+    semantica:confidence "1"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "focus_infinity" ;
+    <https://semantica.dev/ns#conditionText> "对焦在无穷远" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.1 超焦距" ;
+    <https://semantica.dev/ns#page> "9"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "H = f² / (N × c) + f" .
+
+<UNIT:f-number> a <https://semantica.dev/ns#UNIT> ;
+    semantica:text "光圈 f-number（无量纲）" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#unit> "f-number" ;
+    <https://semantica.dev/ns#label> "光圈 f-number（无量纲）" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<UNIT:s> a <https://semantica.dev/ns#UNIT> ;
+    semantica:text "秒（s）" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#unit> "s" ;
+    <https://semantica.dev/ns#label> "秒（s）" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<UNIT:EV> a <https://semantica.dev/ns#UNIT> ;
+    semantica:text "曝光值（EV）" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#unit> "EV" ;
+    <https://semantica.dev/ns#label> "曝光值（EV）" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<UNIT:ISO> a <https://semantica.dev/ns#UNIT> ;
+    semantica:text "感光度（ISO）" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#unit> "ISO" ;
+    <https://semantica.dev/ns#label> "感光度（ISO）" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<UNIT:m> a <https://semantica.dev/ns#UNIT> ;
+    semantica:text "米（m）" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#unit> "m" ;
+    <https://semantica.dev/ns#label> "米（m）" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<UNIT:mm> a <https://semantica.dev/ns#UNIT> ;
+    semantica:text "毫米（mm）" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#unit> "mm" ;
+    <https://semantica.dev/ns#label> "毫米（mm）" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "9"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<UNIT:dimensionless> a <https://semantica.dev/ns#UNIT> ;
+    semantica:text "无量纲" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#unit> "dimensionless" ;
+    <https://semantica.dev/ns#label> "无量纲" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "13"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<UNIT:rad> a <https://semantica.dev/ns#UNIT> ;
+    semantica:text "弧度（rad）" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#unit> "rad" ;
+    <https://semantica.dev/ns#label> "弧度（rad）" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "14"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<UNIT:um> a <https://semantica.dev/ns#UNIT> ;
+    semantica:text "微米（μm）" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#unit> "um" ;
+    <https://semantica.dev/ns#label> "微米（μm）" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "17"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<FORMULA:ev100> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "EV100 曝光值" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "ev100" ;
+    <https://semantica.dev/ns#entityName> "EV100 曝光值" ;
+    <https://semantica.dev/ns#display> "EV100 = log2(N² / t)" ;
+    <https://semantica.dev/ns#expression> "log2((N**2)/t)" ;
+    <https://semantica.dev/ns#outputSymbol> "EV100" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.1 EV100 曝光值" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV100 = log2(N² / t)" .
+
+<FORMULA:ev_iso> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "EV_ISO 与 ISO 扩展" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "ev_iso" ;
+    <https://semantica.dev/ns#entityName> "EV_ISO 与 ISO 扩展" ;
+    <https://semantica.dev/ns#display> "EV_ISO = EV100 + log2(ISO / 100)" ;
+    <https://semantica.dev/ns#expression> "EV100 + log2(ISO/100)" ;
+    <https://semantica.dev/ns#outputSymbol> "EV_ISO" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.2 EV_ISO 与感光度扩展" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV_ISO = EV100 + log2(ISO / 100)" .
+
+<FORMULA:equiv_exposure> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "等效曝光时间" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "equiv_exposure" ;
+    <https://semantica.dev/ns#entityName> "等效曝光时间" ;
+    <https://semantica.dev/ns#display> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" ;
+    <https://semantica.dev/ns#expression> "t1 * (N2/N1)**2 * (ISO1/ISO2)" ;
+    <https://semantica.dev/ns#outputSymbol> "t2" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<FORMULA:sunny16> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "阳光十六法则" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "sunny16" ;
+    <https://semantica.dev/ns#entityName> "阳光十六法则" ;
+    <https://semantica.dev/ns#display> "t = 1 / ISO" ;
+    <https://semantica.dev/ns#expression> "1/ISO" ;
+    <https://semantica.dev/ns#outputSymbol> "t" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.4 阳光十六法则" ;
+    <https://semantica.dev/ns#page> "6"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t = 1 / ISO" .
+
+<FORMULA:flash_guide> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "闪光指数与光圈" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "flash_guide" ;
+    <https://semantica.dev/ns#entityName> "闪光指数与光圈" ;
+    <https://semantica.dev/ns#display> "N = GN / d" ;
+    <https://semantica.dev/ns#expression> "GN/d" ;
+    <https://semantica.dev/ns#outputSymbol> "N" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.5 闪光指数与光圈" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N = GN / d" .
+
+<FORMULA:gn_iso> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "闪光指数的 ISO 换算" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "gn_iso" ;
+    <https://semantica.dev/ns#entityName> "闪光指数的 ISO 换算" ;
+    <https://semantica.dev/ns#display> "GN2 = GN1 × sqrt(ISO2 / ISO1)" ;
+    <https://semantica.dev/ns#expression> "GN1 * sqrt(ISO2/ISO1)" ;
+    <https://semantica.dev/ns#outputSymbol> "GN2" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.6 闪光指数的 ISO 换算" ;
+    <https://semantica.dev/ns#page> "8"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "GN2 = GN1 × sqrt(ISO2 / ISO1)" .
+
+<FORMULA:hyperfocal> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "超焦距" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "hyperfocal" ;
+    <https://semantica.dev/ns#entityName> "超焦距" ;
+    <https://semantica.dev/ns#display> "H = f² / (N × c) + f" ;
+    <https://semantica.dev/ns#expression> "(f**2)/(N*c) + f" ;
+    <https://semantica.dev/ns#outputSymbol> "H" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.1 超焦距" ;
+    <https://semantica.dev/ns#page> "9"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "H = f² / (N × c) + f" .
+
+<FORMULA:dof_near> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "景深近界" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "dof_near" ;
+    <https://semantica.dev/ns#entityName> "景深近界" ;
+    <https://semantica.dev/ns#display> "Dn = s × (H − f) / (H + s − 2f)" ;
+    <https://semantica.dev/ns#expression> "s*(H-f)/(H+s-2*f)" ;
+    <https://semantica.dev/ns#outputSymbol> "Dn" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.2 景深近界" ;
+    <https://semantica.dev/ns#page> "10"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "Dn = s × (H − f) / (H + s − 2f)" .
+
+<FORMULA:dof_far> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "景深远界" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "dof_far" ;
+    <https://semantica.dev/ns#entityName> "景深远界" ;
+    <https://semantica.dev/ns#display> "Df = s × (H − f) / (H − s)" ;
+    <https://semantica.dev/ns#expression> "s*(H-f)/(H-s)" ;
+    <https://semantica.dev/ns#outputSymbol> "Df" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.3 景深远界" ;
+    <https://semantica.dev/ns#page> "11"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "Df = s × (H − f) / (H − s)" .
+
+<FORMULA:dof_total> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "景深总深" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "dof_total" ;
+    <https://semantica.dev/ns#entityName> "景深总深" ;
+    <https://semantica.dev/ns#display> "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))" ;
+    <https://semantica.dev/ns#expression> "(2*s*(H-f)*(s-f))/((H-s)*(H+s-2*f))" ;
+    <https://semantica.dev/ns#outputSymbol> "DOF" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.4 景深总深" ;
+    <https://semantica.dev/ns#page> "12"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))" .
+
+<FORMULA:magnification> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "横向放大倍率" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "magnification" ;
+    <https://semantica.dev/ns#entityName> "横向放大倍率" ;
+    <https://semantica.dev/ns#display> "m = f / (s − f)" ;
+    <https://semantica.dev/ns#expression> "f/(s-f)" ;
+    <https://semantica.dev/ns#outputSymbol> "m" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.5 横向放大倍率" ;
+    <https://semantica.dev/ns#page> "13"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "m = f / (s − f)" .
+
+<FORMULA:fov> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "水平视场角" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "fov" ;
+    <https://semantica.dev/ns#entityName> "水平视场角" ;
+    <https://semantica.dev/ns#display> "FOV = 2 × atan(W / (2f))" ;
+    <https://semantica.dev/ns#expression> "2*atan(W/(2*f))" ;
+    <https://semantica.dev/ns#outputSymbol> "FOV" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.6 水平视场角" ;
+    <https://semantica.dev/ns#page> "14"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "FOV = 2 × atan(W / (2f))" .
+
+<FORMULA:nd_filter> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "ND 滤镜档位" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "nd_filter" ;
+    <https://semantica.dev/ns#entityName> "ND 滤镜档位" ;
+    <https://semantica.dev/ns#display> "stops = log2(factor)" ;
+    <https://semantica.dev/ns#expression> "log2(factor)" ;
+    <https://semantica.dev/ns#outputSymbol> "stops" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.1 ND 滤镜档位" ;
+    <https://semantica.dev/ns#page> "15"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "stops = log2(factor)" .
+
+<FORMULA:exposure_compensation> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "曝光补偿后的快门" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "exposure_compensation" ;
+    <https://semantica.dev/ns#entityName> "曝光补偿后的快门" ;
+    <https://semantica.dev/ns#display> "t_new = t_base × 2^(+EC)" ;
+    <https://semantica.dev/ns#expression> "t_base*(2**(EC))" ;
+    <https://semantica.dev/ns#outputSymbol> "t_new" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.2 曝光补偿后的快门" ;
+    <https://semantica.dev/ns#page> "16"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t_new = t_base × 2^(+EC)" .
+
+<FORMULA:airy_disk> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "艾里斑直径" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "airy_disk" ;
+    <https://semantica.dev/ns#entityName> "艾里斑直径" ;
+    <https://semantica.dev/ns#display> "d_Airy = 2.44 × λ × N" ;
+    <https://semantica.dev/ns#expression> "2.44*lambda_um*N" ;
+    <https://semantica.dev/ns#outputSymbol> "d_Airy" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.1 艾里斑直径" ;
+    <https://semantica.dev/ns#page> "17"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "d_Airy = 2.44 × λ × N" .
+
+<FORMULA:macro_aperture> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "微距有效光圈" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "macro_aperture" ;
+    <https://semantica.dev/ns#entityName> "微距有效光圈" ;
+    <https://semantica.dev/ns#display> "N_eff = N × (1 + m)" ;
+    <https://semantica.dev/ns#expression> "N*(1+m)" ;
+    <https://semantica.dev/ns#outputSymbol> "N_eff" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.2 微距有效光圈" ;
+    <https://semantica.dev/ns#page> "18"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N_eff = N × (1 + m)" .
+
+<FORMULA:crop_focal> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "裁切等效焦距" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "crop_focal" ;
+    <https://semantica.dev/ns#entityName> "裁切等效焦距" ;
+    <https://semantica.dev/ns#display> "f_eq = f × crop" ;
+    <https://semantica.dev/ns#expression> "f*crop" ;
+    <https://semantica.dev/ns#outputSymbol> "f_eq" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第6章 画幅裁切与等效" ;
+    <https://semantica.dev/ns#section> "6.1 裁切画幅下的等效焦距与等效光圈" ;
+    <https://semantica.dev/ns#page> "19"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "f_eq = f × crop" .
+
+<FORMULA:crop_aperture> a <https://semantica.dev/ns#FORMULA> ;
+    semantica:text "裁切等效光圈" ;
+    semantica:confidence "0.98"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#formulaId> "crop_aperture" ;
+    <https://semantica.dev/ns#entityName> "裁切等效光圈" ;
+    <https://semantica.dev/ns#display> "N_eq = N × crop" ;
+    <https://semantica.dev/ns#expression> "N*crop" ;
+    <https://semantica.dev/ns#outputSymbol> "N_eq" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第6章 画幅裁切与等效" ;
+    <https://semantica.dev/ns#section> "6.1 裁切画幅下的等效焦距与等效光圈" ;
+    <https://semantica.dev/ns#page> "19"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N_eq = N × crop" .
+
+<VAR:N:f-number> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "N（光圈值）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "N" ;
+    <https://semantica.dev/ns#label> "光圈值" ;
+    <https://semantica.dev/ns#unit> "f-number" ;
+    <https://semantica.dev/ns#minimum> "0.7"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "128.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "光圈 f-number 的数值；f/8 表示 N=8" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.1 EV100 曝光值" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV100 = log2(N² / t)" .
+
+<VAR:t:s> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "t（快门时间）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "t" ;
+    <https://semantica.dev/ns#label> "快门时间" ;
+    <https://semantica.dev/ns#unit> "s" ;
+    <https://semantica.dev/ns#minimum> "1e-06"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "3600.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "单位必须为秒，毫秒需换算" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.1 EV100 曝光值" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV100 = log2(N² / t)" .
+
+<VAR:EV100:EV> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "EV100（ISO 100 曝光值）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "EV100" ;
+    <https://semantica.dev/ns#label> "ISO 100 曝光值" ;
+    <https://semantica.dev/ns#unit> "EV" ;
+    <https://semantica.dev/ns#minimum> "-10.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "30.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "ISO 100 标定下的曝光值" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.1 EV100 曝光值" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV100 = log2(N² / t)" .
+
+<VAR:ISO:ISO> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "ISO（感光度）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "ISO" ;
+    <https://semantica.dev/ns#label> "感光度" ;
+    <https://semantica.dev/ns#unit> "ISO" ;
+    <https://semantica.dev/ns#minimum> "25.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "204800.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "算术 ISO 数值" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.2 EV_ISO 与感光度扩展" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV_ISO = EV100 + log2(ISO / 100)" .
+
+<VAR:EV_ISO:EV> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "EV_ISO（指定 ISO 曝光值）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "EV_ISO" ;
+    <https://semantica.dev/ns#label> "指定 ISO 曝光值" ;
+    <https://semantica.dev/ns#unit> "EV" ;
+    <https://semantica.dev/ns#minimum> "-10.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "45.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "指定 ISO 下的曝光值" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.2 EV_ISO 与感光度扩展" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV_ISO = EV100 + log2(ISO / 100)" .
+
+<VAR:t1:s> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "t1（原快门时间）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "t1" ;
+    <https://semantica.dev/ns#label> "原快门时间" ;
+    <https://semantica.dev/ns#unit> "s" ;
+    <https://semantica.dev/ns#minimum> "1e-06"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "3600.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "原始曝光组合中的快门时间" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<VAR:N1:f-number> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "N1（原光圈值）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "N1" ;
+    <https://semantica.dev/ns#label> "原光圈值" ;
+    <https://semantica.dev/ns#unit> "f-number" ;
+    <https://semantica.dev/ns#minimum> "0.7"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "128.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "原始曝光组合中的光圈值" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<VAR:ISO1:ISO> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "ISO1（原感光度）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "ISO1" ;
+    <https://semantica.dev/ns#label> "原感光度" ;
+    <https://semantica.dev/ns#unit> "ISO" ;
+    <https://semantica.dev/ns#minimum> "25.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "204800.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "原始曝光组合中的 ISO" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<VAR:N2:f-number> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "N2（新光圈值）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "N2" ;
+    <https://semantica.dev/ns#label> "新光圈值" ;
+    <https://semantica.dev/ns#unit> "f-number" ;
+    <https://semantica.dev/ns#minimum> "0.7"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "128.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "目标曝光组合中的光圈值" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<VAR:ISO2:ISO> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "ISO2（新感光度）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "ISO2" ;
+    <https://semantica.dev/ns#label> "新感光度" ;
+    <https://semantica.dev/ns#unit> "ISO" ;
+    <https://semantica.dev/ns#minimum> "25.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "204800.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "目标曝光组合中的 ISO" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<VAR:t2:s> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "t2（新快门时间）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "t2" ;
+    <https://semantica.dev/ns#label> "新快门时间" ;
+    <https://semantica.dev/ns#unit> "s" ;
+    <https://semantica.dev/ns#minimum> "1e-06"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "3600.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "保持等效曝光所需的新快门时间" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<VAR:GN:m> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "GN（闪光指数）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "GN" ;
+    <https://semantica.dev/ns#label> "闪光指数" ;
+    <https://semantica.dev/ns#unit> "m" ;
+    <https://semantica.dev/ns#minimum> "1.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "100.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "通常按 ISO 100 标定，单位米" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.5 闪光指数与光圈" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N = GN / d" .
+
+<VAR:d:m> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "d（闪光距离）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "d" ;
+    <https://semantica.dev/ns#label> "闪光距离" ;
+    <https://semantica.dev/ns#unit> "m" ;
+    <https://semantica.dev/ns#minimum> "0.1"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "50.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "闪光灯到被摄体的直线距离" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.5 闪光指数与光圈" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N = GN / d" .
+
+<VAR:GN1:m> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "GN1（原始闪光指数）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "GN1" ;
+    <https://semantica.dev/ns#label> "原始闪光指数" ;
+    <https://semantica.dev/ns#unit> "m" ;
+    <https://semantica.dev/ns#minimum> "1.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "100.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "ISO1 下标定的闪光指数" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.6 闪光指数的 ISO 换算" ;
+    <https://semantica.dev/ns#page> "8"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "GN2 = GN1 × sqrt(ISO2 / ISO1)" .
+
+<VAR:GN2:m> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "GN2（目标闪光指数）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "GN2" ;
+    <https://semantica.dev/ns#label> "目标闪光指数" ;
+    <https://semantica.dev/ns#unit> "m" ;
+    <https://semantica.dev/ns#minimum> "1.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "300.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "目标 ISO 下的闪光指数" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.6 闪光指数的 ISO 换算" ;
+    <https://semantica.dev/ns#page> "8"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "GN2 = GN1 × sqrt(ISO2 / ISO1)" .
+
+<VAR:f:mm> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "f（焦距）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "f" ;
+    <https://semantica.dev/ns#label> "焦距" ;
+    <https://semantica.dev/ns#unit> "mm" ;
+    <https://semantica.dev/ns#minimum> "5.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "2000.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "与 c、H 统一使用毫米" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.1 超焦距" ;
+    <https://semantica.dev/ns#page> "9"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "H = f² / (N × c) + f" .
+
+<VAR:c:mm> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "c（容许弥散圆）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "c" ;
+    <https://semantica.dev/ns#label> "容许弥散圆" ;
+    <https://semantica.dev/ns#unit> "mm" ;
+    <https://semantica.dev/ns#minimum> "0.005"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "0.1"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "必须由使用者给定，不提供默认值" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.1 超焦距" ;
+    <https://semantica.dev/ns#page> "9"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "H = f² / (N × c) + f" .
+
+<VAR:H:mm> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "H（超焦距）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "H" ;
+    <https://semantica.dev/ns#label> "超焦距" ;
+    <https://semantica.dev/ns#unit> "mm" ;
+    <https://semantica.dev/ns#minimum> "0.1"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "1000000000.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "对焦在无穷远时景深远界所在的焦点距离" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.1 超焦距" ;
+    <https://semantica.dev/ns#page> "9"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "H = f² / (N × c) + f" .
+
+<VAR:s:mm> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "s（对焦距离）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "s" ;
+    <https://semantica.dev/ns#label> "对焦距离" ;
+    <https://semantica.dev/ns#unit> "mm" ;
+    <https://semantica.dev/ns#minimum> "5.1"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "100000.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "从镜头主平面起算" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.2 景深近界" ;
+    <https://semantica.dev/ns#page> "10"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "Dn = s × (H − f) / (H + s − 2f)" .
+
+<VAR:Dn:mm> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "Dn（景深近界）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "Dn" ;
+    <https://semantica.dev/ns#label> "景深近界" ;
+    <https://semantica.dev/ns#unit> "mm" ;
+    <https://semantica.dev/ns#minimum> "0.1"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "1000000000.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "通常小于对焦距离" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.2 景深近界" ;
+    <https://semantica.dev/ns#page> "10"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "Dn = s × (H − f) / (H + s − 2f)" .
+
+<VAR:Df:mm> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "Df（景深远界）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "Df" ;
+    <https://semantica.dev/ns#label> "景深远界" ;
+    <https://semantica.dev/ns#unit> "mm" ;
+    <https://semantica.dev/ns#minimum> "0.1"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "1000000000.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "s<H 时为有限值" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.3 景深远界" ;
+    <https://semantica.dev/ns#page> "11"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "Df = s × (H − f) / (H − s)" .
+
+<VAR:DOF:mm> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "DOF（景深总深）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "DOF" ;
+    <https://semantica.dev/ns#label> "景深总深" ;
+    <https://semantica.dev/ns#unit> "mm" ;
+    <https://semantica.dev/ns#minimum> "0.1"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "1000000000.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "远界减近界" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.4 景深总深" ;
+    <https://semantica.dev/ns#page> "12"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))" .
+
+<VAR:m:dimensionless> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "m（放大倍率）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "m" ;
+    <https://semantica.dev/ns#label> "放大倍率" ;
+    <https://semantica.dev/ns#unit> "dimensionless" ;
+    <https://semantica.dev/ns#minimum> "0.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "20.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "1:1 对应 m=1" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.5 横向放大倍率" ;
+    <https://semantica.dev/ns#page> "13"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "m = f / (s − f)" .
+
+<VAR:W:mm> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "W（传感器宽度）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "W" ;
+    <https://semantica.dev/ns#label> "传感器宽度" ;
+    <https://semantica.dev/ns#unit> "mm" ;
+    <https://semantica.dev/ns#minimum> "1.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "100.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "水平方向有效宽度" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.6 水平视场角" ;
+    <https://semantica.dev/ns#page> "14"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "FOV = 2 × atan(W / (2f))" .
+
+<VAR:FOV:rad> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "FOV（水平视场角）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "FOV" ;
+    <https://semantica.dev/ns#label> "水平视场角" ;
+    <https://semantica.dev/ns#unit> "rad" ;
+    <https://semantica.dev/ns#minimum> "0.01"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "3.13"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "弧度；乘 180/π 可转为度" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.6 水平视场角" ;
+    <https://semantica.dev/ns#page> "14"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "FOV = 2 × atan(W / (2f))" .
+
+<VAR:factor:dimensionless> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "factor（透光衰减倍率）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "factor" ;
+    <https://semantica.dev/ns#label> "透光衰减倍率" ;
+    <https://semantica.dev/ns#unit> "dimensionless" ;
+    <https://semantica.dev/ns#minimum> "2.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "1000000.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "2 表示 1 档，8 表示 3 档" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.1 ND 滤镜档位" ;
+    <https://semantica.dev/ns#page> "15"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "stops = log2(factor)" .
+
+<VAR:stops:EV> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "stops（曝光档位）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "stops" ;
+    <https://semantica.dev/ns#label> "曝光档位" ;
+    <https://semantica.dev/ns#unit> "EV" ;
+    <https://semantica.dev/ns#minimum> "1.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "20.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "可理解为需要补偿的曝光档数" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.1 ND 滤镜档位" ;
+    <https://semantica.dev/ns#page> "15"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "stops = log2(factor)" .
+
+<VAR:t_base:s> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "t_base（原快门时间）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "t_base" ;
+    <https://semantica.dev/ns#label> "原快门时间" ;
+    <https://semantica.dev/ns#unit> "s" ;
+    <https://semantica.dev/ns#minimum> "1e-06"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "3600.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "补偿前快门" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.2 曝光补偿后的快门" ;
+    <https://semantica.dev/ns#page> "16"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t_new = t_base × 2^(+EC)" .
+
+<VAR:EC:EV> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "EC（曝光补偿）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "EC" ;
+    <https://semantica.dev/ns#label> "曝光补偿" ;
+    <https://semantica.dev/ns#unit> "EV" ;
+    <https://semantica.dev/ns#minimum> "-5.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "5.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "正数表示增加曝光" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.2 曝光补偿后的快门" ;
+    <https://semantica.dev/ns#page> "16"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t_new = t_base × 2^(+EC)" .
+
+<VAR:t_new:s> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "t_new（新快门时间）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "t_new" ;
+    <https://semantica.dev/ns#label> "新快门时间" ;
+    <https://semantica.dev/ns#unit> "s" ;
+    <https://semantica.dev/ns#minimum> "1e-06"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "3600.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "保持光圈与 ISO 不变" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.2 曝光补偿后的快门" ;
+    <https://semantica.dev/ns#page> "16"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t_new = t_base × 2^(+EC)" .
+
+<VAR:lambda_um:um> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "lambda_um（波长）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "lambda_um" ;
+    <https://semantica.dev/ns#label> "波长" ;
+    <https://semantica.dev/ns#unit> "um" ;
+    <https://semantica.dev/ns#minimum> "0.2"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "2.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "单位微米；550 nm 应换算为 0.55 μm" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.1 艾里斑直径" ;
+    <https://semantica.dev/ns#page> "17"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "d_Airy = 2.44 × λ × N" .
+
+<VAR:d_Airy:um> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "d_Airy（艾里斑直径）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "d_Airy" ;
+    <https://semantica.dev/ns#label> "艾里斑直径" ;
+    <https://semantica.dev/ns#unit> "um" ;
+    <https://semantica.dev/ns#minimum> "0.1"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "1000.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "第一暗环直径" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.1 艾里斑直径" ;
+    <https://semantica.dev/ns#page> "17"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "d_Airy = 2.44 × λ × N" .
+
+<VAR:N_eff:f-number> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "N_eff（有效光圈）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "N_eff" ;
+    <https://semantica.dev/ns#label> "有效光圈" ;
+    <https://semantica.dev/ns#unit> "f-number" ;
+    <https://semantica.dev/ns#minimum> "0.7"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "512.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "用于曝光与衍射估算" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.2 微距有效光圈" ;
+    <https://semantica.dev/ns#page> "18"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N_eff = N × (1 + m)" .
+
+<VAR:crop:dimensionless> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "crop（裁切系数）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "crop" ;
+    <https://semantica.dev/ns#label> "裁切系数" ;
+    <https://semantica.dev/ns#unit> "dimensionless" ;
+    <https://semantica.dev/ns#minimum> "1.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "2.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "相对 35 mm 全画幅的对角线比例" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第6章 画幅裁切与等效" ;
+    <https://semantica.dev/ns#section> "6.1 裁切画幅下的等效焦距与等效光圈" ;
+    <https://semantica.dev/ns#page> "19"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "f_eq = f × crop" .
+
+<VAR:f_eq:mm> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "f_eq（等效焦距）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "f_eq" ;
+    <https://semantica.dev/ns#label> "等效焦距" ;
+    <https://semantica.dev/ns#unit> "mm" ;
+    <https://semantica.dev/ns#minimum> "5.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "4000.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "相同对角线视场角" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第6章 画幅裁切与等效" ;
+    <https://semantica.dev/ns#section> "6.1 裁切画幅下的等效焦距与等效光圈" ;
+    <https://semantica.dev/ns#page> "19"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "f_eq = f × crop" .
+
+<VAR:N_eq:f-number> a <https://semantica.dev/ns#VARIABLE> ;
+    semantica:text "N_eq（等效光圈）" ;
+    semantica:confidence "0.97"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#symbol> "N_eq" ;
+    <https://semantica.dev/ns#label> "等效光圈" ;
+    <https://semantica.dev/ns#unit> "f-number" ;
+    <https://semantica.dev/ns#minimum> "0.7"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#maximum> "256.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+    <https://semantica.dev/ns#description> "仅表示等效景深，不表示实际光圈改变" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第6章 画幅裁切与等效" ;
+    <https://semantica.dev/ns#section> "6.1 裁切画幅下的等效焦距与等效光圈" ;
+    <https://semantica.dev/ns#page> "19"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N_eq = N × crop" .
+
+<COND:std_iso100> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "以 ISO 100 为标定基准" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "std_iso100" ;
+    <https://semantica.dev/ns#conditionText> "以 ISO 100 为标定基准" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.1 EV100 曝光值" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV100 = log2(N² / t)" .
+
+<COND:reflective_metering> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "反射式测光或场景亮度已知" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "reflective_metering" ;
+    <https://semantica.dev/ns#conditionText> "反射式测光或场景亮度已知" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.1 EV100 曝光值" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV100 = log2(N² / t)" .
+
+<COND:no_nd> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "未使用 ND 等减光滤镜" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "no_nd" ;
+    <https://semantica.dev/ns#conditionText> "未使用 ND 等减光滤镜" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.1 EV100 曝光值" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV100 = log2(N² / t)" .
+
+<COND:no_comp> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "未使用曝光补偿" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "no_comp" ;
+    <https://semantica.dev/ns#conditionText> "未使用曝光补偿" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.1 EV100 曝光值" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV100 = log2(N² / t)" .
+
+<COND:iso_arithmetic> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "ISO 使用算术标度而不是对数标度" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "iso_arithmetic" ;
+    <https://semantica.dev/ns#conditionText> "ISO 使用算术标度而不是对数标度" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.2 EV_ISO 与感光度扩展" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV_ISO = EV100 + log2(ISO / 100)" .
+
+<COND:iso_base100> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "以 ISO 100 为基准" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "iso_base100" ;
+    <https://semantica.dev/ns#conditionText> "以 ISO 100 为基准" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.2 EV_ISO 与感光度扩展" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "EV_ISO = EV100 + log2(ISO / 100)" .
+
+<COND:same_light> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "同一场景亮度" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "same_light" ;
+    <https://semantica.dev/ns#conditionText> "同一场景亮度" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<COND:same_lens> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "相同镜头与透光率" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "same_lens" ;
+    <https://semantica.dev/ns#conditionText> "相同镜头与透光率" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<COND:no_reciprocity> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "忽略倒易律失效" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "no_reciprocity" ;
+    <https://semantica.dev/ns#conditionText> "忽略倒易律失效" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<COND:no_filter> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "无滤镜且闪光比例不变" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "no_filter" ;
+    <https://semantica.dev/ns#conditionText> "无滤镜且闪光比例不变" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<COND:sunny_frontlit> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "中纬度晴天且主体正面受光" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "sunny_frontlit" ;
+    <https://semantica.dev/ns#conditionText> "中纬度晴天且主体正面受光" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.4 阳光十六法则" ;
+    <https://semantica.dev/ns#page> "6"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t = 1 / ISO" .
+
+<COND:sunny_f16> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "光圈设定为 f/16" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "sunny_f16" ;
+    <https://semantica.dev/ns#conditionText> "光圈设定为 f/16" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.4 阳光十六法则" ;
+    <https://semantica.dev/ns#page> "6"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t = 1 / ISO" .
+
+<COND:no_special_reflection> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "无雪地、沙滩等异常高反射环境" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "no_special_reflection" ;
+    <https://semantica.dev/ns#conditionText> "无雪地、沙滩等异常高反射环境" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.4 阳光十六法则" ;
+    <https://semantica.dev/ns#page> "6"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t = 1 / ISO" .
+
+<COND:sunny_time_window> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "日出后约两小时至日落前约两小时" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "sunny_time_window" ;
+    <https://semantica.dev/ns#conditionText> "日出后约两小时至日落前约两小时" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.4 阳光十六法则" ;
+    <https://semantica.dev/ns#page> "6"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t = 1 / ISO" .
+
+<COND:direct_flash> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "闪光灯直打且无跳闪" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "direct_flash" ;
+    <https://semantica.dev/ns#conditionText> "闪光灯直打且无跳闪" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.5 闪光指数与光圈" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N = GN / d" .
+
+<COND:flash_full_power> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "闪光灯全功率输出" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "flash_full_power" ;
+    <https://semantica.dev/ns#conditionText> "闪光灯全功率输出" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.5 闪光指数与光圈" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N = GN / d" .
+
+<COND:fixed_zoom> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "变焦与覆盖角同 GN 标定一致" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "fixed_zoom" ;
+    <https://semantica.dev/ns#conditionText> "变焦与覆盖角同 GN 标定一致" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.5 闪光指数与光圈" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N = GN / d" .
+
+<COND:no_modifier> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "无柔光罩、滤色片等附件" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "no_modifier" ;
+    <https://semantica.dev/ns#conditionText> "无柔光罩、滤色片等附件" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.5 闪光指数与光圈" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N = GN / d" .
+
+<COND:flash_iso_ref> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "GN 与拍摄 ISO 匹配" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "flash_iso_ref" ;
+    <https://semantica.dev/ns#conditionText> "GN 与拍摄 ISO 匹配" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.5 闪光指数与光圈" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N = GN / d" .
+
+<COND:ambient_ignored> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "环境光可忽略" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "ambient_ignored" ;
+    <https://semantica.dev/ns#conditionText> "环境光可忽略" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.5 闪光指数与光圈" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N = GN / d" .
+
+<COND:same_flash> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "同一闪光灯与同一输出功率" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "same_flash" ;
+    <https://semantica.dev/ns#conditionText> "同一闪光灯与同一输出功率" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.6 闪光指数的 ISO 换算" ;
+    <https://semantica.dev/ns#page> "8"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "GN2 = GN1 × sqrt(ISO2 / ISO1)" .
+
+<COND:flash_iso_range> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "两个 ISO 均在闪光灯支持范围内" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "flash_iso_range" ;
+    <https://semantica.dev/ns#conditionText> "两个 ISO 均在闪光灯支持范围内" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.6 闪光指数的 ISO 换算" ;
+    <https://semantica.dev/ns#page> "8"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "GN2 = GN1 × sqrt(ISO2 / ISO1)" .
+
+<COND:thin_lens> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "近轴薄透镜近似" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "thin_lens" ;
+    <https://semantica.dev/ns#conditionText> "近轴薄透镜近似" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.1 超焦距" ;
+    <https://semantica.dev/ns#page> "9"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "H = f² / (N × c) + f" .
+
+<COND:coc_given> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "CoC 由使用者显式给定" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "coc_given" ;
+    <https://semantica.dev/ns#conditionText> "CoC 由使用者显式给定" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.1 超焦距" ;
+    <https://semantica.dev/ns#page> "9"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "H = f² / (N × c) + f" .
+
+<COND:no_diffraction> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "忽略衍射与镜头不对称" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "no_diffraction" ;
+    <https://semantica.dev/ns#conditionText> "忽略衍射与镜头不对称" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.1 超焦距" ;
+    <https://semantica.dev/ns#page> "9"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "H = f² / (N × c) + f" .
+
+<COND:s_less_H> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "对焦距离 s 小于超焦距 H" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "s_less_H" ;
+    <https://semantica.dev/ns#conditionText> "对焦距离 s 小于超焦距 H" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.2 景深近界" ;
+    <https://semantica.dev/ns#page> "10"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "Dn = s × (H − f) / (H + s − 2f)" .
+
+<COND:s_greater_f> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "对焦距离 s 大于焦距 f" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "s_greater_f" ;
+    <https://semantica.dev/ns#conditionText> "对焦距离 s 大于焦距 f" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.2 景深近界" ;
+    <https://semantica.dev/ns#page> "10"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "Dn = s × (H − f) / (H + s − 2f)" .
+
+<COND:finite_far> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "远界为有限值；s=H 时远界趋于无穷" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "finite_far" ;
+    <https://semantica.dev/ns#conditionText> "远界为有限值；s=H 时远界趋于无穷" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.3 景深远界" ;
+    <https://semantica.dev/ns#page> "11"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "Df = s × (H − f) / (H − s)" .
+
+<COND:no_breathing> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "忽略镜头呼吸与主平面间距" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "no_breathing" ;
+    <https://semantica.dev/ns#conditionText> "忽略镜头呼吸与主平面间距" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.5 横向放大倍率" ;
+    <https://semantica.dev/ns#page> "13"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "m = f / (s − f)" .
+
+<COND:rectilinear> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "直线投影镜头，非鱼眼" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "rectilinear" ;
+    <https://semantica.dev/ns#conditionText> "直线投影镜头，非鱼眼" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.6 水平视场角" ;
+    <https://semantica.dev/ns#page> "14"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "FOV = 2 × atan(W / (2f))" .
+
+<COND:same_units> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "W 与 f 使用相同长度单位" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "same_units" ;
+    <https://semantica.dev/ns#conditionText> "W 与 f 使用相同长度单位" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.6 水平视场角" ;
+    <https://semantica.dev/ns#page> "14"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "FOV = 2 × atan(W / (2f))" .
+
+<COND:no_distortion> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "忽略畸变" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "no_distortion" ;
+    <https://semantica.dev/ns#conditionText> "忽略畸变" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.6 水平视场角" ;
+    <https://semantica.dev/ns#page> "14"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "FOV = 2 × atan(W / (2f))" .
+
+<COND:nd_uniform> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "ND 滤镜均匀且垂直入射" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "nd_uniform" ;
+    <https://semantica.dev/ns#conditionText> "ND 滤镜均匀且垂直入射" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.1 ND 滤镜档位" ;
+    <https://semantica.dev/ns#page> "15"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "stops = log2(factor)" .
+
+<COND:factor_ge_2> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "倍率 factor 不小于 2" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "factor_ge_2" ;
+    <https://semantica.dev/ns#conditionText> "倍率 factor 不小于 2" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.1 ND 滤镜档位" ;
+    <https://semantica.dev/ns#page> "15"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "stops = log2(factor)" .
+
+<COND:factor_is_ratio> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "factor 是透光率倒数，不是密度值" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "factor_is_ratio" ;
+    <https://semantica.dev/ns#conditionText> "factor 是透光率倒数，不是密度值" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.1 ND 滤镜档位" ;
+    <https://semantica.dev/ns#page> "15"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "stops = log2(factor)" .
+
+<COND:aperture_iso_fixed> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "光圈与 ISO 保持不变" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "aperture_iso_fixed" ;
+    <https://semantica.dev/ns#conditionText> "光圈与 ISO 保持不变" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.2 曝光补偿后的快门" ;
+    <https://semantica.dev/ns#page> "16"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t_new = t_base × 2^(+EC)" .
+
+<COND:no_flash_mix> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "没有闪光比例变化" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "no_flash_mix" ;
+    <https://semantica.dev/ns#conditionText> "没有闪光比例变化" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.2 曝光补偿后的快门" ;
+    <https://semantica.dev/ns#page> "16"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "t_new = t_base × 2^(+EC)" .
+
+<COND:circular_aperture> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "圆形光孔" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "circular_aperture" ;
+    <https://semantica.dev/ns#conditionText> "圆形光孔" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.1 艾里斑直径" ;
+    <https://semantica.dev/ns#page> "17"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "d_Airy = 2.44 × λ × N" .
+
+<COND:aberration_free> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "无显著像差" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "aberration_free" ;
+    <https://semantica.dev/ns#conditionText> "无显著像差" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.1 艾里斑直径" ;
+    <https://semantica.dev/ns#page> "17"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "d_Airy = 2.44 × λ × N" .
+
+<COND:far_field> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "远场衍射近似" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "far_field" ;
+    <https://semantica.dev/ns#conditionText> "远场衍射近似" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.1 艾里斑直径" ;
+    <https://semantica.dev/ns#page> "17"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "d_Airy = 2.44 × λ × N" .
+
+<COND:lambda_unit> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "波长使用 μm，结果同为 μm" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "lambda_unit" ;
+    <https://semantica.dev/ns#conditionText> "波长使用 μm，结果同为 μm" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.1 艾里斑直径" ;
+    <https://semantica.dev/ns#page> "17"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "d_Airy = 2.44 × λ × N" .
+
+<COND:m_nonnegative> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "放大倍率 m 不小于 0" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "m_nonnegative" ;
+    <https://semantica.dev/ns#conditionText> "放大倍率 m 不小于 0" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.2 微距有效光圈" ;
+    <https://semantica.dev/ns#page> "18"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N_eff = N × (1 + m)" .
+
+<COND:ignore_pupil> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "忽略瞳孔放大率差异与镜头不对称" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "ignore_pupil" ;
+    <https://semantica.dev/ns#conditionText> "忽略瞳孔放大率差异与镜头不对称" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.2 微距有效光圈" ;
+    <https://semantica.dev/ns#page> "18"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N_eff = N × (1 + m)" .
+
+<COND:crop_diagonal> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "裁切系数按传感器对角线计算" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "crop_diagonal" ;
+    <https://semantica.dev/ns#conditionText> "裁切系数按传感器对角线计算" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第6章 画幅裁切与等效" ;
+    <https://semantica.dev/ns#section> "6.1 裁切画幅下的等效焦距与等效光圈" ;
+    <https://semantica.dev/ns#page> "19"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "f_eq = f × crop" .
+
+<COND:same_diagonal_fov> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "保持相同对角线视场角" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "same_diagonal_fov" ;
+    <https://semantica.dev/ns#conditionText> "保持相同对角线视场角" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第6章 画幅裁切与等效" ;
+    <https://semantica.dev/ns#section> "6.1 裁切画幅下的等效焦距与等效光圈" ;
+    <https://semantica.dev/ns#page> "19"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "f_eq = f × crop" .
+
+<COND:same_framing_coc> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "相同取景范围、输出尺寸与 CoC 判据" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "same_framing_coc" ;
+    <https://semantica.dev/ns#conditionText> "相同取景范围、输出尺寸与 CoC 判据" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第6章 画幅裁切与等效" ;
+    <https://semantica.dev/ns#section> "6.1 裁切画幅下的等效焦距与等效光圈" ;
+    <https://semantica.dev/ns#page> "19"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N_eq = N × crop" .
+
+<COND:equivalent_not_actual> a <https://semantica.dev/ns#CONDITION> ;
+    semantica:text "等效光圈不表示物理光圈或单位面积曝光改变" ;
+    semantica:confidence "0.95"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#conditionId> "equivalent_not_actual" ;
+    <https://semantica.dev/ns#conditionText> "等效光圈不表示物理光圈或单位面积曝光改变" ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#chapter> "第6章 画幅裁切与等效" ;
+    <https://semantica.dev/ns#section> "6.1 裁切画幅下的等效焦距与等效光圈" ;
+    <https://semantica.dev/ns#page> "19"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#quote> "N_eq = N × crop" .
+
+<SOURCE:P03> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第3页 · 2.1 EV100 曝光值" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.1 EV100 曝光值" ;
+    <https://semantica.dev/ns#quote> "EV100 = log2(N² / t)" .
+
+<SOURCE:P04> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第4页 · 2.2 EV_ISO 与感光度扩展" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "4"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.2 EV_ISO 与感光度扩展" ;
+    <https://semantica.dev/ns#quote> "EV_ISO = EV100 + log2(ISO / 100)" .
+
+<SOURCE:P05> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第5页 · 2.3 等效曝光时间" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "5"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.3 等效曝光时间" ;
+    <https://semantica.dev/ns#quote> "t2 = t1 × (N2 / N1)² × (ISO1 / ISO2)" .
+
+<SOURCE:P06> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第6页 · 2.4 阳光十六法则" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "6"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第2章 曝光基础" ;
+    <https://semantica.dev/ns#section> "2.4 阳光十六法则" ;
+    <https://semantica.dev/ns#quote> "t = 1 / ISO" .
+
+<SOURCE:P07> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第7页 · 2.5 闪光指数与光圈" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "7"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.5 闪光指数与光圈" ;
+    <https://semantica.dev/ns#quote> "N = GN / d" .
+
+<SOURCE:P08> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第8页 · 2.6 闪光指数的 ISO 换算" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "8"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第2章 闪光曝光" ;
+    <https://semantica.dev/ns#section> "2.6 闪光指数的 ISO 换算" ;
+    <https://semantica.dev/ns#quote> "GN2 = GN1 × sqrt(ISO2 / ISO1)" .
+
+<SOURCE:P09> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第9页 · 3.1 超焦距" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "9"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.1 超焦距" ;
+    <https://semantica.dev/ns#quote> "H = f² / (N × c) + f" .
+
+<SOURCE:P10> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第10页 · 3.2 景深近界" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "10"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.2 景深近界" ;
+    <https://semantica.dev/ns#quote> "Dn = s × (H − f) / (H + s − 2f)" .
+
+<SOURCE:P11> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第11页 · 3.3 景深远界" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "11"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.3 景深远界" ;
+    <https://semantica.dev/ns#quote> "Df = s × (H − f) / (H − s)" .
+
+<SOURCE:P12> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第12页 · 3.4 景深总深" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "12"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第3章 超焦距与景深" ;
+    <https://semantica.dev/ns#section> "3.4 景深总深" ;
+    <https://semantica.dev/ns#quote> "DOF = Df − Dn = 2 × s × (H − f) × (s − f) / ((H − s) × (H + s − 2f))" .
+
+<SOURCE:P13> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第13页 · 3.5 横向放大倍率" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "13"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.5 横向放大倍率" ;
+    <https://semantica.dev/ns#quote> "m = f / (s − f)" .
+
+<SOURCE:P14> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第14页 · 3.6 水平视场角" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "14"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第3章 几何光学补充" ;
+    <https://semantica.dev/ns#section> "3.6 水平视场角" ;
+    <https://semantica.dev/ns#quote> "FOV = 2 × atan(W / (2f))" .
+
+<SOURCE:P15> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第15页 · 4.1 ND 滤镜档位" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "15"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.1 ND 滤镜档位" ;
+    <https://semantica.dev/ns#quote> "stops = log2(factor)" .
+
+<SOURCE:P16> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第16页 · 4.2 曝光补偿后的快门" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "16"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第4章 滤镜与曝光补偿" ;
+    <https://semantica.dev/ns#section> "4.2 曝光补偿后的快门" ;
+    <https://semantica.dev/ns#quote> "t_new = t_base × 2^(+EC)" .
+
+<SOURCE:P17> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第17页 · 5.1 艾里斑直径" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "17"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.1 艾里斑直径" ;
+    <https://semantica.dev/ns#quote> "d_Airy = 2.44 × λ × N" .
+
+<SOURCE:P18> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第18页 · 5.2 微距有效光圈" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "18"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第5章 衍射与微距" ;
+    <https://semantica.dev/ns#section> "5.2 微距有效光圈" ;
+    <https://semantica.dev/ns#quote> "N_eff = N × (1 + m)" .
+
+<SOURCE:P19> a <https://semantica.dev/ns#SOURCE> ;
+    semantica:text "手册第19页 · 6.1 裁切画幅下的等效焦距与等效光圈" ;
+    semantica:confidence "0.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    <https://semantica.dev/ns#sourceDocument> "data/raw/library/摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#documentTitle> "摄影曝光与景深计算手册.md" ;
+    <https://semantica.dev/ns#page> "19"^^<http://www.w3.org/2001/XMLSchema#integer> ;
+    <https://semantica.dev/ns#chapter> "第6章 画幅裁切与等效" ;
+    <https://semantica.dev/ns#section> "6.1 裁切画幅下的等效焦距与等效光圈" ;
+    <https://semantica.dev/ns#quote> "f_eq = f × crop" .
+
+<FORMULA:ev100> <https://semantica.dev/ns#CITES> <SOURCE:P03> .
+<FORMULA:ev100> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N:f-number> .
+<VAR:N:f-number> <https://semantica.dev/ns#IN_UNIT> <UNIT:f-number> .
+<FORMULA:ev100> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:t:s> .
+<VAR:t:s> <https://semantica.dev/ns#IN_UNIT> <UNIT:s> .
+<FORMULA:ev100> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:EV100:EV> .
+<VAR:EV100:EV> <https://semantica.dev/ns#IN_UNIT> <UNIT:EV> .
+<FORMULA:ev100> <https://semantica.dev/ns#IN_UNIT> <UNIT:EV> .
+<FORMULA:ev100> <https://semantica.dev/ns#APPLIES_WHEN> <COND:std_iso100> .
+<FORMULA:ev100> <https://semantica.dev/ns#APPLIES_WHEN> <COND:reflective_metering> .
+<FORMULA:ev100> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_nd> .
+<FORMULA:ev100> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_comp> .
+<FORMULA:ev_iso> <https://semantica.dev/ns#CITES> <SOURCE:P04> .
+<FORMULA:ev_iso> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:EV100:EV> .
+<FORMULA:ev_iso> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:ISO:ISO> .
+<VAR:ISO:ISO> <https://semantica.dev/ns#IN_UNIT> <UNIT:ISO> .
+<FORMULA:ev_iso> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:EV_ISO:EV> .
+<VAR:EV_ISO:EV> <https://semantica.dev/ns#IN_UNIT> <UNIT:EV> .
+<FORMULA:ev_iso> <https://semantica.dev/ns#IN_UNIT> <UNIT:EV> .
+<FORMULA:ev_iso> <https://semantica.dev/ns#APPLIES_WHEN> <COND:iso_arithmetic> .
+<FORMULA:ev_iso> <https://semantica.dev/ns#APPLIES_WHEN> <COND:iso_base100> .
+<FORMULA:ev_iso> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_comp> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#CITES> <SOURCE:P05> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:t1:s> .
+<VAR:t1:s> <https://semantica.dev/ns#IN_UNIT> <UNIT:s> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N1:f-number> .
+<VAR:N1:f-number> <https://semantica.dev/ns#IN_UNIT> <UNIT:f-number> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:ISO1:ISO> .
+<VAR:ISO1:ISO> <https://semantica.dev/ns#IN_UNIT> <UNIT:ISO> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N2:f-number> .
+<VAR:N2:f-number> <https://semantica.dev/ns#IN_UNIT> <UNIT:f-number> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:ISO2:ISO> .
+<VAR:ISO2:ISO> <https://semantica.dev/ns#IN_UNIT> <UNIT:ISO> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:t2:s> .
+<VAR:t2:s> <https://semantica.dev/ns#IN_UNIT> <UNIT:s> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#IN_UNIT> <UNIT:s> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#APPLIES_WHEN> <COND:same_light> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#APPLIES_WHEN> <COND:same_lens> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_reciprocity> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_filter> .
+<FORMULA:sunny16> <https://semantica.dev/ns#CITES> <SOURCE:P06> .
+<FORMULA:sunny16> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:ISO:ISO> .
+<FORMULA:sunny16> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:t:s> .
+<FORMULA:sunny16> <https://semantica.dev/ns#IN_UNIT> <UNIT:s> .
+<FORMULA:sunny16> <https://semantica.dev/ns#APPLIES_WHEN> <COND:sunny_frontlit> .
+<FORMULA:sunny16> <https://semantica.dev/ns#APPLIES_WHEN> <COND:sunny_f16> .
+<FORMULA:sunny16> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_special_reflection> .
+<FORMULA:sunny16> <https://semantica.dev/ns#APPLIES_WHEN> <COND:sunny_time_window> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#CITES> <SOURCE:P07> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:GN:m> .
+<VAR:GN:m> <https://semantica.dev/ns#IN_UNIT> <UNIT:m> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:d:m> .
+<VAR:d:m> <https://semantica.dev/ns#IN_UNIT> <UNIT:m> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N:f-number> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#IN_UNIT> <UNIT:f-number> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#APPLIES_WHEN> <COND:direct_flash> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#APPLIES_WHEN> <COND:flash_full_power> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#APPLIES_WHEN> <COND:fixed_zoom> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_modifier> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#APPLIES_WHEN> <COND:flash_iso_ref> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#APPLIES_WHEN> <COND:ambient_ignored> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#CITES> <SOURCE:P08> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:GN1:m> .
+<VAR:GN1:m> <https://semantica.dev/ns#IN_UNIT> <UNIT:m> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:ISO1:ISO> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:ISO2:ISO> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:GN2:m> .
+<VAR:GN2:m> <https://semantica.dev/ns#IN_UNIT> <UNIT:m> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#IN_UNIT> <UNIT:m> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#APPLIES_WHEN> <COND:same_flash> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#APPLIES_WHEN> <COND:fixed_zoom> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#APPLIES_WHEN> <COND:direct_flash> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#APPLIES_WHEN> <COND:flash_iso_range> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#CITES> <SOURCE:P09> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:f:mm> .
+<VAR:f:mm> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N:f-number> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:c:mm> .
+<VAR:c:mm> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:H:mm> .
+<VAR:H:mm> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#APPLIES_WHEN> <COND:thin_lens> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#APPLIES_WHEN> <COND:focus_infinity> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#APPLIES_WHEN> <COND:coc_given> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_diffraction> .
+<FORMULA:dof_near> <https://semantica.dev/ns#CITES> <SOURCE:P10> .
+<FORMULA:dof_near> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:f:mm> .
+<FORMULA:dof_near> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:s:mm> .
+<VAR:s:mm> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:dof_near> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:H:mm> .
+<FORMULA:dof_near> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N:f-number> .
+<FORMULA:dof_near> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:c:mm> .
+<FORMULA:dof_near> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:Dn:mm> .
+<VAR:Dn:mm> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:dof_near> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:dof_near> <https://semantica.dev/ns#APPLIES_WHEN> <COND:thin_lens> .
+<FORMULA:dof_near> <https://semantica.dev/ns#APPLIES_WHEN> <COND:s_less_H> .
+<FORMULA:dof_near> <https://semantica.dev/ns#APPLIES_WHEN> <COND:s_greater_f> .
+<FORMULA:dof_near> <https://semantica.dev/ns#APPLIES_WHEN> <COND:coc_given> .
+<FORMULA:dof_far> <https://semantica.dev/ns#CITES> <SOURCE:P11> .
+<FORMULA:dof_far> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:f:mm> .
+<FORMULA:dof_far> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:s:mm> .
+<FORMULA:dof_far> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:H:mm> .
+<FORMULA:dof_far> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N:f-number> .
+<FORMULA:dof_far> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:c:mm> .
+<FORMULA:dof_far> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:Df:mm> .
+<VAR:Df:mm> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:dof_far> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:dof_far> <https://semantica.dev/ns#APPLIES_WHEN> <COND:thin_lens> .
+<FORMULA:dof_far> <https://semantica.dev/ns#APPLIES_WHEN> <COND:s_less_H> .
+<FORMULA:dof_far> <https://semantica.dev/ns#APPLIES_WHEN> <COND:finite_far> .
+<FORMULA:dof_total> <https://semantica.dev/ns#CITES> <SOURCE:P12> .
+<FORMULA:dof_total> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:f:mm> .
+<FORMULA:dof_total> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:s:mm> .
+<FORMULA:dof_total> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:H:mm> .
+<FORMULA:dof_total> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N:f-number> .
+<FORMULA:dof_total> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:c:mm> .
+<FORMULA:dof_total> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:DOF:mm> .
+<VAR:DOF:mm> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:dof_total> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:dof_total> <https://semantica.dev/ns#APPLIES_WHEN> <COND:thin_lens> .
+<FORMULA:dof_total> <https://semantica.dev/ns#APPLIES_WHEN> <COND:s_less_H> .
+<FORMULA:dof_total> <https://semantica.dev/ns#APPLIES_WHEN> <COND:finite_far> .
+<FORMULA:dof_total> <https://semantica.dev/ns#APPLIES_WHEN> <COND:coc_given> .
+<FORMULA:magnification> <https://semantica.dev/ns#CITES> <SOURCE:P13> .
+<FORMULA:magnification> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:f:mm> .
+<FORMULA:magnification> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:s:mm> .
+<FORMULA:magnification> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:m:dimensionless> .
+<VAR:m:dimensionless> <https://semantica.dev/ns#IN_UNIT> <UNIT:dimensionless> .
+<FORMULA:magnification> <https://semantica.dev/ns#IN_UNIT> <UNIT:dimensionless> .
+<FORMULA:magnification> <https://semantica.dev/ns#APPLIES_WHEN> <COND:thin_lens> .
+<FORMULA:magnification> <https://semantica.dev/ns#APPLIES_WHEN> <COND:s_greater_f> .
+<FORMULA:magnification> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_breathing> .
+<FORMULA:fov> <https://semantica.dev/ns#CITES> <SOURCE:P14> .
+<FORMULA:fov> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:W:mm> .
+<VAR:W:mm> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:fov> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:f:mm> .
+<FORMULA:fov> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:FOV:rad> .
+<VAR:FOV:rad> <https://semantica.dev/ns#IN_UNIT> <UNIT:rad> .
+<FORMULA:fov> <https://semantica.dev/ns#IN_UNIT> <UNIT:rad> .
+<FORMULA:fov> <https://semantica.dev/ns#APPLIES_WHEN> <COND:rectilinear> .
+<FORMULA:fov> <https://semantica.dev/ns#APPLIES_WHEN> <COND:focus_infinity> .
+<FORMULA:fov> <https://semantica.dev/ns#APPLIES_WHEN> <COND:same_units> .
+<FORMULA:fov> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_distortion> .
+<FORMULA:nd_filter> <https://semantica.dev/ns#CITES> <SOURCE:P15> .
+<FORMULA:nd_filter> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:factor:dimensionless> .
+<VAR:factor:dimensionless> <https://semantica.dev/ns#IN_UNIT> <UNIT:dimensionless> .
+<FORMULA:nd_filter> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:stops:EV> .
+<VAR:stops:EV> <https://semantica.dev/ns#IN_UNIT> <UNIT:EV> .
+<FORMULA:nd_filter> <https://semantica.dev/ns#IN_UNIT> <UNIT:EV> .
+<FORMULA:nd_filter> <https://semantica.dev/ns#APPLIES_WHEN> <COND:nd_uniform> .
+<FORMULA:nd_filter> <https://semantica.dev/ns#APPLIES_WHEN> <COND:factor_ge_2> .
+<FORMULA:nd_filter> <https://semantica.dev/ns#APPLIES_WHEN> <COND:factor_is_ratio> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#CITES> <SOURCE:P16> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:t_base:s> .
+<VAR:t_base:s> <https://semantica.dev/ns#IN_UNIT> <UNIT:s> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:EC:EV> .
+<VAR:EC:EV> <https://semantica.dev/ns#IN_UNIT> <UNIT:EV> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:t_new:s> .
+<VAR:t_new:s> <https://semantica.dev/ns#IN_UNIT> <UNIT:s> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#IN_UNIT> <UNIT:s> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#APPLIES_WHEN> <COND:aperture_iso_fixed> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#APPLIES_WHEN> <COND:same_light> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_flash_mix> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#APPLIES_WHEN> <COND:no_reciprocity> .
+<FORMULA:airy_disk> <https://semantica.dev/ns#CITES> <SOURCE:P17> .
+<FORMULA:airy_disk> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:lambda_um:um> .
+<VAR:lambda_um:um> <https://semantica.dev/ns#IN_UNIT> <UNIT:um> .
+<FORMULA:airy_disk> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N:f-number> .
+<FORMULA:airy_disk> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:d_Airy:um> .
+<VAR:d_Airy:um> <https://semantica.dev/ns#IN_UNIT> <UNIT:um> .
+<FORMULA:airy_disk> <https://semantica.dev/ns#IN_UNIT> <UNIT:um> .
+<FORMULA:airy_disk> <https://semantica.dev/ns#APPLIES_WHEN> <COND:circular_aperture> .
+<FORMULA:airy_disk> <https://semantica.dev/ns#APPLIES_WHEN> <COND:aberration_free> .
+<FORMULA:airy_disk> <https://semantica.dev/ns#APPLIES_WHEN> <COND:far_field> .
+<FORMULA:airy_disk> <https://semantica.dev/ns#APPLIES_WHEN> <COND:lambda_unit> .
+<FORMULA:macro_aperture> <https://semantica.dev/ns#CITES> <SOURCE:P18> .
+<FORMULA:macro_aperture> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N:f-number> .
+<FORMULA:macro_aperture> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:m:dimensionless> .
+<FORMULA:macro_aperture> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N_eff:f-number> .
+<VAR:N_eff:f-number> <https://semantica.dev/ns#IN_UNIT> <UNIT:f-number> .
+<FORMULA:macro_aperture> <https://semantica.dev/ns#IN_UNIT> <UNIT:f-number> .
+<FORMULA:macro_aperture> <https://semantica.dev/ns#APPLIES_WHEN> <COND:thin_lens> .
+<FORMULA:macro_aperture> <https://semantica.dev/ns#APPLIES_WHEN> <COND:m_nonnegative> .
+<FORMULA:macro_aperture> <https://semantica.dev/ns#APPLIES_WHEN> <COND:ignore_pupil> .
+<FORMULA:crop_focal> <https://semantica.dev/ns#CITES> <SOURCE:P19> .
+<FORMULA:crop_focal> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:f:mm> .
+<FORMULA:crop_focal> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:crop:dimensionless> .
+<VAR:crop:dimensionless> <https://semantica.dev/ns#IN_UNIT> <UNIT:dimensionless> .
+<FORMULA:crop_focal> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:f_eq:mm> .
+<VAR:f_eq:mm> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:crop_focal> <https://semantica.dev/ns#IN_UNIT> <UNIT:mm> .
+<FORMULA:crop_focal> <https://semantica.dev/ns#APPLIES_WHEN> <COND:crop_diagonal> .
+<FORMULA:crop_focal> <https://semantica.dev/ns#APPLIES_WHEN> <COND:same_diagonal_fov> .
+<FORMULA:crop_focal> <https://semantica.dev/ns#APPLIES_WHEN> <COND:rectilinear> .
+<FORMULA:crop_aperture> <https://semantica.dev/ns#CITES> <SOURCE:P19> .
+<FORMULA:crop_aperture> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N:f-number> .
+<FORMULA:crop_aperture> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:crop:dimensionless> .
+<FORMULA:crop_aperture> <https://semantica.dev/ns#HAS_VARIABLE> <VAR:N_eq:f-number> .
+<VAR:N_eq:f-number> <https://semantica.dev/ns#IN_UNIT> <UNIT:f-number> .
+<FORMULA:crop_aperture> <https://semantica.dev/ns#IN_UNIT> <UNIT:f-number> .
+<FORMULA:crop_aperture> <https://semantica.dev/ns#APPLIES_WHEN> <COND:same_framing_coc> .
+<FORMULA:crop_aperture> <https://semantica.dev/ns#APPLIES_WHEN> <COND:crop_diagonal> .
+<FORMULA:crop_aperture> <https://semantica.dev/ns#APPLIES_WHEN> <COND:equivalent_not_actual> .
+<FORMULA:ev100> <https://semantica.dev/ns#RELATED_TO> <FORMULA:ev_iso> .
+<FORMULA:ev100> <https://semantica.dev/ns#RELATED_TO> <FORMULA:equiv_exposure> .
+<FORMULA:ev_iso> <https://semantica.dev/ns#RELATED_TO> <FORMULA:ev100> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#RELATED_TO> <FORMULA:ev100> .
+<FORMULA:equiv_exposure> <https://semantica.dev/ns#RELATED_TO> <FORMULA:ev_iso> .
+<FORMULA:sunny16> <https://semantica.dev/ns#RELATED_TO> <FORMULA:ev100> .
+<FORMULA:flash_guide> <https://semantica.dev/ns#RELATED_TO> <FORMULA:gn_iso> .
+<FORMULA:gn_iso> <https://semantica.dev/ns#RELATED_TO> <FORMULA:flash_guide> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#RELATED_TO> <FORMULA:dof_near> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#RELATED_TO> <FORMULA:dof_far> .
+<FORMULA:hyperfocal> <https://semantica.dev/ns#RELATED_TO> <FORMULA:dof_total> .
+<FORMULA:dof_near> <https://semantica.dev/ns#RELATED_TO> <FORMULA:hyperfocal> .
+<FORMULA:dof_near> <https://semantica.dev/ns#RELATED_TO> <FORMULA:dof_far> .
+<FORMULA:dof_near> <https://semantica.dev/ns#RELATED_TO> <FORMULA:dof_total> .
+<FORMULA:dof_far> <https://semantica.dev/ns#RELATED_TO> <FORMULA:hyperfocal> .
+<FORMULA:dof_far> <https://semantica.dev/ns#RELATED_TO> <FORMULA:dof_near> .
+<FORMULA:dof_far> <https://semantica.dev/ns#RELATED_TO> <FORMULA:dof_total> .
+<FORMULA:dof_total> <https://semantica.dev/ns#RELATED_TO> <FORMULA:hyperfocal> .
+<FORMULA:dof_total> <https://semantica.dev/ns#RELATED_TO> <FORMULA:dof_near> .
+<FORMULA:dof_total> <https://semantica.dev/ns#RELATED_TO> <FORMULA:dof_far> .
+<FORMULA:magnification> <https://semantica.dev/ns#RELATED_TO> <FORMULA:macro_aperture> .
+<FORMULA:magnification> <https://semantica.dev/ns#RELATED_TO> <FORMULA:hyperfocal> .
+<FORMULA:fov> <https://semantica.dev/ns#RELATED_TO> <FORMULA:crop_focal> .
+<FORMULA:nd_filter> <https://semantica.dev/ns#RELATED_TO> <FORMULA:exposure_compensation> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#RELATED_TO> <FORMULA:nd_filter> .
+<FORMULA:exposure_compensation> <https://semantica.dev/ns#RELATED_TO> <FORMULA:ev100> .
+<FORMULA:airy_disk> <https://semantica.dev/ns#RELATED_TO> <FORMULA:macro_aperture> .
+<FORMULA:macro_aperture> <https://semantica.dev/ns#RELATED_TO> <FORMULA:magnification> .
+<FORMULA:macro_aperture> <https://semantica.dev/ns#RELATED_TO> <FORMULA:airy_disk> .
+<FORMULA:crop_focal> <https://semantica.dev/ns#RELATED_TO> <FORMULA:crop_aperture> .
+<FORMULA:crop_focal> <https://semantica.dev/ns#RELATED_TO> <FORMULA:fov> .
+<FORMULA:crop_aperture> <https://semantica.dev/ns#RELATED_TO> <FORMULA:crop_focal> .
+<FORMULA:crop_aperture> <https://semantica.dev/ns#RELATED_TO> <FORMULA:hyperfocal> .

@@ -1,0 +1,34 @@
+test_alias_canonicalization (test_extract.TestExtraction.test_alias_canonicalization) ... ok
+test_entity_provenance_metadata (test_extract.TestExtraction.test_entity_provenance_metadata) ... ok
+test_exam_hits (test_extract.TestExtraction.test_exam_hits) ... ok
+test_lecture_chinese_length_range (test_extract.TestExtraction.test_lecture_chinese_length_range) ... ok
+test_longest_alias_match (test_extract.TestExtraction.test_longest_alias_match) ... ok
+test_mention_sources_are_real (test_extract.TestExtraction.test_mention_sources_are_real) ... ok
+test_no_obvious_false_relations (test_extract.TestExtraction.test_no_obvious_false_relations) ... ok
+test_raw_documents_and_lectures (test_extract.TestExtraction.test_raw_documents_and_lectures) ... ok
+test_relations_have_evidence_and_types (test_extract.TestExtraction.test_relations_have_evidence_and_types) ... ok
+test_agent_routes_quiz_and_handles_error (test_services.TestServiceAndSemantica.test_agent_routes_quiz_and_handles_error) ... ok
+test_agent_tools_trace_and_decision (test_services.TestServiceAndSemantica.test_agent_tools_trace_and_decision) ... ok
+test_choice_grading (test_services.TestServiceAndSemantica.test_choice_grading) ... ok
+test_explain_importance_has_components (test_services.TestServiceAndSemantica.test_explain_importance_has_components) ... ok
+test_fill_grading_and_alias (test_services.TestServiceAndSemantica.test_fill_grading_and_alias) ... ok
+test_importance_weights_and_components (test_services.TestServiceAndSemantica.test_importance_weights_and_components) ... ok
+test_locate_concept_with_source (test_services.TestServiceAndSemantica.test_locate_concept_with_source) ... ok
+test_multiple_concepts_located (test_services.TestServiceAndSemantica.test_multiple_concepts_located) ... ok
+test_no_result_is_refused_without_source (test_services.TestServiceAndSemantica.test_no_result_is_refused_without_source) ... ok
+test_outline_covers_five_lectures (test_services.TestServiceAndSemantica.test_outline_covers_five_lectures) ... ok
+test_prerequisite_uses_relation_evidence (test_services.TestServiceAndSemantica.test_prerequisite_uses_relation_evidence) ... ok
+test_provenance_not_empty (test_services.TestServiceAndSemantica.test_provenance_not_empty) ... ok
+test_quiz_types_and_sources (test_services.TestServiceAndSemantica.test_quiz_types_and_sources) ... ok
+test_search_has_graph_expansion (test_services.TestServiceAndSemantica.test_search_has_graph_expansion) ... ok
+test_semantica_graph_and_exports (test_services.TestServiceAndSemantica.test_semantica_graph_and_exports) ... ok
+test_wrongbook_counts_and_latest_error (test_services.TestServiceAndSemantica.test_wrongbook_counts_and_latest_error) ... ok
+test_correct_attempt_does_not_increment (test_store.TestReviewStore.test_correct_attempt_does_not_increment) ... ok
+test_record_wrong_attempt_and_wrongbook (test_store.TestReviewStore.test_record_wrong_attempt_and_wrongbook) ... ok
+test_reset_business_keeps_empty_business_state (test_store.TestReviewStore.test_reset_business_keeps_empty_business_state) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 7.015s
+
+OK
+UNITTEST_EXIT=0

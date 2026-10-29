@@ -1,0 +1,2 @@
+written data/manifest.json (50 files)
+written logs/run_manifest.json

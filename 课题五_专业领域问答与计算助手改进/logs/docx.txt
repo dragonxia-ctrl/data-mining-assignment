@@ -1,0 +1,8 @@
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\设计文档.docx
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\期末报告.docx
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\实验评测记录.docx
+- C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\复现文档.docx
+- copy -> C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\docs\设计文档.docx
+- copy -> C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\docs\期末报告.docx
+- copy -> C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\docs\实验评测记录.docx
+- copy -> C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\docs\复现文档.docx
