@@ -1,0 +1,7 @@
+60 题评测完成
+完整系统：均分 1.0000，严格 100.0%，数值 100.0%，页码 100.0%，P50 30.4 ms，P95 170.6 ms
+朴素基线：均分 0.1400，严格 11.7%，数值 0.0%，页码 15.0%
+检索基线：均分 0.2100，严格 1.7%
+输出：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\results.json
+报告：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\report.md
+逐题：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手改进\eval\per_question.csv
