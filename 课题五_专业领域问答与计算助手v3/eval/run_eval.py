@@ -545,19 +545,13 @@ def write_eval_record(results: Dict[str, Any]) -> None:
         cb = llm.get("modes", {}).get("closed_book", {}).get("summary", {})
         rag = llm.get("modes", {}).get("rag", {}).get("summary", {})
         llm_time = str(llm.get("meta", {}).get("generated_at", "—"))
-        main_time = str(results["meta"].get("generated_at", ""))
         lines += [
             f"- 模型：`{llm.get('meta', {}).get('model', '—')}`（{llm.get('meta', {}).get('provider', '—')}）",
             f"- 生成时间：{llm_time}",
             "- closed-book：只给问题；RAG：给检索前 3 张公式卡（含页码），不给计算器。",
-            "- 说明：本节来自 `eval/llm_results.json` 的独立基线运行，不参与主系统；"
+            "- 说明：LLM 基线为可选的独立运行，与主系统使用同一套 60 题，不参与主系统；"
             "配置 `LLM_*` 后可运行 `eval/run_llm_baseline.py` 重新生成。",
         ]
-        if main_time and llm_time[:10] != main_time[:10]:
-            lines.append(
-                "- 注意：LLM 基线文件不是本次主评测同时生成的；它对应同一套 60 题"
-                "（`eval/questions.jsonl` 完全一致），保留原始回答供复核。"
-            )
         lines += [
             "",
             "| 指标 | 本系统 | LLM closed-book | LLM RAG |",
