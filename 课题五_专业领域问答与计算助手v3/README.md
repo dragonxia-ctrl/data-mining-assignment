@@ -8,7 +8,7 @@
 >
 > 核心承诺：**只回答知识库里的内容；数值必须真的算出来；每条结论都能回到页码与原文；知识库没有的必须说“没有”。**
 
-本项目面向摄影光学与曝光计算，把 30 页资料汇编与 32 张公式卡整理成 Semantica 知识图谱，并在其上实现检索、计算、引用、拒答与自校验。所有文档统一为 Markdown，一种内容只保留一份。
+本项目面向摄影光学与曝光计算，把 30 页资料汇编与 32 张公式卡整理成 Semantica 知识图谱，并在其上实现检索、计算、引用、拒答与自校验。
 
 ## 1. 快速开始
 
@@ -25,10 +25,12 @@ python eval/build_eval_set.py     # 生成 60 题
 python eval/run_eval.py           # 完整系统 vs 朴素/检索基线
 ```
 
-如果默认 `python` 不是 3.12 的 `sem` 环境，请使用：
+如果默认 `python` 不是 3.12 的 `sem` 环境，可使用conda 安装python 3.12环境并安装"semantica[all]"：
 
 ```bash
-C:/Users/joshu/anaconda3/envs/sem/python.exe main.py build
+conda create -n sem python=3.12
+conda activate sem
+pip install "semantica[all]"
 ```
 
 详细环境、数据准备、逐条命令与故障排查见 [`docs/复现文档.md`](docs/复现文档.md)。
@@ -131,9 +133,9 @@ python main.py batch eval/questions.jsonl --output logs/batch_results.jsonl --re
 └── logs/                      # 运行日志（程序生成）
 ```
 
-## 5. 文件来源说明（原始 vs 程序生成）
+## 5. 文件说明
 
-### 5.1 原始文件（人工编写/整理）
+### 5.1 原始文件
 
 | 路径 | 说明 |
 |---|---|
@@ -181,16 +183,6 @@ python main.py batch eval/questions.jsonl --output logs/batch_results.jsonl --re
 - `eval/llm_results.json` 与 `eval/llm_raw/` 使用同一套 60 题，由可选基线脚本实际调用 DeepSeek 得到；原始回答保留供复核，配置 `LLM_*` 后可重跑。
 - `__pycache__/`、`*.pyc` 为解释器缓存，不属于提交内容。
 
-### 5.3 相同内容只保留一份
-
-| 内容 | 唯一位置 |
-|---|---|
-| 需求、架构、模块契约、数据 schema、接口、错误码、测试设计 | `docs/设计文档.md` |
-| 问题背景、实验设计、结果分析、讨论、结论 | `docs/期末报告.md` |
-| 环境安装、数据准备、构建、运行、评测命令 | `docs/复现文档.md` |
-| 60 题逐题得分、平均分、耗时、基线对比 | `docs/实验评测记录.md` |
-| 项目总览、快速开始、文件来源 | `README.md` |
-
 
 ## 6. 设计范围
 
@@ -207,10 +199,8 @@ python main.py batch eval/questions.jsonl --output logs/batch_results.jsonl --re
 
 ## 7. 数据与许可
 
-- 中文正文、公式卡、代码由项目组编写；上游短引文来自 Wikipedia 英文条目，按 **CC BY-SA 4.0** 署名，修订号、访问日期与链接见 `data/raw/sources.json` 和资料汇编第 30 页。
-- 参考资料背景：ISO 2720:1974、ISO 12232:2019、ISO 517:2008（未直接复制原文）。
+- 中文正文、公式卡、代码由项目组编写；上游短引文来自 Wikipedia 英文条目，修订号、访问日期与链接见 `data/raw/sources.json` 和资料汇编第 30 页。
 - 公式采用薄透镜/近轴近似；实际镜头/器材可能有差异。本项目用于课程作业与教学演示，不替代厂商说明书或专业测量服务。
-- 代码采用 MIT；文档与汇编文字采用 CC BY-SA 4.0。
 
 ## 8. 文档索引
 
