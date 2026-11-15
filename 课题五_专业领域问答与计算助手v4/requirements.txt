@@ -1,0 +1,6 @@
+# 直接依赖（本机已验证：Python 3.12.15）
+# Semantica 会自动安装 networkx、numpy、rdflib 等运行依赖。
+semantica==0.7.0
+
+# 可选 LLM 基线（eval/run_llm_baseline.py）使用；主系统不需要。
+requests>=2.31
