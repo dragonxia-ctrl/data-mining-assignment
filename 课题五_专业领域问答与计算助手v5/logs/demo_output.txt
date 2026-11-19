@@ -265,4 +265,4 @@ GraphAnalyzer：节点 214，边 390，密度 0.017112，平均度 3.645
   OK vector_store
 
 【Agent 轨迹】内存 trace + 本次演示输出 logs/demo_output.txt；审计决策见 ContextGraph。
-业务日志累计作答记录：19 条（仅业务状态，不是知识图谱）。
+业务日志累计作答记录：41 条（仅业务状态，不是知识图谱）。

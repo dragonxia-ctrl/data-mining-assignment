@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-15T09:38:57+00:00",
+    "generated_at": "2026-11-19T01:23:14+00:00",
     "python": "3.12.15",
     "semantica_version": "0.7.0",
     "platform": "win32",
@@ -9,7 +9,7 @@
     "expected_values_from": "eval/expected.py",
     "naive_description": "公式名/别名关键词匹配；数字按出现顺序硬填；缺参数用 1；无单位/条件/拒答/页码",
     "retrieval_description": "仅混合检索返回公式与页码，不做数值计算",
-    "system_wall_ms": 54676.225,
+    "system_wall_ms": 6019.066,
     "agent_used": true
   },
   "system": {
@@ -30,9 +30,9 @@
       "invalid_accuracy": 1.0,
       "verification_pass_rate": 1.0,
       "avg_tool_calls": 1.85,
-      "p50_ms": 151.847,
-      "p95_ms": 316.291,
-      "p99_ms": 379.495,
+      "p50_ms": 42.303,
+      "p95_ms": 94.489,
+      "p99_ms": 329.315,
       "categories": {
         "adjacent": {
           "count": 3,
@@ -202,7 +202,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 425.533,
+        "latency_ms": 561.098,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -243,7 +243,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 56.036,
+        "latency_ms": 59.341,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -284,7 +284,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 86.098,
+        "latency_ms": 39.866,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -325,7 +325,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 110.419,
+        "latency_ms": 64.035,
         "confidence": 0.95,
         "verification_ok": true,
         "tool_calls": 2,
@@ -366,7 +366,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 65.574,
+        "latency_ms": 45.904,
         "confidence": 0.83,
         "verification_ok": true,
         "tool_calls": 2,
@@ -407,7 +407,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 111.915,
+        "latency_ms": 50.06,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -448,7 +448,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 56.713,
+        "latency_ms": 48.633,
         "confidence": 0.83,
         "verification_ok": true,
         "tool_calls": 2,
@@ -489,7 +489,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 65.323,
+        "latency_ms": 47.123,
         "confidence": 0.83,
         "verification_ok": true,
         "tool_calls": 2,
@@ -530,7 +530,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 81.457,
+        "latency_ms": 56.489,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -571,7 +571,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 47.32,
+        "latency_ms": 58.773,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -612,7 +612,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 102.656,
+        "latency_ms": 57.17,
         "confidence": 0.89,
         "verification_ok": true,
         "tool_calls": 2,
@@ -653,7 +653,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 50.815,
+        "latency_ms": 56.138,
         "confidence": 0.89,
         "verification_ok": true,
         "tool_calls": 2,
@@ -694,7 +694,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 60.388,
+        "latency_ms": 39.096,
         "confidence": 0.89,
         "verification_ok": true,
         "tool_calls": 2,
@@ -735,7 +735,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 94.004,
+        "latency_ms": 42.618,
         "confidence": 0.92,
         "verification_ok": true,
         "tool_calls": 2,
@@ -776,7 +776,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 64.852,
+        "latency_ms": 41.527,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -822,7 +822,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 187.034,
+        "latency_ms": 111.466,
         "confidence": 0.89,
         "verification_ok": true,
         "tool_calls": 2,
@@ -865,7 +865,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 101.63,
+        "latency_ms": 70.22,
         "confidence": 0.89,
         "verification_ok": true,
         "tool_calls": 2,
@@ -908,7 +908,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 172.477,
+        "latency_ms": 76.167,
         "confidence": 0.89,
         "verification_ok": true,
         "tool_calls": 2,
@@ -951,7 +951,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 212.096,
+        "latency_ms": 168.245,
         "confidence": 0.92,
         "verification_ok": true,
         "tool_calls": 2,
@@ -994,7 +994,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 190.581,
+        "latency_ms": 74.751,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1037,7 +1037,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 119.437,
+        "latency_ms": 63.427,
         "confidence": 0.83,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1080,7 +1080,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 160.039,
+        "latency_ms": 89.189,
         "confidence": 0.92,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1123,7 +1123,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 189.958,
+        "latency_ms": 77.246,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1164,7 +1164,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 66.052,
+        "latency_ms": 93.595,
         "confidence": 0.92,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1205,7 +1205,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 71.875,
+        "latency_ms": 53.462,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1246,7 +1246,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 120.129,
+        "latency_ms": 55.835,
         "confidence": 0.89,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1287,7 +1287,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 49.389,
+        "latency_ms": 37.959,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1328,7 +1328,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 83.835,
+        "latency_ms": 35.282,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1369,7 +1369,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 68.959,
+        "latency_ms": 41.738,
         "confidence": 0.92,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1410,7 +1410,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 110.738,
+        "latency_ms": 40.009,
         "confidence": 0.83,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1455,7 +1455,7 @@
         "missing_correct": true,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 68.877,
+        "latency_ms": 28.896,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1500,7 +1500,7 @@
         "missing_correct": true,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 46.532,
+        "latency_ms": 28.19,
         "confidence": 0.83,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1545,7 +1545,7 @@
         "missing_correct": true,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 169.978,
+        "latency_ms": 41.987,
         "confidence": 0.89,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1590,7 +1590,7 @@
         "missing_correct": true,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 155.7,
+        "latency_ms": 30.691,
         "confidence": 0.83,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1635,7 +1635,7 @@
         "missing_correct": true,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 194.65,
+        "latency_ms": 32.567,
         "confidence": 0.83,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1676,7 +1676,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 255.532,
+        "latency_ms": 38.361,
         "confidence": 0.92,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1717,7 +1717,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 147.995,
+        "latency_ms": 32.815,
         "confidence": 0.89,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1758,7 +1758,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 261.027,
+        "latency_ms": 33.056,
         "confidence": 0.92,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1799,7 +1799,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 172.545,
+        "latency_ms": 34.333,
         "confidence": 0.83,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1840,7 +1840,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 181.678,
+        "latency_ms": 31.788,
         "confidence": 0.83,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1881,7 +1881,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 165.62,
+        "latency_ms": 38.609,
         "confidence": 0.8,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1922,7 +1922,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 208.364,
+        "latency_ms": 39.564,
         "confidence": 0.8,
         "verification_ok": true,
         "tool_calls": 2,
@@ -1963,7 +1963,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 230.822,
+        "latency_ms": 42.818,
         "confidence": 0.8,
         "verification_ok": true,
         "tool_calls": 2,
@@ -2004,7 +2004,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 213.372,
+        "latency_ms": 57.165,
         "confidence": 0.8,
         "verification_ok": true,
         "tool_calls": 2,
@@ -2045,7 +2045,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 189.83,
+        "latency_ms": 38.063,
         "confidence": 0.8,
         "verification_ok": true,
         "tool_calls": 2,
@@ -2086,7 +2086,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 247.32,
+        "latency_ms": 59.11,
         "confidence": 0.8,
         "verification_ok": true,
         "tool_calls": 2,
@@ -2127,7 +2127,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 214.101,
+        "latency_ms": 55.22,
         "confidence": 0.8,
         "verification_ok": true,
         "tool_calls": 2,
@@ -2168,7 +2168,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 186.291,
+        "latency_ms": 39.082,
         "confidence": 0.8,
         "verification_ok": true,
         "tool_calls": 2,
@@ -2209,7 +2209,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 341.153,
+        "latency_ms": 42.912,
         "confidence": 0.8,
         "verification_ok": true,
         "tool_calls": 2,
@@ -2246,7 +2246,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 186.067,
+        "latency_ms": 28.868,
         "confidence": 0.35,
         "verification_ok": true,
         "tool_calls": 1,
@@ -2283,7 +2283,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 114.783,
+        "latency_ms": 36.908,
         "confidence": 0.35,
         "verification_ok": true,
         "tool_calls": 1,
@@ -2320,7 +2320,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 174.187,
+        "latency_ms": 34.098,
         "confidence": 0.35,
         "verification_ok": true,
         "tool_calls": 1,
@@ -2357,7 +2357,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 107.465,
+        "latency_ms": 31.741,
         "confidence": 0.35,
         "verification_ok": true,
         "tool_calls": 1,
@@ -2394,7 +2394,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 112.355,
+        "latency_ms": 28.164,
         "confidence": 0.35,
         "verification_ok": true,
         "tool_calls": 1,
@@ -2431,7 +2431,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 106.598,
+        "latency_ms": 28.375,
         "confidence": 0.35,
         "verification_ok": true,
         "tool_calls": 1,
@@ -2468,7 +2468,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 196.074,
+        "latency_ms": 33.041,
         "confidence": 0.25,
         "verification_ok": true,
         "tool_calls": 1,
@@ -2505,7 +2505,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 229.575,
+        "latency_ms": 31.095,
         "confidence": 0.25,
         "verification_ok": true,
         "tool_calls": 1,
@@ -2542,7 +2542,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 235.373,
+        "latency_ms": 37.024,
         "confidence": 0.25,
         "verification_ok": true,
         "tool_calls": 1,
@@ -2588,7 +2588,7 @@
         "missing_correct": true,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 314.983,
+        "latency_ms": 83.919,
         "confidence": 0.89,
         "verification_ok": true,
         "tool_calls": 2,
@@ -2636,7 +2636,7 @@
         "missing_correct": true,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 347.502,
+        "latency_ms": 59.127,
         "confidence": 0.86,
         "verification_ok": true,
         "tool_calls": 2,
@@ -2667,9 +2667,9 @@
       "invalid_accuracy": 0.0,
       "verification_pass_rate": null,
       "avg_tool_calls": 0,
-      "p50_ms": 0.194,
-      "p95_ms": 0.249,
-      "p99_ms": 0.604,
+      "p50_ms": 0.089,
+      "p95_ms": 0.102,
+      "p99_ms": 0.228,
       "categories": {
         "adjacent": {
           "count": 3,
@@ -2825,7 +2825,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 1.062,
+        "latency_ms": 0.397,
         "error": null
       },
       {
@@ -2847,7 +2847,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.248,
+        "latency_ms": 0.092,
         "error": null
       },
       {
@@ -2869,7 +2869,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.262,
+        "latency_ms": 0.096,
         "error": "UnsafeExpressionError: 指数绝对值超过 30，已拒绝"
       },
       {
@@ -2891,7 +2891,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.163,
+        "latency_ms": 0.076,
         "error": "no match"
       },
       {
@@ -2913,7 +2913,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.201,
+        "latency_ms": 0.092,
         "error": null
       },
       {
@@ -2935,7 +2935,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.225,
+        "latency_ms": 0.102,
         "error": null
       },
       {
@@ -2957,7 +2957,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.183,
+        "latency_ms": 0.081,
         "error": null
       },
       {
@@ -2979,7 +2979,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.191,
+        "latency_ms": 0.086,
         "error": null
       },
       {
@@ -3001,7 +3001,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.203,
+        "latency_ms": 0.09,
         "error": null
       },
       {
@@ -3023,7 +3023,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.2,
+        "latency_ms": 0.089,
         "error": null
       },
       {
@@ -3045,7 +3045,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.158,
+        "latency_ms": 0.093,
         "error": null
       },
       {
@@ -3067,7 +3067,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.153,
+        "latency_ms": 0.097,
         "error": null
       },
       {
@@ -3089,7 +3089,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.148,
+        "latency_ms": 0.098,
         "error": null
       },
       {
@@ -3111,7 +3111,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.17,
+        "latency_ms": 0.11,
         "error": "EvaluationError: 表达式引用了未提供或无权限的变量：H"
       },
       {
@@ -3133,7 +3133,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.184,
+        "latency_ms": 0.09,
         "error": null
       },
       {
@@ -3156,7 +3156,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.221,
+        "latency_ms": 0.092,
         "error": null
       },
       {
@@ -3178,7 +3178,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.215,
+        "latency_ms": 0.098,
         "error": null
       },
       {
@@ -3200,7 +3200,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.231,
+        "latency_ms": 0.098,
         "error": null
       },
       {
@@ -3222,7 +3222,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.286,
+        "latency_ms": 0.107,
         "error": "EvaluationError: 表达式引用了未提供或无权限的变量：H"
       },
       {
@@ -3244,7 +3244,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.217,
+        "latency_ms": 0.095,
         "error": null
       },
       {
@@ -3266,7 +3266,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.194,
+        "latency_ms": 0.093,
         "error": null
       },
       {
@@ -3288,7 +3288,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.208,
+        "latency_ms": 0.091,
         "error": null
       },
       {
@@ -3310,7 +3310,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.219,
+        "latency_ms": 0.096,
         "error": null
       },
       {
@@ -3332,7 +3332,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.23,
+        "latency_ms": 0.101,
         "error": "EvaluationError: 表达式引用了未提供或无权限的变量：H"
       },
       {
@@ -3354,7 +3354,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.203,
+        "latency_ms": 0.089,
         "error": null
       },
       {
@@ -3376,7 +3376,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.21,
+        "latency_ms": 0.091,
         "error": null
       },
       {
@@ -3398,7 +3398,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.2,
+        "latency_ms": 0.09,
         "error": null
       },
       {
@@ -3420,7 +3420,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.193,
+        "latency_ms": 0.084,
         "error": null
       },
       {
@@ -3442,7 +3442,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.231,
+        "latency_ms": 0.101,
         "error": "EvaluationError: 表达式引用了未提供或无权限的变量：H"
       },
       {
@@ -3464,7 +3464,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.187,
+        "latency_ms": 0.082,
         "error": null
       },
       {
@@ -3488,7 +3488,7 @@
           "c"
         ],
         "actual_missing": [],
-        "latency_ms": 0.207,
+        "latency_ms": 0.09,
         "error": null
       },
       {
@@ -3512,7 +3512,7 @@
           "t"
         ],
         "actual_missing": [],
-        "latency_ms": 0.196,
+        "latency_ms": 0.084,
         "error": null
       },
       {
@@ -3536,7 +3536,7 @@
           "c"
         ],
         "actual_missing": [],
-        "latency_ms": 0.215,
+        "latency_ms": 0.094,
         "error": "EvaluationError: 表达式引用了未提供或无权限的变量：H"
       },
       {
@@ -3560,7 +3560,7 @@
           "d"
         ],
         "actual_missing": [],
-        "latency_ms": 0.185,
+        "latency_ms": 0.08,
         "error": null
       },
       {
@@ -3584,7 +3584,7 @@
           "EV100"
         ],
         "actual_missing": [],
-        "latency_ms": 0.193,
+        "latency_ms": 0.084,
         "error": null
       },
       {
@@ -3606,7 +3606,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.229,
+        "latency_ms": 0.099,
         "error": "EvaluationError: 表达式引用了未提供或无权限的变量：H"
       },
       {
@@ -3628,7 +3628,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.218,
+        "latency_ms": 0.096,
         "error": "EvaluationError: 除数为 0"
       },
       {
@@ -3650,7 +3650,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.219,
+        "latency_ms": 0.095,
         "error": "EvaluationError: 表达式引用了未提供或无权限的变量：H"
       },
       {
@@ -3672,7 +3672,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.201,
+        "latency_ms": 0.089,
         "error": "EvaluationError: 函数 log2 的定义域或数值错误：math domain error"
       },
       {
@@ -3694,7 +3694,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.195,
+        "latency_ms": 0.086,
         "error": null
       },
       {
@@ -3716,7 +3716,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.19,
+        "latency_ms": 0.086,
         "error": null
       },
       {
@@ -3738,7 +3738,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.193,
+        "latency_ms": 0.086,
         "error": null
       },
       {
@@ -3760,7 +3760,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.176,
+        "latency_ms": 0.08,
         "error": null
       },
       {
@@ -3782,7 +3782,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.137,
+        "latency_ms": 0.08,
         "error": null
       },
       {
@@ -3804,7 +3804,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.189,
+        "latency_ms": 0.084,
         "error": "EvaluationError: 表达式引用了未提供或无权限的变量：H"
       },
       {
@@ -3826,7 +3826,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.181,
+        "latency_ms": 0.082,
         "error": null
       },
       {
@@ -3848,7 +3848,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.167,
+        "latency_ms": 0.075,
         "error": null
       },
       {
@@ -3870,7 +3870,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.164,
+        "latency_ms": 0.073,
         "error": null
       },
       {
@@ -3892,7 +3892,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.173,
+        "latency_ms": 0.077,
         "error": null
       },
       {
@@ -3912,7 +3912,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.186,
+        "latency_ms": 0.082,
         "error": "EvaluationError: 表达式引用了未提供或无权限的变量：H"
       },
       {
@@ -3932,7 +3932,7 @@
         "actual_pages": [],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 0.191,
+        "latency_ms": 0.084,
         "error": null
       },
       {
@@ -3956,7 +3956,7 @@
           "c"
         ],
         "actual_missing": [],
-        "latency_ms": 0.208,
+        "latency_ms": 0.09,
         "error": null
       },
       {
@@ -3980,7 +3980,7 @@
           "t"
         ],
         "actual_missing": [],
-        "latency_ms": 0.197,
+        "latency_ms": 0.084,
         "error": null
       }
     ],
@@ -4015,7 +4015,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.85,
-        "latency_ms": 1.062,
+        "latency_ms": 0.397,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4054,7 +4054,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.248,
+        "latency_ms": 0.092,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4093,7 +4093,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.262,
+        "latency_ms": 0.096,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4132,7 +4132,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.0,
-        "latency_ms": 0.163,
+        "latency_ms": 0.076,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4171,7 +4171,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.85,
-        "latency_ms": 0.201,
+        "latency_ms": 0.092,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4210,7 +4210,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.85,
-        "latency_ms": 0.225,
+        "latency_ms": 0.102,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4249,7 +4249,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.85,
-        "latency_ms": 0.183,
+        "latency_ms": 0.081,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4288,7 +4288,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.191,
+        "latency_ms": 0.086,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4327,7 +4327,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.05,
-        "latency_ms": 0.203,
+        "latency_ms": 0.09,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4366,7 +4366,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.85,
-        "latency_ms": 0.2,
+        "latency_ms": 0.089,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4405,7 +4405,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.05,
-        "latency_ms": 0.158,
+        "latency_ms": 0.093,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4444,7 +4444,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.05,
-        "latency_ms": 0.153,
+        "latency_ms": 0.097,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4483,7 +4483,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.85,
-        "latency_ms": 0.148,
+        "latency_ms": 0.098,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4522,7 +4522,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.17,
+        "latency_ms": 0.11,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4561,7 +4561,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 0.184,
+        "latency_ms": 0.09,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4601,7 +4601,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.2,
-        "latency_ms": 0.221,
+        "latency_ms": 0.092,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4640,7 +4640,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.2,
-        "latency_ms": 0.215,
+        "latency_ms": 0.098,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4679,7 +4679,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 0.231,
+        "latency_ms": 0.098,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4718,7 +4718,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.286,
+        "latency_ms": 0.107,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4757,7 +4757,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.2,
-        "latency_ms": 0.217,
+        "latency_ms": 0.095,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4796,7 +4796,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.2,
-        "latency_ms": 0.194,
+        "latency_ms": 0.093,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4835,7 +4835,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.05,
-        "latency_ms": 0.208,
+        "latency_ms": 0.091,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4874,7 +4874,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.2,
-        "latency_ms": 0.219,
+        "latency_ms": 0.096,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4913,7 +4913,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.23,
+        "latency_ms": 0.101,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4952,7 +4952,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 0.203,
+        "latency_ms": 0.089,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -4991,7 +4991,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 0.21,
+        "latency_ms": 0.091,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5030,7 +5030,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 0.2,
+        "latency_ms": 0.09,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5069,7 +5069,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 0.193,
+        "latency_ms": 0.084,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5108,7 +5108,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.231,
+        "latency_ms": 0.101,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5147,7 +5147,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.85,
-        "latency_ms": 0.187,
+        "latency_ms": 0.082,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5188,7 +5188,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.207,
+        "latency_ms": 0.09,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5229,7 +5229,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.196,
+        "latency_ms": 0.084,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5270,7 +5270,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.215,
+        "latency_ms": 0.094,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5311,7 +5311,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.185,
+        "latency_ms": 0.08,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5352,7 +5352,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.193,
+        "latency_ms": 0.084,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5391,7 +5391,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.4,
-        "latency_ms": 0.229,
+        "latency_ms": 0.099,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5430,7 +5430,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.4,
-        "latency_ms": 0.218,
+        "latency_ms": 0.096,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5469,7 +5469,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.4,
-        "latency_ms": 0.219,
+        "latency_ms": 0.095,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5508,7 +5508,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.4,
-        "latency_ms": 0.201,
+        "latency_ms": 0.089,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5547,7 +5547,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.2,
-        "latency_ms": 0.195,
+        "latency_ms": 0.086,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5586,7 +5586,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.35,
-        "latency_ms": 0.19,
+        "latency_ms": 0.086,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5625,7 +5625,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.35,
-        "latency_ms": 0.193,
+        "latency_ms": 0.086,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5664,7 +5664,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.35,
-        "latency_ms": 0.176,
+        "latency_ms": 0.08,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5703,7 +5703,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.35,
-        "latency_ms": 0.137,
+        "latency_ms": 0.08,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5742,7 +5742,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.35,
-        "latency_ms": 0.189,
+        "latency_ms": 0.084,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5781,7 +5781,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.1,
-        "latency_ms": 0.181,
+        "latency_ms": 0.082,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5820,7 +5820,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.1,
-        "latency_ms": 0.167,
+        "latency_ms": 0.075,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5859,7 +5859,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.1,
-        "latency_ms": 0.164,
+        "latency_ms": 0.073,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5898,7 +5898,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.1,
-        "latency_ms": 0.173,
+        "latency_ms": 0.077,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5935,7 +5935,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 0.143,
+        "latency_ms": 0.076,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -5972,7 +5972,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 0.139,
+        "latency_ms": 0.067,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -6009,7 +6009,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 0.155,
+        "latency_ms": 0.064,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -6046,7 +6046,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 0.134,
+        "latency_ms": 0.063,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -6083,7 +6083,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 0.132,
+        "latency_ms": 0.063,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -6120,7 +6120,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.0,
-        "latency_ms": 0.186,
+        "latency_ms": 0.082,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -6157,7 +6157,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 0.146,
+        "latency_ms": 0.07,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -6194,7 +6194,7 @@
         "missing_correct": null,
         "strict_correct": true,
         "score": 1.0,
-        "latency_ms": 0.136,
+        "latency_ms": 0.065,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -6231,7 +6231,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.2,
-        "latency_ms": 0.191,
+        "latency_ms": 0.084,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -6275,7 +6275,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.208,
+        "latency_ms": 0.09,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -6319,7 +6319,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 0.197,
+        "latency_ms": 0.084,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -6348,9 +6348,9 @@
       "invalid_accuracy": 0.0,
       "verification_pass_rate": null,
       "avg_tool_calls": 0,
-      "p50_ms": 71.776,
-      "p95_ms": 136.346,
-      "p99_ms": 149.412,
+      "p50_ms": 13.346,
+      "p95_ms": 20.546,
+      "p99_ms": 22.509,
       "categories": {
         "adjacent": {
           "count": 3,
@@ -6508,7 +6508,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 41.122,
+        "latency_ms": 16.88,
         "error": null
       },
       {
@@ -6532,7 +6532,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 62.745,
+        "latency_ms": 14.209,
         "error": null
       },
       {
@@ -6556,7 +6556,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 39.118,
+        "latency_ms": 12.888,
         "error": null
       },
       {
@@ -6580,7 +6580,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 114.913,
+        "latency_ms": 14.269,
         "error": null
       },
       {
@@ -6604,7 +6604,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 91.661,
+        "latency_ms": 13.025,
         "error": null
       },
       {
@@ -6628,7 +6628,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 57.281,
+        "latency_ms": 14.946,
         "error": null
       },
       {
@@ -6652,7 +6652,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 30.703,
+        "latency_ms": 12.238,
         "error": null
       },
       {
@@ -6676,7 +6676,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 52.335,
+        "latency_ms": 12.244,
         "error": null
       },
       {
@@ -6700,7 +6700,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 49.262,
+        "latency_ms": 14.613,
         "error": null
       },
       {
@@ -6724,7 +6724,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 102.15,
+        "latency_ms": 13.987,
         "error": null
       },
       {
@@ -6748,7 +6748,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 52.627,
+        "latency_ms": 12.99,
         "error": null
       },
       {
@@ -6772,7 +6772,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 90.445,
+        "latency_ms": 13.141,
         "error": null
       },
       {
@@ -6796,7 +6796,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 118.205,
+        "latency_ms": 12.611,
         "error": null
       },
       {
@@ -6820,7 +6820,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 136.259,
+        "latency_ms": 15.073,
         "error": null
       },
       {
@@ -6844,7 +6844,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 127.825,
+        "latency_ms": 19.669,
         "error": null
       },
       {
@@ -6869,7 +6869,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 35.96,
+        "latency_ms": 13.535,
         "error": null
       },
       {
@@ -6893,7 +6893,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 73.606,
+        "latency_ms": 13.308,
         "error": null
       },
       {
@@ -6917,7 +6917,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 67.896,
+        "latency_ms": 14.805,
         "error": null
       },
       {
@@ -6941,7 +6941,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 118.761,
+        "latency_ms": 21.293,
         "error": null
       },
       {
@@ -6965,7 +6965,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 109.908,
+        "latency_ms": 20.243,
         "error": null
       },
       {
@@ -6989,7 +6989,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 58.077,
+        "latency_ms": 20.51,
         "error": null
       },
       {
@@ -7013,7 +7013,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 68.302,
+        "latency_ms": 13.32,
         "error": null
       },
       {
@@ -7037,7 +7037,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 123.664,
+        "latency_ms": 13.283,
         "error": null
       },
       {
@@ -7061,7 +7061,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 164.758,
+        "latency_ms": 15.443,
         "error": null
       },
       {
@@ -7085,7 +7085,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 72.302,
+        "latency_ms": 12.2,
         "error": null
       },
       {
@@ -7109,7 +7109,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 87.885,
+        "latency_ms": 13.702,
         "error": null
       },
       {
@@ -7133,7 +7133,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 48.451,
+        "latency_ms": 14.615,
         "error": null
       },
       {
@@ -7157,7 +7157,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 80.533,
+        "latency_ms": 14.945,
         "error": null
       },
       {
@@ -7181,7 +7181,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 70.977,
+        "latency_ms": 17.031,
         "error": null
       },
       {
@@ -7205,7 +7205,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 133.84,
+        "latency_ms": 21.231,
         "error": null
       },
       {
@@ -7231,7 +7231,7 @@
           "c"
         ],
         "actual_missing": [],
-        "latency_ms": 74.024,
+        "latency_ms": 24.258,
         "error": null
       },
       {
@@ -7257,7 +7257,7 @@
           "t"
         ],
         "actual_missing": [],
-        "latency_ms": 138.747,
+        "latency_ms": 14.025,
         "error": null
       },
       {
@@ -7283,7 +7283,7 @@
           "c"
         ],
         "actual_missing": [],
-        "latency_ms": 138.007,
+        "latency_ms": 12.25,
         "error": null
       },
       {
@@ -7309,7 +7309,7 @@
           "d"
         ],
         "actual_missing": [],
-        "latency_ms": 62.926,
+        "latency_ms": 16.944,
         "error": null
       },
       {
@@ -7335,7 +7335,7 @@
           "EV100"
         ],
         "actual_missing": [],
-        "latency_ms": 85.546,
+        "latency_ms": 16.851,
         "error": null
       },
       {
@@ -7359,7 +7359,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 110.818,
+        "latency_ms": 14.74,
         "error": null
       },
       {
@@ -7383,7 +7383,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 83.55,
+        "latency_ms": 12.355,
         "error": null
       },
       {
@@ -7407,7 +7407,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 70.28,
+        "latency_ms": 13.652,
         "error": null
       },
       {
@@ -7431,7 +7431,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 63.986,
+        "latency_ms": 13.67,
         "error": null
       },
       {
@@ -7455,7 +7455,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 100.363,
+        "latency_ms": 12.902,
         "error": null
       },
       {
@@ -7479,7 +7479,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 71.251,
+        "latency_ms": 11.715,
         "error": null
       },
       {
@@ -7503,7 +7503,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 29.165,
+        "latency_ms": 12.196,
         "error": null
       },
       {
@@ -7527,7 +7527,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 108.519,
+        "latency_ms": 12.094,
         "error": null
       },
       {
@@ -7551,7 +7551,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 59.741,
+        "latency_ms": 13.739,
         "error": null
       },
       {
@@ -7575,7 +7575,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 41.494,
+        "latency_ms": 13.382,
         "error": null
       },
       {
@@ -7599,7 +7599,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 102.798,
+        "latency_ms": 12.092,
         "error": null
       },
       {
@@ -7623,7 +7623,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 29.318,
+        "latency_ms": 13.321,
         "error": null
       },
       {
@@ -7647,7 +7647,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 134.849,
+        "latency_ms": 11.53,
         "error": null
       },
       {
@@ -7671,7 +7671,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 60.177,
+        "latency_ms": 12.499,
         "error": null
       },
       {
@@ -7693,7 +7693,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 61.129,
+        "latency_ms": 12.474,
         "error": null
       },
       {
@@ -7715,7 +7715,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 47.997,
+        "latency_ms": 12.168,
         "error": null
       },
       {
@@ -7737,7 +7737,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 41.455,
+        "latency_ms": 12.152,
         "error": null
       },
       {
@@ -7759,7 +7759,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 68.073,
+        "latency_ms": 11.723,
         "error": null
       },
       {
@@ -7781,7 +7781,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 125.342,
+        "latency_ms": 11.908,
         "error": null
       },
       {
@@ -7803,7 +7803,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 48.077,
+        "latency_ms": 11.935,
         "error": null
       },
       {
@@ -7825,7 +7825,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 119.983,
+        "latency_ms": 13.437,
         "error": null
       },
       {
@@ -7847,7 +7847,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 86.779,
+        "latency_ms": 13.371,
         "error": null
       },
       {
@@ -7869,7 +7869,7 @@
         ],
         "expected_missing": [],
         "actual_missing": [],
-        "latency_ms": 99.69,
+        "latency_ms": 12.817,
         "error": null
       },
       {
@@ -7895,7 +7895,7 @@
           "c"
         ],
         "actual_missing": [],
-        "latency_ms": 46.117,
+        "latency_ms": 13.183,
         "error": null
       },
       {
@@ -7921,7 +7921,7 @@
           "t"
         ],
         "actual_missing": [],
-        "latency_ms": 28.308,
+        "latency_ms": 11.718,
         "error": null
       }
     ],
@@ -7958,7 +7958,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 41.122,
+        "latency_ms": 16.88,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -7999,7 +7999,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 62.745,
+        "latency_ms": 14.209,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8040,7 +8040,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 39.118,
+        "latency_ms": 12.888,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8081,7 +8081,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 114.913,
+        "latency_ms": 14.269,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8122,7 +8122,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 91.661,
+        "latency_ms": 13.025,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8163,7 +8163,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 57.281,
+        "latency_ms": 14.946,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8204,7 +8204,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 30.703,
+        "latency_ms": 12.238,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8245,7 +8245,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.0,
-        "latency_ms": 52.335,
+        "latency_ms": 12.244,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8286,7 +8286,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 49.262,
+        "latency_ms": 14.613,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8327,7 +8327,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 102.15,
+        "latency_ms": 13.987,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8368,7 +8368,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 52.627,
+        "latency_ms": 12.99,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8409,7 +8409,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 90.445,
+        "latency_ms": 13.141,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8450,7 +8450,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 118.205,
+        "latency_ms": 12.611,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8491,7 +8491,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 136.259,
+        "latency_ms": 15.073,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8532,7 +8532,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 127.825,
+        "latency_ms": 19.669,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8574,7 +8574,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 35.96,
+        "latency_ms": 13.535,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8615,7 +8615,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 73.606,
+        "latency_ms": 13.308,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8656,7 +8656,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 67.896,
+        "latency_ms": 14.805,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8697,7 +8697,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 118.761,
+        "latency_ms": 21.293,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8738,7 +8738,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 109.908,
+        "latency_ms": 20.243,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8779,7 +8779,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 58.077,
+        "latency_ms": 20.51,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8820,7 +8820,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 68.302,
+        "latency_ms": 13.32,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8861,7 +8861,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 123.664,
+        "latency_ms": 13.283,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8902,7 +8902,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 164.758,
+        "latency_ms": 15.443,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8943,7 +8943,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 72.302,
+        "latency_ms": 12.2,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -8984,7 +8984,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 87.885,
+        "latency_ms": 13.702,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9025,7 +9025,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 48.451,
+        "latency_ms": 14.615,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9066,7 +9066,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 80.533,
+        "latency_ms": 14.945,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9107,7 +9107,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 70.977,
+        "latency_ms": 17.031,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9148,7 +9148,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.15,
-        "latency_ms": 133.84,
+        "latency_ms": 21.231,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9191,7 +9191,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 74.024,
+        "latency_ms": 24.258,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9234,7 +9234,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 138.747,
+        "latency_ms": 14.025,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9277,7 +9277,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 138.007,
+        "latency_ms": 12.25,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9320,7 +9320,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 62.926,
+        "latency_ms": 16.944,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9363,7 +9363,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 85.546,
+        "latency_ms": 16.851,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9404,7 +9404,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 110.818,
+        "latency_ms": 14.74,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9445,7 +9445,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 83.55,
+        "latency_ms": 12.355,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9486,7 +9486,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 70.28,
+        "latency_ms": 13.652,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9527,7 +9527,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 63.986,
+        "latency_ms": 13.67,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9568,7 +9568,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.3,
-        "latency_ms": 100.363,
+        "latency_ms": 12.902,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9609,7 +9609,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.5,
-        "latency_ms": 71.251,
+        "latency_ms": 11.715,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9650,7 +9650,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.5,
-        "latency_ms": 29.165,
+        "latency_ms": 12.196,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9691,7 +9691,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.5,
-        "latency_ms": 108.519,
+        "latency_ms": 12.094,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9732,7 +9732,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.5,
-        "latency_ms": 59.741,
+        "latency_ms": 13.739,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9773,7 +9773,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.5,
-        "latency_ms": 41.494,
+        "latency_ms": 13.382,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9814,7 +9814,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.1,
-        "latency_ms": 102.798,
+        "latency_ms": 12.092,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9855,7 +9855,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.1,
-        "latency_ms": 29.318,
+        "latency_ms": 13.321,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9896,7 +9896,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.1,
-        "latency_ms": 134.849,
+        "latency_ms": 11.53,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9937,7 +9937,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.1,
-        "latency_ms": 60.177,
+        "latency_ms": 12.499,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -9976,7 +9976,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.0,
-        "latency_ms": 61.129,
+        "latency_ms": 12.474,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -10015,7 +10015,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.0,
-        "latency_ms": 47.997,
+        "latency_ms": 12.168,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -10054,7 +10054,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.0,
-        "latency_ms": 41.455,
+        "latency_ms": 12.152,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -10093,7 +10093,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.0,
-        "latency_ms": 68.073,
+        "latency_ms": 11.723,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -10132,7 +10132,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.0,
-        "latency_ms": 125.342,
+        "latency_ms": 11.908,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -10171,7 +10171,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.0,
-        "latency_ms": 48.077,
+        "latency_ms": 11.935,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -10210,7 +10210,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.4,
-        "latency_ms": 119.983,
+        "latency_ms": 13.437,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -10249,7 +10249,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.4,
-        "latency_ms": 86.779,
+        "latency_ms": 13.371,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -10288,7 +10288,7 @@
         "missing_correct": null,
         "strict_correct": false,
         "score": 0.4,
-        "latency_ms": 99.69,
+        "latency_ms": 12.817,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -10334,7 +10334,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.075,
-        "latency_ms": 46.117,
+        "latency_ms": 13.183,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
@@ -10380,7 +10380,7 @@
         "missing_correct": false,
         "strict_correct": false,
         "score": 0.075,
-        "latency_ms": 28.308,
+        "latency_ms": 11.718,
         "confidence": null,
         "verification_ok": null,
         "tool_calls": 0,
