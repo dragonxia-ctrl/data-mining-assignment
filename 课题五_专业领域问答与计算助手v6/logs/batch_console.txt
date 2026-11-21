@@ -1,0 +1,7 @@
+C:\Users\joshu\anaconda3\envs\sem\Lib\site-packages\semantica\context\context_graph.py:4457: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "recorded_at": datetime.utcnow().isoformat(),
+C:\Users\joshu\anaconda3\envs\sem\Lib\site-packages\semantica\context\context_graph.py:3930: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  metadata={"recorded_at": datetime.utcnow().isoformat()},
+批处理完成：共 5 条，成功 5，失败 0，跳过 0。P50 233.0 ms，P95 910.5 ms。
+逐条结果：logs\batch_results.jsonl
+BATCH_EXIT=0

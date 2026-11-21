@@ -66,4 +66,5 @@ python eval/run_eval.py       # 完整系统 vs 基线
 - v3，v2的精简版，去掉重复文档，并对不必要的功能进行了精简
 - v4，对v3进行修改，文档去掉AI生成的迹象，对代码进行整理和精简，去掉从来未使用的变量和函数
 - v5，改进尽可能使用semantica内置功能，少手动编程造轮子，比如 _BM25、_CharTfidf等不需要再实现
+- v6，在v5基础上为全部代码补充易懂中文注释；`.env` 改用 python-dotenv 自动加载且 `.env` 优先，运行 LLM 基线无需手动设置环境变量；通用小工具尽量改用成熟库（numpy/math/graphlib/ast/dict）
 

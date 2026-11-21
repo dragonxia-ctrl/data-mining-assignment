@@ -1,0 +1,2 @@
+wrote C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手v6\eval\questions.jsonl (60 questions)
+{"numeric": 15, "chain": 8, "unit": 7, "missing": 5, "invalid": 5, "formula": 5, "concept": 4, "out_of_scope": 3, "adjacent": 3, "adversarial": 3, "multi_turn": 2}

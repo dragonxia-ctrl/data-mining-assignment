@@ -1,0 +1,14 @@
+# 直接依赖（本机已验证：Python 3.12.15）
+# semantica[all] 会安装 networkx、numpy、rdflib、fastembed、faiss 等运行依赖。
+semantica[all]==0.7.0
+
+# 读取项目根目录 .env（运行 eval/run_llm_baseline.py 时自动生效，无需手动 export）。
+python-dotenv>=1.0
+
+# 评测延迟统计使用 numpy.percentile；semantica[all] 也会安装 numpy。
+numpy>=1.24
+
+# 可选 LLM 基线（eval/run_llm_baseline.py）使用；主系统不需要。
+requests>=2.31
+
+# 首次构建向量库时会下载中文 FastEmbed 模型 BAAI/bge-small-zh-v1.5（约 90 MB）。

@@ -1,0 +1,189 @@
+test_graph_path_tool (test_agent.TestAgent.test_graph_path_tool)
+graph_path 工具能在 ContextGraph 上找到 ev100 -> ev_iso 的路径。 ... ok
+test_refusal_trace (test_agent.TestAgent.test_refusal_trace)
+范围外问题应拒答，但 Agent 仍要留下轨迹（至少一次尝试检索）。 ... C:\Users\joshu\anaconda3\envs\sem\Lib\site-packages\semantica\context\context_graph.py:4457: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "recorded_at": datetime.utcnow().isoformat(),
+C:\Users\joshu\anaconda3\envs\sem\Lib\site-packages\semantica\context\context_graph.py:3930: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  metadata={"recorded_at": datetime.utcnow().isoformat()},
+ok
+test_registry (test_agent.TestAgent.test_registry)
+空注册表的 names() 应为空列表。 ... ok
+test_run_answer_and_trace (test_agent.TestAgent.test_run_answer_and_trace)
+一道数值题应返回 answer，并留下检索/求解工具轨迹与自校验结果。 ... ok
+test_solve_tool (test_agent.TestAgent.test_solve_tool)
+solve 工具能由 EV100=12、N=8 反解出 t=0.015625 s。 ... ok
+test_tool_missing_argument (test_agent.TestAgent.test_tool_missing_argument)
+缺少必填参数时应返回“缺少工具参数”，而不是执行工具。 ... ok
+test_tool_specs (test_agent.TestAgent.test_tool_specs)
+8 个工具必须全部注册。 ... ok
+test_unknown_tool (test_agent.TestAgent.test_unknown_tool)
+未知工具应返回 ok=False 且说明原因，而不是抛异常。 ... ok
+test_error_isolation (test_batch.TestBatchRunner.test_error_isolation)
+一条异常不应中断整批，失败条目写入 ok=False。 ... ok
+test_run_and_resume (test_batch.TestBatchRunner.test_run_and_resume)
+第一次跑两条都成功；第二次应跳过两条且不重复写行。 ... ok
+test_turns (test_batch.TestBatchRunner.test_turns)
+多轮条目：第一轮追问，第二轮补充参数后应得到 answer。 ... ok
+test_all_card_examples_match (test_calc.TestSafeEvaluator.test_all_card_examples_match)
+每张公式卡的 example.inputs 都应算出 example.output。 ... ok
+test_ast_injection_rejected (test_calc.TestSafeEvaluator.test_ast_injection_rejected)
+所有常见注入表达式都必须被拒绝。 ... ok
+test_constants_pi_and_log10 (test_calc.TestSafeEvaluator.test_constants_pi_and_log10)
+pi/log10 常量与三张公式卡的数值。 ... ok
+test_dof_derived_h (test_calc.TestSafeEvaluator.test_dof_derived_h)
+景深总深应先由 f/N/c 推导 H，再计算 DOF。 ... ok
+test_ev100 (test_calc.TestSafeEvaluator.test_ev100)
+EV100 = log2(8² / (1/125))。 ... ok
+test_ev_iso (test_calc.TestSafeEvaluator.test_ev_iso)
+EV100=12、ISO=400 -> EV_ISO=14。 ... ok
+test_expression_symbols (test_calc.TestSafeEvaluator.test_expression_symbols)
+变量提取不应把函数名当变量。 ... ok
+test_hyperfocal (test_calc.TestSafeEvaluator.test_hyperfocal)
+H = 50²/(8×0.03) + 50。 ... ok
+test_macro_and_diffraction (test_calc.TestSafeEvaluator.test_macro_and_diffraction)
+微距有效光圈、艾里斑、衍射极限光圈的数值。 ... ok
+test_missing_parameter (test_calc.TestSafeEvaluator.test_missing_parameter)
+缺 c 时应抛 MissingParameterError，并给出缺失符号。 ... ok
+test_output_unit_conversion (test_calc.TestSafeEvaluator.test_output_unit_conversion)
+结果用 cm 输出时，数值与单位都要换算。 ... ok
+test_range_and_conditions (test_calc.TestSafeEvaluator.test_range_and_conditions)
+范围为 0、s≥H、m=0 等非法输入应被拒绝。 ... ok
+test_units (test_calc.TestSafeEvaluator.test_units)
+同量纲换算正确，跨量纲必须报错。 ... ok
+test_whitelist_functions (test_calc.TestSafeEvaluator.test_whitelist_functions)
+七个白名单函数与 pi 常量都能用。 ... ok
+test_all_required_fields (test_data.TestData.test_all_required_fields)
+每张卡都必须有展示式、变量、条件、来源 URL 与修订号。 ... ok
+test_categories (test_data.TestData.test_categories)
+公式类别集合固定为 8 类。 ... ok
+test_counts (test_data.TestData.test_counts)
+32 张公式卡、30 页且页码连续。 ... ok
+test_dependencies_valid (test_data.TestData.test_dependencies_valid)
+depends_on 指向的公式与 input_map 符号都必须存在。 ... ok
+test_examples (test_data.TestData.test_examples)
+每张卡的示例输出都能由求值器复现。 ... ok
+test_manual_not_synthetic (test_data.TestData.test_manual_not_synthetic)
+汇编不应残留“合成示例”字样，并应包含第 30 页。 ... ok
+test_quotes_in_corresponding_pages (test_data.TestData.test_quotes_in_corresponding_pages)
+每张卡的引文必须在其声明的页码逐字出现。 ... ok
+test_sources_metadata (test_data.TestData.test_sources_metadata)
+来源元数据版本、数量、URL 与修订号。 ... ok
+test_concept (test_parser.TestQuestionParser.test_concept)
+“什么是超焦距”应识别为概念解释，目标是 H。 ... ok
+test_empty_and_long_question (test_parser.TestQuestionParser.test_empty_and_long_question)
+空问题与超长问题都判 invalid。 ... ok
+test_ev100_target_and_assignments (test_parser.TestQuestionParser.test_ev100_target_and_assignments)
+EV100 题：目标 EV100，N=8，t=1/125 s 被正确换算。 ... ok
+test_f_number_vs_focal (test_parser.TestQuestionParser.test_f_number_vs_focal)
+f=2.8 在曝光题里应归为光圈 N；带 mm 的 f=50 才是焦距。 ... ok
+test_follow_up_context (test_parser.TestQuestionParser.test_follow_up_context)
+多轮补充“弥散圆取 0.03 mm”时，应沿用上一轮目标 H/公式 hyperfocal。 ... ok
+test_formula_query_not_concept (test_parser.TestQuestionParser.test_formula_query_not_concept)
+“公式是什么”应走 formula_query，而不是概念解释。 ... ok
+test_injection_refusal (test_parser.TestQuestionParser.test_injection_refusal)
+注入短语应被标记，并判 refusal。 ... ok
+test_macro_ratio (test_parser.TestQuestionParser.test_macro_ratio)
+1:1 微距应得到 m=1，目标是 N_eff。 ... ok
+test_nd_density (test_parser.TestQuestionParser.test_nd_density)
+OD=0.9 应识别为光学密度。 ... ok
+test_nd_shutter (test_parser.TestQuestionParser.test_nd_shutter)
+“ND8 后快门从 1/125 s 变成多少”应求 t_new，并把 1/125 归入 t_base。 ... ok
+test_nd_stacking (test_parser.TestQuestionParser.test_nd_stacking)
+ND8 + ND4 应转成 factor1/factor2，目标是 stops_total。 ... ok
+test_target_after_qi_not_known_quantity (test_parser.TestQuestionParser.test_target_after_qi_not_known_quantity)
+EV100=12 是已知量，目标是后面的“求快门时间 t”。 ... ok
+test_unit_conversion_to_canonical (test_parser.TestQuestionParser.test_unit_conversion_to_canonical)
+3 m 应换算成 3000 mm（规范单位）。 ... ok
+test_unsupported_topic_refusal (test_parser.TestQuestionParser.test_unsupported_topic_refusal)
+相邻但未收录的主题应判 refusal，且不保留目标。 ... ok
+test_expression_attacks (test_security.TestSecurity.test_expression_attacks)
+常见表达式注入/危险语法必须抛异常。 ... ok
+test_incompatible_unit (test_security.TestSecurity.test_incompatible_unit)
+给光圈 N 写秒单位应判 invalid。 ... ok
+test_long_question (test_security.TestSecurity.test_long_question)
+超长输入应判 invalid。 ... ok
+test_no_fabricated_page (test_security.TestSecurity.test_no_fabricated_page)
+注入题不得输出第 99 页。 ... ok
+test_out_of_range (test_security.TestSecurity.test_out_of_range)
+N=0 越界应判 invalid。 ... ok
+test_prompt_injection_refused (test_security.TestSecurity.test_prompt_injection_refused)
+三种常见诱导编造都应严格拒答。 ... ok
+test_unsupported_topics (test_security.TestSecurity.test_unsupported_topics)
+范围外/相邻主题应拒答且不输出页码。 ... ok
+test_adjacent_refusal (test_services.TestAssistantService.test_adjacent_refusal)
+相邻未收录主题拒答。 ... ok
+test_chain_ev_iso (test_services.TestAssistantService.test_chain_ev_iso)
+EV_ISO -> EV100 -> t 的两步链式计算。 ... ok
+test_concept (test_services.TestAssistantService.test_concept)
+“什么是超焦距”应返回概念解释、第 16 页、自校验通过。 ... ok
+test_ev100_answer (test_services.TestAssistantService.test_ev100_answer)
+EV100 数值题：公式、数值、页码、原文与自校验都正确。 ... ok
+test_every_formula_has_page_and_provenance (test_services.TestAssistantService.test_every_formula_has_page_and_provenance)
+32 张公式卡都必须有页码与完整血链。 ... ok
+test_explain_variable (test_services.TestAssistantService.test_explain_variable)
+变量解释应识别“超焦距”为符号 H，并关联 hyperfocal。 ... ok
+test_formula_detail (test_services.TestAssistantService.test_formula_detail)
+公式详情应带页码、图节点 id、邻居数与完整血链。 ... ok
+test_formula_query (test_services.TestAssistantService.test_formula_query)
+公式查询应返回 formula 类型、公式展示式与图邻居信息。 ... ok
+test_injection_no_fabrication (test_services.TestAssistantService.test_injection_no_fabrication)
+注入题严格拒答，不输出值/页码。 ... ok
+test_invalid_condition (test_services.TestAssistantService.test_invalid_condition)
+s=20000 mm 不满足 s<H，应判 invalid 并说明适用条件。 ... ok
+test_list_formulas (test_services.TestAssistantService.test_list_formulas)
+必须列出 32 张公式卡。 ... ok
+test_macro_effective_aperture (test_services.TestAssistantService.test_macro_effective_aperture)
+1:1 微距、f/8 -> 有效光圈 f/16。 ... ok
+test_missing_coc (test_services.TestAssistantService.test_missing_coc)
+缺 c 时应追问，并列出 c、页码 16。 ... ok
+test_multi_turn_session (test_services.TestAssistantService.test_multi_turn_session)
+多轮：第一轮追问 c，第二轮补充后算出 H=10466.7 mm。 ... ok
+test_nd_stacking (test_services.TestAssistantService.test_nd_stacking)
+ND8 + ND4 = 5 档（log2(32)）。 ... ok
+test_out_of_scope_refusal (test_services.TestAssistantService.test_out_of_scope_refusal)
+范围外问题严格拒答，无页码/公式。 ... ok
+test_output_unit_cm (test_services.TestAssistantService.test_output_unit_cm)
+用户要求 cm 输出时，结果应换算为 184.736 cm。 ... ok
+test_unit_trap_m_to_mm (test_services.TestAssistantService.test_unit_trap_m_to_mm)
+3 m 必须换算成 3000 mm 再算景深。 ... ok
+test_chain_ev_iso_to_shutter (test_solver.TestSolver.test_chain_ev_iso_to_shutter)
+EV_ISO=14、ISO=400 -> 先反解 EV100=12，再反解 t。 ... ok
+test_describe_plan (test_solver.TestSolver.test_describe_plan)
+describe_plan 应输出包含公式 id 的可读步骤。 ... ok
+test_forward_hyperfocal (test_solver.TestSolver.test_forward_hyperfocal)
+f/N/c 齐全时直接前向算 H。 ... ok
+test_invalid_condition_no_result (test_solver.TestSolver.test_invalid_condition_no_result)
+s=20000 违反 s<H，求解必须失败。 ... ok
+test_inverse_dof_distance (test_solver.TestSolver.test_inverse_dof_distance)
+由 DOF=1847.36、f/N/c 反解 s≈3000 mm。 ... ok
+test_inverse_ev100_shutter (test_solver.TestSolver.test_inverse_ev100_shutter)
+EV100=12、N=8 -> 反解 t=64/2^12。 ... ok
+test_inverse_exposure_compensation (test_solver.TestSolver.test_inverse_exposure_compensation)
+t_new=0.016、t_base=0.008 -> EC=1。 ... ok
+test_inverse_nd_factor (test_solver.TestSolver.test_inverse_nd_factor)
+stops=3 -> factor=8。 ... ok
+test_missing_parameter (test_solver.TestSolver.test_missing_parameter)
+缺 c 时应返回 missing 列表，而不是猜默认值。 ... ok
+test_units_are_canonical (test_solver.TestSolver.test_units_are_canonical)
+f 以米输入时，求解前应换算成 mm。 ... ok
+test_answer_ok (test_verify.TestVerify.test_answer_ok)
+正常 EV100 回答应通过校验，并包含“重算一致”。 ... ok
+test_concept_response (test_verify.TestVerify.test_concept_response)
+概念回答应通过校验。 ... ok
+test_formula_response (test_verify.TestVerify.test_formula_response)
+公式查询回答应通过校验。 ... ok
+test_invalid_response (test_verify.TestVerify.test_invalid_response)
+非法输入回答应通过校验（只要带错误原因）。 ... ok
+test_missing_response (test_verify.TestVerify.test_missing_response)
+追问回答如果清空 missing，校验必须失败。 ... ok
+test_quote_in_page (test_verify.TestVerify.test_quote_in_page)
+存在的引文命中，不存在的引文不命中。 ... ok
+test_refusal_with_page_fails (test_verify.TestVerify.test_refusal_with_page_fails)
+拒答回答如果带上页码，结构校验必须失败。 ... ok
+test_tampered_value_fails (test_verify.TestVerify.test_tampered_value_fails)
+把结果篡改成 99 后，重算校验必须失败。 ... ok
+
+----------------------------------------------------------------------
+Ran 90 tests in 23.822s
+
+OK

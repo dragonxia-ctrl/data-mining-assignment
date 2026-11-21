@@ -1,0 +1,20 @@
+已自动读取 .env：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手v6\.env（8 个配置项生效，.env 优先）
+  本次由 .env 生效的键：LLM_PROVIDER、LLM_BASE_URL、LLM_API_KEY、LLM_MODEL、LLM_TIMEOUT、LLM_MAX_RETRIES、LLM_TEMPERATURE、LLM_MAX_TOKENS
+将运行：闭卷（closed-book）、开卷（RAG）
+闭卷（closed-book）: 10/60
+闭卷（closed-book）: 20/60
+闭卷（closed-book）: 30/60
+闭卷（closed-book）: 40/60
+闭卷（closed-book）: 50/60
+闭卷（closed-book）: 60/60
+闭卷（closed-book）: avg=0.3762 strict=0.050 numeric=0.71875 p50=3945.2ms
+开卷（RAG）: 10/60
+开卷（RAG）: 20/60
+开卷（RAG）: 30/60
+开卷（RAG）: 40/60
+开卷（RAG）: 50/60
+开卷（RAG）: 60/60
+开卷（RAG）: avg=0.7433 strict=0.617 numeric=0.78125 p50=3477.3ms
+输出：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手v6\eval\llm_results.json
+原始回答：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手v6\eval\llm_raw
+LLM_BASELINE_EXIT=0

@@ -1,0 +1,11 @@
+C:\Users\joshu\anaconda3\envs\sem\Lib\site-packages\semantica\context\context_graph.py:4457: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "recorded_at": datetime.utcnow().isoformat(),
+C:\Users\joshu\anaconda3\envs\sem\Lib\site-packages\semantica\context\context_graph.py:3930: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  metadata={"recorded_at": datetime.utcnow().isoformat()},
+60 题评测完成
+完整系统：均分 1.0000，严格 100.0%，数值 100.0%，页码 100.0%，P50 261.6 ms，P95 560.6 ms
+朴素基线：均分 0.3700，严格 11.7%，数值 21.9%，页码 15.0%
+检索基线：均分 0.1933，严格 0.0%
+输出：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手v6\eval\results.json
+报告：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手v6\docs\实验评测记录.md
+逐题：C:\Users\joshu\workspace\data-mining-assignment\课题五_专业领域问答与计算助手v6\eval\per_question.csv

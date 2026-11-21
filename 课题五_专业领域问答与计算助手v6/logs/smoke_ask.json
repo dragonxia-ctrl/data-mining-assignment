@@ -1,0 +1,575 @@
+C:\Users\joshu\anaconda3\envs\sem\Lib\site-packages\semantica\context\context_graph.py:4457: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "recorded_at": datetime.utcnow().isoformat(),
+C:\Users\joshu\anaconda3\envs\sem\Lib\site-packages\semantica\context\context_graph.py:3930: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  metadata={"recorded_at": datetime.utcnow().isoformat()},
+{
+  "ok": true,
+  "response_type": "answer",
+  "formula_id": "ev100",
+  "formula_name": "EV100 曝光值",
+  "text": "【结论】EV100 曝光值的计算结果为 12.9658 EV。\n【公式】EV100 = log2(N² / t)\n【变量】\n- N（光圈值，输入）= f/8\n- t（快门时间，输入）= 0.008 s\n【代入】EV100 = log2(N² / t) → log2((8)**2 / (0.008))\n【过程】\n- 代入：log2((8)**2 / (0.008))\n- 计算：12.9658 EV\n- 范围与适用条件校验通过\n【结果】EV100 = 12.9658 EV\n【单位】EV\n【适用条件】\n- EV100 定义为 ISO100 下的曝光值；其他 ISO 需用 EV_ISO 公式修正。\n- 快门时间 t 必须大于 0 秒。\n- 光圈值 N 必须大于 0。\n【出处】《摄影光学与曝光计算资料汇编》第 3 页 · 2.1 曝光值 EV 的定义\n【原文】“EV = log₂(N² / t)”\n【上游】https://en.wikipedia.org/wiki/Exposure_value（rev. 1352562239）\n【上游原文】“Exposure value is a base-2 logarithmic scale”\n【置信度】0.86（检索/解析置信度）",
+  "result_value": 12.965784284662087,
+  "result_unit": "EV",
+  "result_symbol": "EV100",
+  "source_pages": [
+    3
+  ],
+  "source": {
+    "document": "摄影光学与曝光计算资料汇编",
+    "page": 3,
+    "section": "2.1 曝光值 EV 的定义",
+    "chapter": "第2章 曝光基础",
+    "url": "https://en.wikipedia.org/wiki/Exposure_value",
+    "revision": "1352562239",
+    "quote": "EV = log₂(N² / t)"
+  },
+  "calculation": {
+    "ok": true,
+    "formula_id": "ev100",
+    "name": "EV100 曝光值",
+    "display": "EV100 = log2(N² / t)",
+    "expression": "log2(N**2 / t)",
+    "inputs": [
+      {
+        "symbol": "N",
+        "name": "光圈值",
+        "value": 8.0,
+        "unit": "f-number",
+        "role": "input"
+      },
+      {
+        "symbol": "t",
+        "name": "快门时间",
+        "value": 0.008,
+        "unit": "s",
+        "role": "input"
+      }
+    ],
+    "constants": [],
+    "derived": [],
+    "values": {
+      "N": 8.0,
+      "t": 0.008
+    },
+    "substitution": "EV100 = log2(N² / t) → log2((8)**2 / (0.008))",
+    "steps": [
+      "代入：log2((8)**2 / (0.008))",
+      "计算：12.9658 EV",
+      "范围与适用条件校验通过"
+    ],
+    "output": {
+      "symbol": "EV100",
+      "name": "ISO100 曝光值",
+      "value": 12.965784284662087,
+      "unit": "EV",
+      "raw_value": 12.965784284662087,
+      "raw_unit": "EV"
+    },
+    "conditions": [
+      "EV100 定义为 ISO100 下的曝光值；其他 ISO 需用 EV_ISO 公式修正。",
+      "快门时间 t 必须大于 0 秒。",
+      "光圈值 N 必须大于 0。"
+    ],
+    "condition_ids": [
+      "ev100_iso100",
+      "ev100_t_positive",
+      "ev100_n_positive"
+    ],
+    "source": {
+      "document": "摄影光学与曝光计算资料汇编",
+      "page": 3,
+      "section": "2.1 曝光值 EV 的定义",
+      "chapter": "第2章 曝光基础",
+      "url": "https://en.wikipedia.org/wiki/Exposure_value",
+      "revision": "1352562239",
+      "quote": "EV = log₂(N² / t)"
+    },
+    "warnings": [],
+    "source_pages": [
+      3
+    ],
+    "graph_context": {
+      "formula_graph_id": "FORMULA:ev100",
+      "neighbor_count": 13,
+      "types": {
+        "SOURCE": 1,
+        "CATEGORY": 1,
+        "VARIABLE": 3,
+        "UNIT": 1,
+        "CONDITION": 3,
+        "FORMULA": 4
+      },
+      "neighbors": [
+        {
+          "id": "SOURCE:P03",
+          "type": "SOURCE",
+          "content": "汇编第3页 · 2.1 曝光值 EV 的定义",
+          "relationship": "CITES"
+        },
+        {
+          "id": "CATEGORY:曝光",
+          "type": "CATEGORY",
+          "content": "曝光与感光度",
+          "relationship": "BELONGS_TO"
+        },
+        {
+          "id": "VAR:N:f-number",
+          "type": "VARIABLE",
+          "content": "N（光圈值）",
+          "relationship": "HAS_VARIABLE"
+        },
+        {
+          "id": "VAR:t:s",
+          "type": "VARIABLE",
+          "content": "t（快门时间）",
+          "relationship": "HAS_VARIABLE"
+        },
+        {
+          "id": "VAR:EV100:EV",
+          "type": "VARIABLE",
+          "content": "EV100（ISO100 曝光值）",
+          "relationship": "HAS_VARIABLE"
+        },
+        {
+          "id": "UNIT:EV",
+          "type": "UNIT",
+          "content": "曝光值（EV）",
+          "relationship": "IN_UNIT"
+        },
+        {
+          "id": "COND:ev100_iso100",
+          "type": "CONDITION",
+          "content": "EV100 定义为 ISO100 下的曝光值；其他 ISO 需用 EV_ISO 公式修正。",
+          "relationship": "APPLIES_WHEN"
+        },
+        {
+          "id": "COND:ev100_t_positive",
+          "type": "CONDITION",
+          "content": "快门时间 t 必须大于 0 秒。",
+          "relationship": "APPLIES_WHEN"
+        },
+        {
+          "id": "COND:ev100_n_positive",
+          "type": "CONDITION",
+          "content": "光圈值 N 必须大于 0。",
+          "relationship": "APPLIES_WHEN"
+        },
+        {
+          "id": "FORMULA:ev_iso",
+          "type": "FORMULA",
+          "content": "EV_ISO 与 ISO 扩展",
+          "relationship": "RELATED_TO"
+        },
+        {
+          "id": "FORMULA:equiv_exposure",
+          "type": "FORMULA",
+          "content": "等效曝光时间",
+          "relationship": "RELATED_TO"
+        },
+        {
+          "id": "FORMULA:sunny16",
+          "type": "FORMULA",
+          "content": "阳光十六法则",
+          "relationship": "RELATED_TO"
+        },
+        {
+          "id": "FORMULA:ev_difference",
+          "type": "FORMULA",
+          "content": "曝光值差",
+          "relationship": "RELATED_TO"
+        }
+      ]
+    },
+    "provenance": {
+      "entity_id": "FORMULA:ev100",
+      "chain": [
+        {
+          "entity_id": "FORMULA:ev100",
+          "source_document": "data/raw/library/摄影光学与曝光计算资料汇编.md",
+          "source_location": "p3",
+          "source_quote": "EV = log₂(N² / t)",
+          "confidence": 0.98
+        }
+      ],
+      "source_documents": [
+        "data/raw/library/摄影光学与曝光计算资料汇编.md"
+      ],
+      "integrity_verified": true
+    },
+    "question": "使用 N=8、t=1/125 s，求 EV100"
+  },
+  "conditions": [
+    "EV100 定义为 ISO100 下的曝光值；其他 ISO 需用 EV_ISO 公式修正。",
+    "快门时间 t 必须大于 0 秒。",
+    "光圈值 N 必须大于 0。"
+  ],
+  "graph_context": {
+    "formula_graph_id": "FORMULA:ev100",
+    "neighbor_count": 13,
+    "types": {
+      "SOURCE": 1,
+      "CATEGORY": 1,
+      "VARIABLE": 3,
+      "UNIT": 1,
+      "CONDITION": 3,
+      "FORMULA": 4
+    },
+    "neighbors": [
+      {
+        "id": "SOURCE:P03",
+        "type": "SOURCE",
+        "content": "汇编第3页 · 2.1 曝光值 EV 的定义",
+        "relationship": "CITES"
+      },
+      {
+        "id": "CATEGORY:曝光",
+        "type": "CATEGORY",
+        "content": "曝光与感光度",
+        "relationship": "BELONGS_TO"
+      },
+      {
+        "id": "VAR:N:f-number",
+        "type": "VARIABLE",
+        "content": "N（光圈值）",
+        "relationship": "HAS_VARIABLE"
+      },
+      {
+        "id": "VAR:t:s",
+        "type": "VARIABLE",
+        "content": "t（快门时间）",
+        "relationship": "HAS_VARIABLE"
+      },
+      {
+        "id": "VAR:EV100:EV",
+        "type": "VARIABLE",
+        "content": "EV100（ISO100 曝光值）",
+        "relationship": "HAS_VARIABLE"
+      },
+      {
+        "id": "UNIT:EV",
+        "type": "UNIT",
+        "content": "曝光值（EV）",
+        "relationship": "IN_UNIT"
+      },
+      {
+        "id": "COND:ev100_iso100",
+        "type": "CONDITION",
+        "content": "EV100 定义为 ISO100 下的曝光值；其他 ISO 需用 EV_ISO 公式修正。",
+        "relationship": "APPLIES_WHEN"
+      },
+      {
+        "id": "COND:ev100_t_positive",
+        "type": "CONDITION",
+        "content": "快门时间 t 必须大于 0 秒。",
+        "relationship": "APPLIES_WHEN"
+      },
+      {
+        "id": "COND:ev100_n_positive",
+        "type": "CONDITION",
+        "content": "光圈值 N 必须大于 0。",
+        "relationship": "APPLIES_WHEN"
+      },
+      {
+        "id": "FORMULA:ev_iso",
+        "type": "FORMULA",
+        "content": "EV_ISO 与 ISO 扩展",
+        "relationship": "RELATED_TO"
+      },
+      {
+        "id": "FORMULA:equiv_exposure",
+        "type": "FORMULA",
+        "content": "等效曝光时间",
+        "relationship": "RELATED_TO"
+      },
+      {
+        "id": "FORMULA:sunny16",
+        "type": "FORMULA",
+        "content": "阳光十六法则",
+        "relationship": "RELATED_TO"
+      },
+      {
+        "id": "FORMULA:ev_difference",
+        "type": "FORMULA",
+        "content": "曝光值差",
+        "relationship": "RELATED_TO"
+      }
+    ]
+  },
+  "provenance": {
+    "entity_id": "FORMULA:ev100",
+    "chain": [
+      {
+        "entity_id": "FORMULA:ev100",
+        "source_document": "data/raw/library/摄影光学与曝光计算资料汇编.md",
+        "source_location": "p3",
+        "source_quote": "EV = log₂(N² / t)",
+        "confidence": 0.98
+      }
+    ],
+    "source_documents": [
+      "data/raw/library/摄影光学与曝光计算资料汇编.md"
+    ],
+    "integrity_verified": true
+  },
+  "warnings": [],
+  "question": "使用 N=8、t=1/125 s，求 EV100",
+  "parsed_intent": "calculate",
+  "confidence": 0.86,
+  "candidate_formulas": [
+    {
+      "id": "ev100",
+      "score": 14.872,
+      "page": 3
+    },
+    {
+      "id": "ev_luminance",
+      "score": 2.95,
+      "page": 5
+    },
+    {
+      "id": "ev_iso",
+      "score": 2.5586,
+      "page": 4
+    }
+  ],
+  "parsed": {
+    "question": "使用 N=8、t=1/125 s，求 EV100",
+    "intent": "calculate",
+    "target_symbol": "EV100",
+    "target_alias": "EV100",
+    "formula_id": "ev100",
+    "formula_score": 14.872,
+    "candidates": [
+      {
+        "formula_id": "ev100",
+        "name": "EV100 曝光值",
+        "display": "EV100 = log2(N² / t)",
+        "output_symbol": "EV100",
+        "category": "曝光",
+        "score": 14.872,
+        "vector_score": 0.4978,
+        "graph_score": 1.0,
+        "hits": [
+          "ev100",
+          "EV100",
+          "N",
+          "t",
+          "target:EV100",
+          "EV"
+        ],
+        "page": 3,
+        "section": "2.1 曝光值 EV 的定义"
+      },
+      {
+        "formula_id": "ev_luminance",
+        "name": "EV 与场景亮度",
+        "display": "L = 2^EV100 × K / 100",
+        "output_symbol": "L",
+        "category": "曝光",
+        "score": 2.95,
+        "vector_score": 0.0,
+        "graph_score": 0.0,
+        "hits": [
+          "EV100",
+          "input:EV100"
+        ],
+        "page": 5,
+        "section": "2.3 EV 与场景亮度"
+      },
+      {
+        "formula_id": "ev_iso",
+        "name": "EV_ISO 与 ISO 扩展",
+        "display": "EV_ISO = EV100 + log2(ISO / 100)",
+        "output_symbol": "EV_ISO",
+        "category": "曝光",
+        "score": 2.5586,
+        "vector_score": 0.5249,
+        "graph_score": 0.0,
+        "hits": [
+          "EV100",
+          "input:EV100"
+        ],
+        "page": 4,
+        "section": "2.2 EV_ISO 与感光度扩展"
+      },
+      {
+        "formula_id": "hyperfocal",
+        "name": "超焦距",
+        "display": "H = f² / (N × c) + f",
+        "output_symbol": "H",
+        "category": "景深",
+        "score": 1.4605,
+        "vector_score": 0.5263,
+        "graph_score": 0.0,
+        "hits": [
+          "N"
+        ],
+        "page": 16,
+        "section": "6.1 超焦距"
+      },
+      {
+        "formula_id": "airy_disk",
+        "name": "艾里斑直径",
+        "display": "d_Airy = 2.44 × λ × N",
+        "output_symbol": "d_Airy",
+        "category": "衍射",
+        "score": 0.9,
+        "vector_score": 0.0,
+        "graph_score": 0.0,
+        "hits": [
+          "N"
+        ],
+        "page": 27,
+        "section": "9.1 艾里斑直径"
+      }
+    ],
+    "assignments": {
+      "N": 8.0,
+      "t": 0.008
+    },
+    "units": {
+      "N": "f-number",
+      "t": "s"
+    },
+    "raw_assignments": {
+      "N": 8.0,
+      "t": 0.008
+    },
+    "raw_units": {
+      "N": "",
+      "t": "s"
+    },
+    "output_unit": null,
+    "concept": null,
+    "warnings": [],
+    "errors": [],
+    "injection": false,
+    "injection_phrases": [],
+    "unsupported_topics": [],
+    "ambiguity_options": [],
+    "missing_unit_symbols": [],
+    "context_used": false,
+    "confidence": 0.86
+  },
+  "verification": {
+    "ok": true,
+    "checks": [
+      "重算一致",
+      "页码一致（第 3 页）",
+      "引文逐字命中"
+    ],
+    "errors": []
+  },
+  "elapsed_ms": 976.742,
+  "agent": {
+    "run_id": "21ec92db7a9c",
+    "tool_calls": [
+      {
+        "step": "检索公式",
+        "tool": "search_formula",
+        "ok": true,
+        "error": null,
+        "source": {
+          "document": "摄影光学与曝光计算资料汇编",
+          "pages": [
+            3,
+            4,
+            5,
+            16,
+            19
+          ],
+          "semantica": "VectorStore + ContextGraph"
+        },
+        "elapsed_ms": 106.494,
+        "decision_id": "239f2b25-7606-44f5-98d8-d7265690688a"
+      },
+      {
+        "step": "跨公式求解",
+        "tool": "solve",
+        "ok": true,
+        "error": "",
+        "source": {
+          "pages": [
+            3
+          ]
+        },
+        "elapsed_ms": 2.571,
+        "decision_id": "bb813632-5e8f-4aca-9b09-e1b452ae2288"
+      }
+    ],
+    "trace_steps": 2,
+    "max_steps": 8,
+    "planner": "rule-based deterministic planner",
+    "decision_id": "87a7f70c-3d40-4539-934b-fa05d43fca9a"
+  },
+  "agent_trace": [
+    {
+      "run_id": "21ec92db7a9c",
+      "step": "检索公式",
+      "tool": "search_formula",
+      "args": {
+        "query": "使用 N=8、t=1/125 s，求 EV100",
+        "top_k": 5
+      },
+      "ok": true,
+      "error": null,
+      "source": {
+        "document": "摄影光学与曝光计算资料汇编",
+        "pages": [
+          3,
+          4,
+          5,
+          16,
+          19
+        ],
+        "semantica": "VectorStore + ContextGraph"
+      },
+      "decision_id": "239f2b25-7606-44f5-98d8-d7265690688a",
+      "elapsed_ms": 106.494,
+      "attempts": 1,
+      "step_index": 0
+    },
+    {
+      "run_id": "21ec92db7a9c",
+      "step": "跨公式求解",
+      "tool": "solve",
+      "args": {
+        "target": "EV100",
+        "assignments": {
+          "N": 8.0,
+          "t": 0.008
+        },
+        "units": {
+          "N": "f-number",
+          "t": "s"
+        },
+        "preferred_formula": "ev100"
+      },
+      "ok": true,
+      "error": "",
+      "source": {
+        "pages": [
+          3
+        ]
+      },
+      "decision_id": "bb813632-5e8f-4aca-9b09-e1b452ae2288",
+      "elapsed_ms": 2.571,
+      "attempts": 1,
+      "step_index": 1
+    },
+    {
+      "run_id": "21ec92db7a9c",
+      "step": "final",
+      "tool": null,
+      "ok": true,
+      "error": null,
+      "response_type": "answer",
+      "formula_id": "ev100",
+      "source_pages": [
+        3
+      ],
+      "decision_id": "87a7f70c-3d40-4539-934b-fa05d43fca9a",
+      "elapsed_ms": 976.742
+    }
+  ]
+}

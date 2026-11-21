@@ -1,0 +1,18 @@
+Semantica 知识图谱构建成功。
+- 实体：214
+- 关系：427
+- 分块：57
+- 实体类型：{"FORMULA": 32, "UNIT": 11, "CONDITION": 78, "SOURCE": 26, "CATEGORY": 8, "CONSTANT": 1, "VARIABLE": 58}
+- 关系类型：{"CITES": 32, "BELONGS_TO": 32, "HAS_VARIABLE": 108, "IN_UNIT": 90, "APPLIES_WHEN": 78, "USES_CONSTANT": 1, "DEPENDS_ON": 3, "RELATED_TO": 83}
+- GraphAnalyzer：节点 214，边 390，密度 0.017112，平均度 3.645
+- GraphValidator：valid=True，issues=1
+- CommunityDetector：7 个社区，modularity=0.6594937541091387
+- 知识文件：
+  OK kg.json
+  OK kg.ttl
+  OK context_graph.json
+  OK provenance.db
+  OK chunks.jsonl
+  OK build_report.json
+  OK vector_store
+- 资料汇编：摄影光学与曝光计算资料汇编（30 页，32 张公式卡）
